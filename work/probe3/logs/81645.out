@@ -1,0 +1,23 @@
+compute-node
+Thu Dec 24 04:53:58 PM UTC 2026
+python
+Python 3.10.20
+e28aadcd4f0cf952e039e8d6fc4110a829e9f8fe6e9040d17c4c7e7436c8e0de  src/probe.py
+fd1c8ca06b9b32313f54e074fa2496d466e5141b039151a3eeda1eb31e733e37  src/study.py
+aa600a161c7c9cfe90f01f103107f7ac0f69e6604d268d9500b8644f71e046de  run.sbatch
+f45323e1f64aa508e676b3c2aa7662f086d117390f06763bf3d5bf7b76c3656d  docs/plan.md
+mujoco 3.3.2 numpy 1.26.4
+finished grid 0 20 20
+finished grid 1 20 20
+ranges [1.60456102 0.34021088 1.62297204 0.01556942 0.62855427 2.4351492 ] [4.68147743 4.13989681 4.77390196 1.56229976 2.85444987 7.22162208]
+first, soft-grippy, hard-grippy [[1.60456102 0.34021088 1.62297204 1.56229976 0.62868216 2.4351492 ]
+ [1.60456102 1.56899635 1.68667293 0.01895671 2.79148875 2.4351492 ]
+ [4.61883841 4.0738646  4.67313092 0.01892489 2.79474403 7.12415186]]
+mean effects of mu / k, as fractions of variance [0.999999 0.999998] [1.e-06 1.e-06]
+mean effects of mu / k, as fractions of variance [1.       0.999999] [0. 0.]
+mean effects of mu / k, as fractions of variance [0. 0.] [1. 1.]
+bits 2 complete
+bits 4 complete
+bits 8 complete
+bits 16 complete
+Thu Dec 24 04:54:20 PM UTC 2026

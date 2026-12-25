@@ -1,0 +1,59 @@
+compute-node
+Fri Dec 25 12:16:50 PM UTC 2026
+docs/external.md: OK
+docs/secondary.md: OK
+docs/conventions.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+src/external.py: OK
+src/shared.py: OK
+src/train.py: OK
+src/decide.py: OK
+external.sbatch: OK
+train.sbatch: OK
+decision.sbatch: OK
+data/hold.npz: OK
+data/hold.csv: OK
+docs/reserve.md: OK
+src/holdout.py: OK
+src/checkhold.py: OK
+src/rank_control.py: OK
+holdout.sbatch: OK
+holdcheck.sbatch: OK
+future first3 0.30761 0.3456 0.32174
+future last3 0.09891 0.10417 0.09749
+shuffle first3 0.33038 0.3636 0.35575
+shuffle last3 0.12084 0.13442 0.12956
+recon first3 0.31406 0.35501 0.33035
+recon last3 0.09629 0.10148 0.09471
+delta first3 0.34524 0.38265 0.35384
+delta last3 0.11373 0.12427 0.11649
+latent first3 0.31474 0.35413 0.32986
+latent last3 0.08804 0.09209 0.08692
+rank first3 0.32809 0.37381 0.41127
+rank last3 0.10628 0.13675 0.16562
+random first3 0.3492 0.3851 0.36354
+random last3 0.12235 0.13433 0.12258
+rank_shuf first3 0.3413 0.37874 0.36699
+rank_shuf last3 0.11629 0.12948 0.12168
+pca first3 0.2614 0.30087 0.3203
+pca last3 0.12847 0.14259 0.15839
+bins first3 0.35174 0.4104 0.35471
+bins last3 0.08569 0.09678 0.084
+stats first3 0.30567 0.33621 0.39577
+stats last3 0.11344 0.13318 0.17585
+blank first3 0.35258 0.39073 0.35258
+blank last3 0.08403 0.08667 0.08403
+wide first3 0.3276 0.35047 0.37215
+wide last3 0.15497 0.16193 0.19462
+energy first3 0.33764 0.37189 0.42039
+energy last3 0.12034 0.14974 0.20195
+gates 8 14
+98cff453299ba9d100b06ae9633b157542f273db8c76adc23027752aeaacc439  results/hold_checks.csv
+9bef4d61102c9e5c4c6af678c8c36ce97aec58f618f55c4a66dbf2b955c9e5da  results/hold_codes.npz
+d6266e2276623f0af0499c05ec93b248e5dfc72f71be1eed800d3afbb1357d65  results/hold_detail.csv
+0052d5206a4588eb0f9a48d68b9fea3642f85940c2ed2724b31dd41e9796abb2  results/hold_index.csv
+dd9cb0e6d6733680f732c233cc37dd252ab26ba69829b33decbe3f0b3722815d  results/hold_predictions.npz
+9ee4856f7c02052a2313ee11d206ea31c2b380d3c85f6b459b6b4ad669813572  results/hold_summary.csv
+8e28735e51203ce657aba02e8378fe228e40714507c617cc663c47c93d04bd77  results/hold_surface.csv
+Fri Dec 25 12:16:58 PM UTC 2026

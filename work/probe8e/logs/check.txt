@@ -1,0 +1,27 @@
+PASS 22 remote hashes, 2160 intervention weights and 720 unaltered anchors
+memory same mean, pooled, wins, weight 0.6838 0.63528 10 1.0
+memory new mean, pooled, wins, weight 2.0596 2.06382 0 1.0
+self same mean, pooled, wins, weight 0.64311 0.63487 10 0.77985
+self new mean, pooled, wins, weight 1.21775 1.22951 1 0.26552
+gate1 same mean, pooled, wins, weight 0.74265 0.71448 10 0.60102
+gate1 new mean, pooled, wins, weight 1.18196 1.17344 3 0.24783
+gate4 same mean, pooled, wins, weight 0.69764 0.66284 10 0.64734
+gate4 new mean, pooled, wins, weight 1.08127 1.09975 4 0.15643
+buy same mean, pooled, wins, weight 0.73011 0.68229 10 0.6906
+buy new mean, pooled, wins, weight 1.07482 1.0924 4 0.12703
+uniform same mean, pooled, wins, weight 0.73759 0.70226 10 0.59331
+uniform new mean, pooled, wins, weight 1.103 1.11837 2 0.1788
+source_prior same mean, pooled, wins, weight 0.81928 0.73631 8 1.0
+source_prior new mean, pooled, wins, weight 1.48699 1.45747 1 1.0
+fresh4 same mean, pooled, wins, weight 1.3512 1.04759 7 0.0
+fresh4 new mean, pooled, wins, weight 1.3512 1.04759 7 0.0
+ridge same mean, pooled, wins, weight 0.44524 0.37336 9 1.0
+ridge new mean, pooled, wins, weight 1.74237 1.72932 1 1.0
+ridge_mask same mean, pooled, wins, weight 0.37599 0.37655 10 0.78802
+ridge_mask new mean, pooled, wins, weight 0.98967 1.00625 5 0.11831
+ridge_gate4 same mean, pooled, wins, weight 0.52117 0.43608 9 0.76873
+ridge_gate4 new mean, pooled, wins, weight 1.06266 1.0794 2 0.11474
+ridge_buy same mean, pooled, wins, weight 0.46596 0.4381 10 0.68097
+ridge_buy new mean, pooled, wins, weight 1.2269 1.2631 1 0.30047
+ridge_uniform same mean, pooled, wins, weight 0.51954 0.46498 9 0.69735
+ridge_uniform new mean, pooled, wins, weight 1.12437 1.13271 3 0.18694

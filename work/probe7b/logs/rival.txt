@@ -1,0 +1,7 @@
+Chosen by expected net [('blind', 128, 0.0), ('forward', 128, 0.0), ('alternate', 128, 0.0), ('two', 128, 0.2), ('three', 128, 0.2), ('conditional', 128, 0.0)]
+mix done
+stable done
+reverse done
+independent done
+quality done
+combined done

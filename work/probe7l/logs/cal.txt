@@ -1,0 +1,14 @@
+2026-12-25T14:39:02+08:00 Saved calibration 4
+Reference IDs and stress replacements [[[  0 291]
+  [571 287]]
+
+ [[539 288]
+  [205 263]]]
+Max one-step gains for task codes 0..3 then both references [[0.00670269 0.00574988 0.00234837 0.0015285  0.01266499 0.01256727]
+ [0.00076914 0.00093129 0.00203063 0.00240701 0.00382997 0.00370289]]
+High codes [[ True  True False False]
+ [False False  True  True]] Lag 18 price 0.08
+slots [[False  True  True  True]
+ [ True False False  True]
+ [ True False False  True]
+ [ True  True  True False]]

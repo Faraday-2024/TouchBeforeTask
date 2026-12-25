@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07O　该在什么时候，再看同一个对象？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f3b;background:#eef2ef;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1030px;margin:auto;padding:34px 16px 72px}header{padding:10px 5px 2px}h1{font-size:clamp(25px,4vw,38px);margin:10px 0 8px;line-height:1.35}h2{margin:.35em 0 .65em;font-size:22px;line-height:1.45}
+section{padding:clamp(16px,3vw,32px);margin:20px 0;border-radius:14px;border:1px solid #cedcd6;background:#fff}
+p{margin:9px 0}.k{letter-spacing:.09em;color:#08685b;font-weight:600;font-size:13px}.hint,footer{color:#50636b;font-size:14px}.note{background:#e6f4ef;border-left:4px solid #137661;padding:12px 16px;margin:18px 0 6px}
+strong{color:#096857}button,select{border-radius:7px;background:white;border:1px solid #98aeab;padding:7px 12px;font-size:15px;color:#193942;cursor:pointer}
+button[aria-pressed=true]{background:#153f51;color:white}button:hover,select:hover{border-color:#167d6e}label,.flex{display:inline-flex;gap:9px;align-items:center;flex-wrap:wrap;margin:6px 16px 8px 0}input[type=range]{width:min(54vw,285px);accent-color:#066b5b}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}.box{padding:14px 18px;background:#f3f6f5;border-radius:9px}.box b{display:block;font-size:23px}
+.bar{display:block;width:100%;background:#dfe7e7;height:7px;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:#097662}.rust .bar i{background:#ba602e}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}th,td{text-align:right;padding:9px 10px;white-space:nowrap;border-bottom:1px solid #dde6e2}th{font-weight:500;color:#566d75}th:first-child,td:first-child{text-align:left;padding-left:3px}
+svg{width:100%;min-width:650px;display:block}.blue{color:#096b65}.amber{color:#ac501e}caption{text-align:left}
+@media(max-width:570px){.row{grid-template-columns:1fr}.flex{gap:5px}button{padding:7px 10px}}
+</style>
+<main>
+<header><div class="k">具身智能　·　实验 07O　 /　 离线交互</div><h1>该在什么时候，再看同一个对象？</h1>
+<p>先试着制造一个旧记录无法回答的问题，再看机器怎样决定是否付钱取证。以下各节使用不同的可复算模拟。</p></header>
+<section><div class="k">01　反例</div><h2>两条规律在旧数据里，永远给出相同的答案</h2>
+<p>每件物体有六个开关。规律甲看前三个，乙看后三个。各自看到奇数个开关接通，早晚状态翻转的概率就是 85%，否则为 5%。旧环境只允许总计偶数个接通。点击一个开关，试着让它们分开。</p>
+<div id="keys" class="flex"></div><button id="back">还原</button>
+<p><label>早期八个标记中有几个报异常<input id="y" type="range" min="0" max="8" value="1"><strong id="ny"></strong></label></p>
+<div id="bars" class="row"></div><div id="which" class="note" aria-live="polite"></div>
+<p class="hint">两种规律下，单看早期或晚期的安全概率始终都是 50%。上方是看过这件物体的早期记录后，它在晚期安全的概率。这里用两条具体规律示范推断，不代表控制器事先知道正确字段。</p></section>
+<section><div class="k">02　同一个体的时间线</div><h2>旧经验相当可靠，直到环境开始频繁变化</h2>
+<p>这条预先指定的模拟轨迹在第 513 次开始允许切换。A 状态下早晚通常相同，B 状态下通常相反。机器每次读早期信息，决定后才可购买晚期反馈。</p>
+<div class="scroll" id="trace"></div>
+<div class="hint"><b class="blue">蓝绿线</b>　本次决定前对 B 的估计　　<b class="amber">橙色底纹</b>　模拟中的真实 B　　<b>底部竖线</b>　实际核验</div>
+<label>看第几次<input type="range" id="time" min="1" max="1024" value="513"><strong id="at"></strong></label>
+<div class="note" id="readout" aria-live="polite"></div><p class="hint">单条轨迹只为演示。时间轴上每列都在取得本次晚期结果前写下预测。看不见的真相由评分器事后叠加。</p></section>
+<section><div class="k">03　独立复验　·　768 个编号</div><h2>如果核验便宜一点，哪种策略更划算？</h2>
+<label>切换频率<select id="world"><option value="main">四种环境等权</option><option value="stable">始终稳定</option><option value="slow">慢，1/192</option><option value="medium">中，1/48</option><option value="fast">快，1/12</option></select></label>
+<label>每笔核验费用<input type="range" min="0" max="3" step=".01" value="1.28" id="fee"><strong id="amount"></strong></label><button id="restore">恢复原价</button>
+<div id="prices" class="scroll"></div><div class="note" id="diff" aria-live="polite"></div>
+<p class="hint">每次有 128 个操作，早期读数固定另收 1.28。只重算费用，沿用原实验的抽查决定。完全不取证的长期平均损失为 0.08。只有原价下做过预先说明的独立组间比较。</p></section>
+<section><div class="k">04　仪表故障　·　256 个独立编号</div><h2>新解释赢了旧解释，就能马上用吗？</h2>
+<label>实际关系<select id="scene"><option value="main">真改变与仪表异常各一半</option><option value="real">关系真的变了</option><option value="fake">普通仪表误导</option><option value="shared">两路共同失效，三字段</option><option value="stable">没有改变</option><option value="weak">弱变化</option></select></label>
+<label>后续对象数<select id="h"><option>4096</option><option>128</option></select></label>
+<div class="scroll" id="ref"></div><div id="why" class="note" aria-live="polite"></div>
+<p class="hint">总损失包括共用的学习开支。误用是整套新操作被采纳且比原操作差的序列比例。只保留旧操作也支付前期研究费。“从不启动研究”沿用旧关系并读取部署早期记录。</p></section>
+<footer>数据来自 live_trace、fine_mean、ref_mean 和旧校准表。操作不联网。模拟中的风险、核验费用、关系类型和变化速度都由试验设计给出。</footer></main>
+<script>
+const D=/*DATA*/;
+const el=k=>document.getElementById(k),n=(x,d=5)=>x.toFixed(d),pc=x=>n(100*x,2)+'%';
+const table=(names,rows)=>'<table><thead><tr>'+names.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+let bits=[1,0,0,0,1,0];
+const buttons=bits.map((_,i)=>{let b=document.createElement('button');el('keys').appendChild(b);b.onclick=()=>{bits[i]=1-bits[i];pairs()};return b});
+function pairs(){
+buttons.forEach((x,i)=>{x.setAttribute('aria-pressed',String(!!bits[i]));x.textContent=(i+1)+' '+(bits[i]?'开':'关')});
+const y=+el('y').value;el('ny').textContent=y;
+const p=[0,3].map(i=>bits.slice(i,i+3).reduce((a,b)=>a+b,0)%2);
+el('bars').innerHTML=p.map((k,i)=>{let v=.5+(.5-(k?.85:.05))*D.signal[y];return '<div class="box '+(i?'rust':'')+'">'+(i?'乙　后三个':'甲　前三个')+'<b>'+pc(v)+'</b><span class="bar"><i style="width:'+pc(v)+'"></i></span></div>'}).join('');
+el('which').textContent=p[0]==p[1]?'仍在旧环境内。两个解释对这件物体给出的早晚关系完全一致。':'已进入总数为奇数的新设置。现在要核验同一个对象的晚期结果，才能比较两种预测。';
+}
+el('back').onclick=()=>{bits=[1,0,0,0,1,0];el('y').value=1;pairs()};el('y').oninput=pairs;
+function show(){
+let a=+el('time').value-1,x=i=>34+800*i/1024;let s='<svg viewBox="0 0 860 256" role="img" aria-label="环境状态、事前预测与核验时点">';
+for(let j=0;j<=2;j++){let y=15+88*j;s+='<path stroke="#d8e3dd" d="M34 '+y+'h800"/><text x="1" y="'+(y+4)+'" font-size="11">'+(100-50*j)+'%</text>'}
+D.trace.forEach(([z,p,h,c],i)=>{if(z)s+='<rect x="'+x(i)+'" y="15" height="176" width=".84" fill="#f4cdb4"/>';if(c)s+='<path stroke="#203c48" d="M'+x(i)+' 199v21"/>'});
+s+='<polyline points="'+D.trace.map(([z,p],i)=>x(i)+','+(191-176*p)).join(' ')+'" fill="none" stroke="#087465" stroke-width="2"/><path d="M'+x(a)+' 8v216" stroke="#b33814" stroke-width="1.8"/>';
+for(let k of [1,257,513,769,1024])s+='<text font-size="13" y="243" text-anchor="middle" x="'+x(k-1)+'">'+k+'</text>';
+el('trace').innerHTML=s+'</svg>';let [z,p,h,c]=D.trace[a];el('at').textContent=a+1;
+el('readout').textContent='实际关系为 '+(z?'B':'A')+'，机器认为是 B 的概率为 '+pc(p)+'，估计每次切换概率为 '+pc(h)+'。这一次'+(c?'买了晚期核验。':'没有核验。')
+}
+function cost(){
+let d=D.price[el('world').value],fee=+el('fee').value;el('amount').textContent=n(fee,2);
+let names={fine:'自定抽查',strata:'三档门槛',threshold:'单一门槛'},a=Object.keys(names).map(k=>[k,d[k][0]+.01+d[k][1]*fee/128]).sort((a,b)=>a[1]-b[1]);
+el('prices').innerHTML=table(['策略','抽查率','行动损失','早晚测量费','合计'],a.map(([k,v])=>[names[k],pc(d[k][1]),n(d[k][0],6),n(v-d[k][0],6),n(v,6)]));
+let f=d.fine,b=d.strata,delta=b[0]-f[0]+(b[1]-f[1])*fee/128;
+el('diff').textContent='按这组价格，三种取证方式中'+names[a[0][0]]+'的均值最低。自定抽查相对三档门槛每次操作'+(delta>0?'节省 ':'多花 ')+n(Math.abs(delta),6)+'。'+(a[0][1]>.08?'三种取证方式都比完全不读更贵。':'这只是均值，不能据此认定存在可靠差异。')
+}
+function reference(){
+let d=D.anchor[el('scene').value],h=el('h').value,names={plan:'按价值再核验',guard:'另加放行门槛',fixed:'验证选固定笔数',ratio:'双边门槛',adopt:'直接采用',keep:'保留旧操作'};
+el('ref').innerHTML=table(['策略','独立核验笔数','采纳率','误用率','总损失'],Object.keys(names).map(k=>{let x=d[k+h];return [names[k],n(x[2],2),pc(x[4]),pc(x[3]),n(x[0],6)]}));
+let r=d['plan'+h];el('why').textContent='从不启动研究的损失为 '+n(r[5],6)+'。若普通检查费已经付过，只计后续行动及测量，按价值再核验的剩余损失为 '+n(r[1],6)+'。'+(el('scene').value=='shared'?'两路一起失效时，同一份记录也可能来自真实改变。':'')
+}
+el('time').oninput=show;el('world').oninput=el('fee').oninput=cost;el('scene').oninput=el('h').oninput=reference;
+el('restore').onclick=()=>{el('fee').value=1.28;cost()};pairs();show();cost();reference();
+</script></html>

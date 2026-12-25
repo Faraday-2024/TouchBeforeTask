@@ -1,0 +1,8 @@
+2026-12-25T12:21:22+08:00 audit 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:21:27+08:00 World timing, recovery windows, untouched channels and reference fault tapes verified.
+2026-12-25T12:21:38+08:00 backoff 198 adaptive opportunities verified by scalar posterior, task resets and timers.
+2026-12-25T12:21:39+08:00 fixed32 489 adaptive opportunities verified by scalar posterior, task resets and timers.
+2026-12-25T12:21:41+08:00 adapt 266 adaptive opportunities verified by scalar posterior, task resets and timers.
+2026-12-25T12:21:55+08:00 Six previous arms reproduced on 30720 steps each.
+2026-12-25T12:22:03+08:00 First repeated disagreement, history before it and earliest eligible retry verified.
+2026-12-25T12:22:15+08:00 Isolated adapt replay identical after masking all unbought readings and unchosen feedback. Mutating the suffix preserves all earlier actions.

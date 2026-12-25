@@ -1,0 +1,5 @@
+Scalar forecast check 16640 pre-observation vectors. Peak absolute error 2.9801214829205946e-08
+Unobserved readings and unchosen outcomes masked, agent and witnesses identical.
+Future mutation leaves previous decisions and the pre-step forecast unchanged.
+960 independent states agree with unpruned decisions.
+10,080 ledgers and 17 paired mean contrasts verified with scalar code.

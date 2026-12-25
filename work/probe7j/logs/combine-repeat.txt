@@ -1,0 +1,6 @@
+2026-12-25T13:58:41+08:00 Combined trial 1098107
+2026-12-25T13:59:08+08:00 own paired prefixes, paid readings, outcomes checked.
+2026-12-25T13:59:31+08:00 pair paired prefixes, paid readings, outcomes checked.
+2026-12-25T13:59:31+08:00 Matched combine 3840
+2026-12-25T13:59:34+08:00 Matched combine_summary 150
+2026-12-25T13:59:34+08:00 Matched combine_paired 1410

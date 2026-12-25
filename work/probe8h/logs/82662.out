@@ -1,0 +1,23 @@
+compute-node
+Fri Dec 25 12:53:12 PM UTC 2026
+src/layout.py: OK
+src/learn.py: OK
+src/smoke.py: OK
+docs/external.md: OK
+docs/implementation.md: OK
+docs/qc_amendment.md: OK
+smoke.sbatch: OK
+learn.sbatch: OK
+PASS synthetic 10 split layouts, all paired shuffles, independent directions and repeats, two eight-number controls
+cross PASS
+cross_break PASS
+rank PASS
+future PASS
+future_shuffle PASS
+recon PASS
+latent PASS
+choice PASS
+choice_shuffle PASS
+random PASS
+PASS synthetic writer independence on 10 methods
+Fri Dec 25 12:53:16 PM UTC 2026

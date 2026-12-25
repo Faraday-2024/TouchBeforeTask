@@ -1,0 +1,21 @@
+selected 480 ['3D-print-rough', '3D-print-smooth', 'cardboard', 'foam', 'plastic-film'] compressed bytes 465353987
+read 80 4.2
+read 160 8.3
+read 240 12.2
+read 320 16.2
+read 400 244.9
+read 480 447.1
+samples 1067 10128
+offset {1: 480}
+invalid 0
+constant_w 0
+constant_s 0
+flat_w128 0
+flat_s128 0
+ties 0
+reversals 0
+unique sha256 480
+unique wsha 480
+unique ssha 480
+920dccf2d4bd2d371323cb85b9cffc94a44f7d06a49e6c2db63d7239f1ef8666 data/real.npz
+61cdbc349e604b9c8ec5d038a824c0a4f6bd82c9daf841985bc32304f0dd0c9f data/trials.csv

@@ -1,0 +1,7 @@
+{
+  "checked_signed_queries": 216000,
+  "nonshake_test_mutation": "unchanged memories and predictions",
+  "verified_codes": 900,
+  "direct_distance_examples": 240,
+  "numpy": "2.3.5"
+}

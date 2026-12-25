@@ -1,0 +1,8 @@
+compute-node
+Fri Dec 25 10:03:36 AM UTC 2026
+narrow/keys.npz: OK
+narrow/probes.npy: OK
+docs/narrow.md: OK
+NVIDIA H100 80GB HBM3 2.7.1+cu128
+frozen encoders 42 max difference 0.0 shape (14848, 8)
+Fri Dec 25 10:03:40 AM UTC 2026

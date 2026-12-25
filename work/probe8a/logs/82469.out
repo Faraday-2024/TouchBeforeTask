@@ -1,0 +1,16 @@
+compute-node
+Fri Dec 25 09:33:09 AM UTC 2026
+mujoco 3.3.2 numpy 1.26.4
+objects 512 sec 3.5
+objects 1024 sec 7.0
+objects 1536 sec 10.5
+objects 2048 sec 14.0
+objects 2560 sec 17.4
+objects 3072 sec 20.9
+objects 3584 sec 24.4
+objects 4096 sec 27.9
+train targets [0.26092491 1.28970432 5.05825853] [3.14515996 8.51247025 6.15344524] held response ranges [0.00305161 1.02469826 1.34387792] [3.37451605 8.75738215 1.81534991]
+OK (4352, 160, 6) (4352, 3, 160, 4)
+e1bece5be760ce6c405eb995031ede48df90ddb9c4ec7aea3e8146d46ad9360a  data/experience.npz
+bf4d606d9eb8fa7aafcd8a1b85d653908b93be521609eec39b5c87c8bb2998a6  data/held.npz
+Fri Dec 25 09:33:39 AM UTC 2026

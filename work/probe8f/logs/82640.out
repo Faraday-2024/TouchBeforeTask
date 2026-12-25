@@ -1,0 +1,7 @@
+compute-node
+Fri Dec 25 12:09:22 PM UTC 2026
+verified 630 max relative 2.3468071e-07
+32f24a982ad49a3eb690c5ea6999d1845a0acb0136428337fe0d101ae64b72f6  results/reload.csv
+PASS: 1560 probe settings, 3120 signed predictions per block family, 15600 price rows
+PASS: 22 paired decision checks
+Fri Dec 25 12:09:36 PM UTC 2026

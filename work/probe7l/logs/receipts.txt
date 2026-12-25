@@ -1,0 +1,7 @@
+audit all hit dates, thresholds, totals, means and mixture verified.
+reuse all hit dates, thresholds, totals, means and mixture verified.
+Sample mixture crossover, reuse vs never 0.039282
+Sample mixture crossover, reuse vs floor4 0.248219
+Sample mixture crossover, reuse vs each4 0.314114
+All dynamic receipts and indistinguishable A-only comparisons matched.
+Independent count check, missing 254 = 1 early + 253 later, false positives 4 and 256.

@@ -1,0 +1,2 @@
+202 interactive settings, six presets and plot bounds checked.
+101 additional rate mixtures and all three reference marks checked.

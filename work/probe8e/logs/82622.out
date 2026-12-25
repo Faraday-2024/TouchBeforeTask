@@ -1,0 +1,59 @@
+compute-node
+Fri Dec 25 11:30:22 AM UTC 2026
+docs/protocol.md: OK
+data/trials.csv: OK
+data/real.npz: OK
+src/shared.py: OK
+src/learn.py: OK
+train.sbatch: OK
+2.7.1+cu128 NVIDIA H100 80GB HBM3
+trained 0 cornflakes 0 11 7.6
+trained 0 cornflakes 0 37 11.6
+trained 0 cornflakes 0 83 15.6
+trained 1 cornflakes 1 11 19.7
+trained 1 cornflakes 1 37 23.7
+trained 1 cornflakes 1 83 27.7
+trained 2 cornflakes 2 11 31.8
+trained 2 cornflakes 2 37 35.8
+trained 2 cornflakes 2 83 39.8
+trained 3 empty 0 11 43.9
+trained 3 empty 0 37 47.9
+trained 3 empty 0 83 52.0
+trained 4 empty 1 11 56.0
+trained 4 empty 1 37 60.0
+trained 4 empty 1 83 64.1
+trained 5 empty 2 11 68.1
+trained 5 empty 2 37 72.1
+trained 5 empty 2 83 76.2
+trained 6 gummies 0 11 80.2
+trained 6 gummies 0 37 84.3
+trained 6 gummies 0 83 88.3
+trained 7 gummies 1 11 92.4
+trained 7 gummies 1 37 96.4
+trained 7 gummies 1 83 100.4
+trained 8 gummies 2 11 104.5
+trained 8 gummies 2 37 108.5
+trained 8 gummies 2 83 112.5
+trained 9 rice 0 11 116.6
+trained 9 rice 0 37 120.6
+trained 9 rice 0 83 124.7
+trained 10 rice 1 11 128.8
+trained 10 rice 1 37 132.8
+trained 10 rice 1 83 136.8
+trained 11 rice 2 11 140.9
+trained 11 rice 2 37 144.9
+trained 11 rice 2 83 148.9
+trained 12 vitamins 0 11 153.0
+trained 12 vitamins 0 37 157.1
+trained 12 vitamins 0 83 161.1
+trained 13 vitamins 1 11 165.2
+trained 13 vitamins 1 37 169.2
+trained 13 vitamins 1 83 173.2
+trained 14 vitamins 2 11 177.3
+trained 14 vitamins 2 37 181.3
+trained 14 vitamins 2 83 185.4
+450 270 185.5
+36b57abe5b75271c4e5f6e982c18798bc9f1ae20f35b36c19989b3aae3823a90  results/codes.npz
+bc6e01f6a3a16154507df3b4fdf3d4573a196840564084c62e964bfde51b4516  results/heads.npz
+03cbd1621b60db73d97a89075a5f9cb2533a3bfe434c0ca989e35166a4114351  results/training.csv
+Fri Dec 25 11:33:29 AM UTC 2026

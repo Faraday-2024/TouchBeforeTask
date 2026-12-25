@@ -1,0 +1,2 @@
+All calibration cutoffs, cost accounting, event scoring and exposure matches passed.
+Masked feedback, true scores and event metadata. 24576 choices unchanged. 07A baseline detectors agree.

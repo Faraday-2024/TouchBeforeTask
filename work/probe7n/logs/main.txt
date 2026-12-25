@@ -1,0 +1,17 @@
+2026-12-25T15:40:35.2293348+08:00
+band phase 0 parameters 0.2 0.9 val 0.0223919
+band phase 1 parameters 0.2 0.7 val 0.0194607
+finished band
+period phase 0 parameters 8 0 val 0.0301678
+period phase 1 parameters 8 0 val 0.0359852
+finished period
+geom phase 0 parameters 0.12 0 val 0.0310362
+geom phase 1 parameters 0.2 0 val 0.0388292
+finished geom
+finished pool
+finished flat
+finished none
+finished guard
+finished known
+finished learn
+2026-12-25T15:40:59.7080963+08:00

@@ -1,0 +1,34 @@
+compute-node
+Fri Dec 25 11:36:48 AM UTC 2026
+docs/protocol.md: OK
+data/trials.csv: OK
+data/real.npz: OK
+src/shared.py: OK
+src/learn.py: OK
+train.sbatch: OK
+carry 1.0 1.0 1.0 0.0 0.0
+source_prior 0.8193 1.487 1.1531 1.0 1.0
+ridge 0.4452 1.7424 1.0938 1.0 1.0
+fresh1 4.1451 4.1451 4.1451 0.0 0.0
+prior_gate1 0.8545 1.047 0.9508 0.7192 0.2344
+fresh4 1.3512 1.3512 1.3512 0.0 0.0
+prior_gate4 0.8212 1.0463 0.9338 0.7707 0.2071
+prior_self 0.7295 1.2032 0.9663 0.7466 0.4051
+memory 0.6838 2.0596 1.3717 1.0 1.0
+source_average_pred 0.8268 1.5213 1.1741 1.0 1.0
+wrong_record 0.8222 2.0552 1.4387 1.0 1.0
+self 0.6431 1.2178 0.9304 0.7799 0.2655
+template_self 0.6824 1.497 1.0897 0.7466 0.4051
+time_shuf 0.9114 1.1239 1.0177 0.1419 0.1562
+gate1 0.7427 1.182 0.9623 0.601 0.2478
+bias1 4.03 4.4628 4.2464 1.0 1.0
+gate4 0.6976 1.0813 0.8895 0.6473 0.1564
+bias4 1.2699 1.4438 1.3568 1.0 1.0
+buy 0.7301 1.0748 0.9025 0.6906 0.127
+uniform 0.7376 1.103 0.9203 0.5933 0.1788
+9d248f6e688b3d018046327872646f6de0547f4cf3c31cb8ec72fcff99918dc5  results/diag_blocks.csv
+6404a2beaa9be37313214d19acb405e58e0fa1f9107077531e7a4d712b27ac6a  results/diag.csv
+1d4b8441bcf11603a0b6bcc8e3f22e59992bbb89d73ea2fa5235214ff7cb1fc0  results/diag_summary.csv
+1b6665788344b2388ea82b80c170c2df292798edfd62d43c82f9c678b36d310f  results/selection.csv
+cc26b8c537c40daa933cd982dc42ef9b03363757ee25c5fbf3e24e38e74fef2b  results/trajectory.npz
+Fri Dec 25 11:36:49 AM UTC 2026

@@ -1,0 +1,5 @@
+10368 ledgers; 6564 predictions; matched-budget expectation via cyclic shifts checked.
+Both regression fits match augmented least squares.
+Masked unpurchased data, future mutation and score chronology verified. 21504 weights, worst discrepancy 3.0576719012298526e-07
+Explicit boundary integration matched the online observer. Largest difference 1.942890293094024e-15
+2026-12-25T14:26:36+08:00 Saved supported 10

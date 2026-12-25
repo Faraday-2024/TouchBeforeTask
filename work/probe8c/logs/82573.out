@@ -1,0 +1,63 @@
+compute-node
+Fri Dec 25 10:39:11 AM UTC 2026
+b186c314ed0af92117ed23e61eb36dd5e05c0b7c060f0870b9372f37628d8c64  src/scores2.py
+sweep stop 0.0723 0.0723 0.0
+sweep repeatL 0.11253 0.07253 1.0
+sweep repeatR 0.11219 0.07219 1.0
+sweep matchL 0.08794 0.04794 1.0
+sweep matchR 0.0915 0.0515 1.0
+sweep standardL 0.08857 0.04857 1.0
+sweep standardR 0.07889 0.03889 1.0
+sweep both 0.08539 0.00539 2.0
+sweep direct 0.0749 0.03125 1.09115
+sweep directMargin 0.07209 0.07025 0.0459
+sweep directWeak 0.0478 0.03645 0.28369
+sweep replay 0.03894 0.01799 0.52376
+sweep replayMargin 0.07272 0.07168 0.02604
+sweep replayWeak 0.05653 0.04875 0.19434
+sweep paths 0.04287 0.01808 0.61979
+sweep noCmd 0.0411 0.01918 0.54818
+sweep permute 0.0723 0.0723 0.0
+sweep forecast 0.06442 0.03733 0.67725
+sweep opposite 0.08258 0.06163 0.52376
+sweep matched 0.04082 0.01987 0.52376
+sweep standard 0.0409 0.01995 0.52376
+sweep repeated 0.08208 0.06113 0.52376
+sweep oracle 0.01036 0.00308 0.18197
+sweep random 0.07903 0.05808 0.52376
+sweep perPairRandom 0.06816 0.04721 0.52376
+sweep prestandard 0.00539 0.00539 0.0
+pulse stop 0.00817 0.00817 0.0
+pulse repeatL 0.04809 0.00809 1.0
+pulse repeatR 0.04819 0.00819 1.0
+pulse matchL 0.04222 0.00222 1.0
+pulse matchR 0.04195 0.00195 1.0
+pulse standardL 0.04699 0.00699 1.0
+pulse standardR 0.04648 0.00648 1.0
+pulse both 0.08171 0.00171 2.0
+pulse direct 0.01987 0.00465 0.3807
+pulse directMargin 0.00934 0.00689 0.0612
+pulse directWeak 0.01826 0.00667 0.28971
+pulse replay 0.00875 0.00765 0.02751
+pulse replayMargin 0.00926 0.00761 0.04134
+pulse replayWeak 0.01566 0.00624 0.23551
+pulse paths 0.00822 0.00817 0.0013
+pulse noCmd 0.00849 0.00797 0.01302
+pulse permute 0.00817 0.00817 0.0
+pulse forecast 0.0082 0.00817 0.00081
+pulse opposite 0.00877 0.00767 0.02751
+pulse matched 0.00869 0.00759 0.02751
+pulse standard 0.00926 0.00815 0.02751
+pulse repeated 0.00927 0.00817 0.02751
+pulse oracle 0.00332 0.00084 0.06201
+pulse random 0.00909 0.00799 0.02751
+pulse perPairRandom 0.00906 0.00796 0.02751
+pulse prestandard 0.00171 0.00171 0.0
+primary passed? True
+stop 0.03336 0.02305 0.0448
+direct 0.03595 0.03109 0.04126
+directWeak 0.00886 0.00292 0.01553
+replayWeak 0.01759 0.01032 0.02563
+paths 0.00393 0.00028 0.00779
+random 0.04008 0.03256 0.04833
+Fri Dec 25 10:39:14 AM UTC 2026

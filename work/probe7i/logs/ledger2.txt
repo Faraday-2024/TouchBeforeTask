@@ -1,0 +1,4 @@
+All 7920 full run charges reconciled.
+primary 1820 windows. Scalar choices, gain interactions, and quota permutations independently match.
+shift 1056 windows. Scalar choices, gain interactions, and quota permutations independently match.
+512 prefixes. Same initial observation and pre-restoration states as applicable.

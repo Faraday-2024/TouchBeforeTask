@@ -1,0 +1,14 @@
+compute-node
+Fri Dec 25 11:07:53 AM UTC 2026
+future 7.390377998352051
+recon 7.402896404266357
+shuffle 7.356577396392822
+delta 0.13702546060085297
+delta_shuffle 0.14679370820522308
+pre 7.392247200012207
+latent 0.10300049185752869
+rank 0.6929818391799927
+weak 7.286933422088623
+random 0.0
+ok: held-out future and an unseen channel cannot change any written memory in this test
+Fri Dec 25 11:07:55 AM UTC 2026

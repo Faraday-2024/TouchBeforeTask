@@ -1,0 +1,15 @@
+2026-12-25T16:39:36.7145455+08:00
+burst 48 4 0 0.75 0.85 0.0780196
+period 16 1 0 0.75 0.85 0.0780137
+random 24 1 0 0.75 0.85 0.0780785
+threshold 1 1 0.3 0.3 0.85 0.0775208
+never complete
+recover complete
+brief complete
+renew complete
+pulse complete
+early complete
+reverse complete
+fast complete
+spoof complete
+2026-12-25T16:39:56.1851928+08:00

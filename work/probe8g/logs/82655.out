@@ -1,0 +1,85 @@
+compute-node
+Fri Dec 25 12:29:34 PM UTC 2026
+docs/development.md: OK
+docs/protocol.md: OK
+docs/source.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+data/codes.npz: OK
+data/ctrl_codes.npz: OK
+data/scenario.csv: OK
+data/decision.npz: OK
+data/comparison.csv: OK
+src/shared.py: OK
+src/core.py: OK
+src/policy.py: OK
+src/network.py: OK
+src/test.py: OK
+test.sbatch: OK
+policy.sbatch: OK
+network.sbatch: OK
+2.7.1+cu128 NVIDIA H100 80GB HBM3
+done fold 0 7.7
+done fold 1 14.1
+done fold 2 20.4
+done fold 3 26.8
+done fold 4 33.1
+done fold 5 39.5
+done fold 6 45.9
+done fold 7 52.3
+done fold 8 58.6
+done fold 9 65.0
+done fold 10 71.4
+done fold 11 77.8
+done fold 12 84.2
+done fold 13 90.6
+done fold 14 96.9
+done fold 15 103.3
+done fold 16 109.7
+done fold 17 116.1
+done fold 18 122.5
+done fold 19 128.9
+done fold 20 135.3
+done fold 21 141.7
+done fold 22 148.1
+done fold 23 154.5
+done fold 24 160.9
+done fold 25 167.3
+done fold 26 173.7
+done fold 27 180.1
+done fold 28 186.5
+done fold 29 192.9
+wrote 540 570 193.0
+3687c3fd33fb31d1045e71dd8ffd775bb7af221d23b9cef4f7b639e91f5811d2  results/fit.csv
+bd8b16999b6c207aa179c4c168402ef32bb44bd5881509f6b2bcb6d035902386  results/frozen.npz
+6c5f4292e3ca2793103df34112875dd03d04eb36a13746b879496c56e7655ff0  results/weights0.pt
+3f45bae5778bac8aa6f7176ffd5decdeebfa7e1b14a41b56e9f2b4c55d1e6fa7  results/weights10.pt
+e8b549d4e0cfd4b6013d8bb45b3a0812996787f9fb3b2abbfeea63bd0c870bfd  results/weights11.pt
+8d68d9601343ef75b1d2ee73a3a043a483d4d0707de0e4206e3f042f520ba56f  results/weights12.pt
+77e7d5ad3286bc41451ba8fa7282cc159f5508e28affa9065e7e41454d98d779  results/weights13.pt
+863c5d2d80675eab78bcf0fdd1a5f6bf9ffeef1406f166088dcb7b27c1974fbc  results/weights14.pt
+fa1e0af70ee86fd746402cc52ae1692f75cfe12bc123fdc6478cd5a7ad62cc40  results/weights15.pt
+8f8a4bca50e135fe2630b49a92ad94fc793fb706f4cc579f7ffe6400dd00c0dc  results/weights16.pt
+7b369dd6655a513cb314f739b7b8a717486559de525b734ac42d4c1521f5ec1c  results/weights17.pt
+c6495339cc8ef41acd63170536f076ce6def1acf32a9d07ed9ffa21b5b69519b  results/weights18.pt
+697e5d81f3766f085c01b0b7cb4bac56e11c52a138a95c4380564a8470db5f0d  results/weights19.pt
+8d9d2083a77bacb28601c214ac32f78ebea27e033ce8c00f37c25c87edc37e9e  results/weights1.pt
+449ddc5abdfcc2fbcebcb07ae82a0b473a266d59ee85ca600e70f92cb71eb9e3  results/weights20.pt
+e972ac949e4881b84b2f9d861ce8a6e76cfad8d3d24ee6dd33deb373d5ea972a  results/weights21.pt
+7c2ca3d6ce2cacb8ee38909a6f9590403e7af7630b3418c8fac840d22f7bdcd6  results/weights22.pt
+58d1f3e6d4e51c0cf8a33fdb19623eda06b12534a99b8cf6902b75a68bc4e6b3  results/weights23.pt
+33051e6da55863a495b6161b7f500e781e614361779867fff48cdb998c0241ab  results/weights24.pt
+ae7face1f5ad33fd36fc7393dab9984332074e156de35206a2f95288db51241a  results/weights25.pt
+fcd89030aa75fcc6b93163cb8a9e63df64408d1cc18e12f84e4d4c3b6b3824ff  results/weights26.pt
+561900af7a0d94741dcad716499857ccd3178ae88c33d97e5bd3f7d6efed428f  results/weights27.pt
+8a1826fae8e24af215c66bf5c15c192d96afd6934d7f4b34ccc97a19f8e1c261  results/weights28.pt
+4057c24578cd3f025c4ac50f3782974c423fb0743d0b9769c7abda5abef522ac  results/weights29.pt
+18f1d33854f35c8bf30444c32750d8927515b3ddd4ac4cbc816b4c5ec03e1dd8  results/weights2.pt
+94c46e4fda1f9eb7d519ba78e03278cec4aa9a32dea9dde4085ccc7685fe19e6  results/weights3.pt
+ecbea21ea4943a54645a74dbc7f8e4d1a7b8b6b70f86b7a2bf9d6593a7fe961e  results/weights4.pt
+a362bbb6773f37bae27dcf134349645862c9db7c9efc0b237b64bcbf9cf812af  results/weights5.pt
+58089d9679bdff1e33735422e23f22a88ff6e88b92736c376fd88e0d72d3632d  results/weights6.pt
+d861eb6d31906d4126ec7bad96e73ef6aceeb3636b8600dd88f20c9647984862  results/weights7.pt
+c0d0dc03abf1d1489347aa89a4f9ee30b52fd0b60f802c8501b8a24b8b078a11  results/weights8.pt
+99baae4f86489bc1461bcd54c8d8f75745b55d59881a1ae3c3ec6988eddf6418  results/weights9.pt
+Fri Dec 25 12:32:49 PM UTC 2026

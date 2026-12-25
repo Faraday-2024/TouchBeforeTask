@@ -1,0 +1,20 @@
+2026-12-25T12:09:18+08:00 trial7g 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:09:40+08:00 stable checked 576
+2026-12-25T12:10:04+08:00 temp_s checked 1152
+2026-12-25T12:10:25+08:00 temp_p checked 1728
+2026-12-25T12:10:53+08:00 perm_s checked 2304
+2026-12-25T12:11:22+08:00 perm_p checked 2880
+Traceback (most recent call last):
+  File ".\work\probe7g\src\trial7g.py", line 111, in <module>
+    if __name__=='__main__':execute('trial7g',simulate)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7e\src\experiment7e.py", line 143, in execute
+    try:fn()
+        ^^^^
+  File ".\work\probe7g\src\trial7g.py", line 107, in simulate
+    rows+=evaluate(w,lib.m,case,event,h,pols)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7g\src\trial7g.py", line 84, in evaluate
+    assert (end+384<=T).all()
+           ^^^^^^^^^^^^^^^^^^
+AssertionError

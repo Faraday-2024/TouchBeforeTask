@@ -1,0 +1,18 @@
+Thu Dec 24 05:56:55 PM UTC 2026
+compute-node
+47f6b62a6dd1f587ab624ae305e925e09dba18a7c285b3a78788c6d378167774  src/active.py
+4158f36a03d7aee3ae46b54a96fa535510dcf357c0a613bc822faafdde05adc9  src/audit.py
+231d155c96cc5aa7b81f346080da3e211173fa1fa50c21363efd3f974b615497  src/belief.py
+45797a051cf7b93539e7e82e13dbe559b57826869d84c98a7f92b67b333d41eb  src/controller.py
+c544ca4deef3c0c1811ee1d6b5272fc8fb57860194de3b1f9c3bdf8e5cc95e78  src/experiment.py
+c4c4aeadbbd0cdd7ed40c74d3fdb429d83de066586182aadc457b58657587314  src/extra.py
+af5a276065228c61e4cbfdfb5b5d5c1b066b882e579624aa2bfa68308cdda726  src/mechanism.py
+def79a384b9644e6cc364381e9c42388491b84a54603edb6c944b43679deea2e  src/timing.py
+842f0936decffd3acc097891ebb4ea9bde78540e99cbb7b8609706b831c7ac6d  run.sbatch
+302ad8560804045827592e71da0a37d592fca871f97350e28e4d39f19ffa1f48  docs/plan.md
+a0ecf4a7efa37eb4da656fe2b11e540c3f55ac3a0a531a2c35401ae0d8402401  results/bank.csv
+plan 400 0.0013021 0.08 0.99 iterations 1372 residual 9.912541898415839e-10
+One observation lower bound 0.8310683648459384 last positive grid point 0.71
+contrasts 4970 flips 42 shortest 5
+isolated replay 98304 max difference 2.7755575615628914e-17
+Thu Dec 24 05:57:00 PM UTC 2026

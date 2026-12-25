@@ -1,0 +1,7 @@
+2026-12-25T11:13:40+08:00 time 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:13:56+08:00 brief_s ok
+2026-12-25T11:14:07+08:00 brief_p ok
+2026-12-25T11:14:23+08:00 fade_s ok
+2026-12-25T11:14:39+08:00 fade_p ok
+2026-12-25T11:14:39+08:00 3456 sequence-policy pairs written.
+2026-12-25T11:14:41+08:00 time_ 3456 cases by policy by replicate. Reconciled total charges and common activation.

@@ -1,0 +1,10 @@
+2026-12-25T11:58:48+08:00 stable matched through first additional contact
+2026-12-25T11:59:03+08:00 r0_s matched through first additional contact
+2026-12-25T11:59:16+08:00 r0_p matched through first additional contact
+2026-12-25T11:59:29+08:00 r60_s matched through first additional contact
+2026-12-25T11:59:42+08:00 r60_p matched through first additional contact
+2026-12-25T11:59:55+08:00 r100_s matched through first additional contact
+2026-12-25T12:00:07+08:00 r100_p matched through first additional contact
+Matched diagnostics\repair_series.csv
+Matched diagnostics\repair_summary.csv
+Matched diagnostics\repair_paired.csv

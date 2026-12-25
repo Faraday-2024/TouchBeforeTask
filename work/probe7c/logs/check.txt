@@ -1,0 +1,4 @@
+Reduced rule verified for all 96 channel/remaining/code combinations.
+Independent value replay; hidden state, unchosen feedback and unbought readings masked: 24576 steps.
+All online prefixes invariant to a changed suffix; challenge detector matches 07B.
+All six mixed-null randomized calibration checks passed.

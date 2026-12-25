@@ -1,0 +1,13 @@
+compute-node
+Fri Dec 25 10:38:23 AM UTC 2026
+reuse/actors.npz: OK
+reuse/calibration.npy: OK
+375c6c6e4f811036d7556a4808d0ff8ee067e225364c7744cd9e44d22bf35e24  src/commit2.py
+790d8d2d1cda29879c676d27cf3e61f957659826bc527ac1ac54ff3792e9ee91  src/held2.py
+cc8f3e03f580a5dddb8c0fe8b91c2a544e81788fdb9ada0c43a277aa01331a1b  src/target.py
+locked 30
+2cb84378e241ba3fe120b28c2313f5e6d78d28b73eb3b10a66721b9929a28a41  reuse/decisions.npz
+59e163d79317855c4fb6094d12233b874025a295fe3c4b25f8488331ce6fa178  reuse/gains.npz
+checked selected measurements 614400
+outcomes measured 4096
+Fri Dec 25 10:38:31 AM UTC 2026

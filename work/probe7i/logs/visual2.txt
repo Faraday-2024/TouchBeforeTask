@@ -1,0 +1,6 @@
+0 按当前权重，平均总损失最低的是「总是允许再买」。
+1 按当前权重，平均总损失最低的是「等待日常验证」。
+2 按当前权重，平均总损失最低的是「总是允许再买」。
+3 按当前权重，平均总损失最低的是「等待日常验证」。
+4 presets, zero weights, 10201 weight combinations verified without a browser
+All 3 duration contrasts checked

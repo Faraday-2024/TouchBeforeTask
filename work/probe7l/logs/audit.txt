@@ -1,0 +1,3 @@
+Audited every full ledger, rescheduled budget, unchanged negative controls, common schedules and prefix counts.
+Replayed 451584 masked decisions with 781 reference purchases. 07J filter matched.
+All 769 possible boundaries explicitly marginalized. Largest discrepancy 7.216449660063518e-16

@@ -1,0 +1,6 @@
+PASS remote outputs 29
+PASS purchase_summary 20
+PASS writer_summary 36
+PASS pairs_by_surface 160
+PASS pairs_summary 16
+PASS swap, cell and energy decompositions

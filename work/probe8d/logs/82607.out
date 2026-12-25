@@ -1,0 +1,48 @@
+compute-node
+Fri Dec 25 11:16:18 AM UTC 2026
+data/real.npz: OK
+data/trials.csv: OK
+docs/protocol.md: OK
+docs/interventions.md: OK
+src/common.py: OK
+src/train.py: OK
+src/score.py: OK
+src/intervene.py: OK
+src/audit.py: OK
+src/extract.py: OK
+src/download.py: OK
+src/raw.py: OK
+train.sbatch: OK
+intervene.sbatch: OK
+fold 3 cornflakes vitamins
+fold 4 empty gummies
+fold 5 empty rice
+fold 7 gummies rice
+max relative error 0.00024026308
+future original 0.57877 1.34219
+future permute 0.57086 1.36427
+future mean 0.56626 1.38088
+future baseline 0.57203 1.44827
+recon original 0.56989 1.23098
+recon permute 0.56854 1.23266
+recon mean 0.57035 1.24215
+recon baseline 0.58056 1.27473
+shuffle original 0.51839 1.23774
+shuffle permute 0.50945 1.21782
+shuffle mean 0.50737 1.22387
+shuffle baseline 0.50731 1.36872
+delta original 0.48856 1.19498
+delta permute 0.49081 1.20301
+delta mean 0.49214 1.22224
+delta baseline 0.5 1.15121
+delta_shuffle original 0.4871 1.20262
+delta_shuffle permute 0.48796 1.21811
+delta_shuffle mean 0.48859 1.27232
+delta_shuffle baseline 0.5 1.16528
+random original 0.49847 1.31588
+random permute 0.49832 1.28842
+random mean 0.49519 1.28647
+random baseline 0.49973 1.45485
+59befdd4137d2b680cfa3e8ef9c14cec9e53211175c5477ad912a343ba904816  results/intervene.csv
+8ac4a75873f0a058a2e634fc00f0f17bc192b1483f0d88c5fbfce8526699c00a  results/reload.csv
+Fri Dec 25 11:16:23 AM UTC 2026

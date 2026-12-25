@@ -1,0 +1,2 @@
+Verified frozen thresholds and 2688 sequence scores.
+Labels and scoring outcomes removed. All 24576 choices replayed with identical detector traces and counts.

@@ -1,0 +1,12 @@
+2026-12-25T15:51:05.1914968+08:00
+8 best fixed k 44
+8 pairs 64
+8 pairs 128
+8 pairs 192
+8 pairs 256
+96 best fixed k 48
+96 pairs 64
+96 pairs 128
+96 pairs 192
+96 pairs 256
+2026-12-25T15:51:35.2326726+08:00

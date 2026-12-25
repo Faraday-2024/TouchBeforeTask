@@ -1,0 +1,25 @@
+2026-12-25T12:45:31+08:00 trial8 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:45:46+08:00 851201 709 complete decision windows
+2026-12-25T12:45:51+08:00 851201 matched actions and bills
+2026-12-25T12:46:02+08:00 852201 737 complete decision windows
+2026-12-25T12:46:07+08:00 852201 matched actions and bills
+2026-12-25T12:46:18+08:00 853201 751 complete decision windows
+2026-12-25T12:46:22+08:00 853201 matched actions and bills
+2026-12-25T12:46:23+08:00 2197 fit observations, model frozen
+2026-12-25T12:47:00+08:00 861401 571 complete decision windows
+2026-12-25T12:47:04+08:00 861401 matched actions and bills
+2026-12-25T12:47:43+08:00 862401 587 complete decision windows
+2026-12-25T12:47:46+08:00 862401 matched actions and bills
+2026-12-25T12:48:22+08:00 863401 589 complete decision windows
+2026-12-25T12:48:25+08:00 863401 matched actions and bills
+2026-12-25T12:49:00+08:00 864401 573 complete decision windows
+2026-12-25T12:49:03+08:00 864401 matched actions and bills
+2026-12-25T12:49:42+08:00 865401 585 complete decision windows
+2026-12-25T12:49:46+08:00 865401 matched actions and bills
+2026-12-25T12:49:47+08:00 5720 trajectories and 2905 test windows
+Verified trial8 4 tables so far
+2026-12-25T12:49:48+08:00 stats8 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:49:53+08:00 5720 episodes, charges and equal first trigger verified
+2026-12-25T12:50:01+08:00 2905 decisions scored, reassignment within each condition and channel
+Verified score8 10 tables so far
+Matched 10 computed CSV files with SHA-256.

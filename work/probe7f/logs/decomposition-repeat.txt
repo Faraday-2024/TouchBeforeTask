@@ -1,0 +1,4 @@
+Matched diagnostics\decomposition.csv
+2026-12-25T12:00:20+08:00 All identities matched within 1e-14.
+Matched diagnostics\identity.csv
+2026-12-25T12:00:23+08:00 2880 hidden and 320 reading-only probabilities matched.

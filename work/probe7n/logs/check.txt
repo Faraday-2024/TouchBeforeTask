@@ -1,0 +1,8 @@
+2026-12-25T15:49:48.2784186+08:00
+36 EM fits with mixed patterns verified
+{'k': 0, 'grid': 2412, 'coarse_gaps': 0, 'value': np.float64(11.242921350376573), 'fine': np.float64(11.243045842068282), 'lattice_max': np.float64(6.661338147750939e-16)}
+{'k': 12, 'grid': 2412, 'coarse_gaps': 0, 'value': np.float64(9.48270227891153), 'fine': np.float64(9.482702278911532), 'lattice_max': np.float64(6.106226635438361e-16)}
+{'k': 24, 'grid': 2412, 'coarse_gaps': 0, 'value': np.float64(10.16709548944196), 'fine': np.float64(10.167110656614623), 'lattice_max': np.float64(5.273559366969494e-16)}
+{'k': 36, 'grid': 2412, 'coarse_gaps': 0, 'value': np.float64(10.394344986938645), 'fine': np.float64(10.395003654187624), 'lattice_max': np.float64(5.551115123125783e-16)}
+saved checked 4
+2026-12-25T15:49:50.4791029+08:00

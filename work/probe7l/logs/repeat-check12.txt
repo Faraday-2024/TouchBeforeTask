@@ -1,0 +1,4 @@
+10752 non-value control ledgers matched before/after duration correction.
+Audited every full ledger, rescheduled budget, unchanged negative controls, common schedules and prefix counts.
+Replayed 451584 masked decisions with 1831 reference purchases. 07J filter matched.
+All 769 possible boundaries explicitly marginalized. Largest discrepancy 7.216449660063518e-16

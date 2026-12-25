@@ -1,0 +1,7 @@
+Both conditional mean tables match 07C.
+Validation order statistics verified, gate = 0.9628810111390504
+Old task request, pad and paid review identical to 06 controller on 24576 steps.
+Common arms identical under independent challenge runner.
+Unbought readings poisoned and unchosen outcomes removed for value, 24576 steps.
+Suffix replacement left all 7 policy prefixes unchanged.
+Independently integrated actual cost matrices: 5254 opportunities, 44 purchases.

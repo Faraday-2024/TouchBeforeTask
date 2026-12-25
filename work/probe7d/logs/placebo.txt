@@ -1,0 +1,8 @@
+2026-12-25T10:42:41+08:00 start challenge 0.9628810111390504
+2026-12-25T10:42:53+08:00 stable blind control matched
+2026-12-25T10:43:10+08:00 mix blind control matched
+2026-12-25T10:43:23+08:00 iid_s blind control matched
+2026-12-25T10:43:36+08:00 iid_p blind control matched
+2026-12-25T10:43:48+08:00 rev_s blind control matched
+2026-12-25T10:44:01+08:00 rev_p blind control matched
+2026-12-25T10:44:05+08:00 check_ 5376 series, 296 contrasts. Accounting checked.

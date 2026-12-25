@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File ".\work\probe7c\src\challenge.py", line 3, in <module>
+    from analyze import read,paired,column
+ImportError: cannot import name 'column' from 'analyze' (.\work\probe6\src\analyze.py)

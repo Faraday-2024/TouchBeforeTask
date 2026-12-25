@@ -1,0 +1,23 @@
+compute-node
+Fri Dec 25 10:37:43 AM UTC 2026
+docs/reuse.md: OK
+reuse/first.npy: OK
+reuse/paid.npy: OK
+reuse/params.npy: OK
+3169b9b182e95911a72ede8beaa3621afa16706fb9445c3c2b91b228cf42ab57  src/relabel.py
+93ad30a6678ae46b492d7e8c931289c2669db245b350d94296edb13daa392940  src/encode2.py
+leave-one-out R2 [0.85832219 0.90389135]
+NVIDIA H100 80GB HBM3 (15, 16384, 59) (15, 16384, 7)
+step 1 mean loss 0.30808025598526
+step 201 mean loss 0.0510205402970314
+step 401 mean loss 0.043370865285396576
+step 601 mean loss 0.04892393946647644
+step 801 mean loss 0.044518958777189255
+step 1001 mean loss 0.05292486771941185
+step 1201 mean loss 0.05511019751429558
+step 1400 mean loss 0.026608344167470932
+policies frozen 15
+parameters (15, 5, 4)
+NVIDIA H100 80GB HBM3 2.7.1+cu128
+frozen encoders 3 max difference 0.0 shape (18944, 8)
+Fri Dec 25 10:37:51 AM UTC 2026

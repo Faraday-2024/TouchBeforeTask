@@ -1,0 +1,149 @@
+compute-node
+Fri Dec 25 12:35:41 PM UTC 2026
+docs/development.md: OK
+docs/protocol.md: OK
+docs/source.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+data/codes.npz: OK
+data/ctrl_codes.npz: OK
+data/scenario.csv: OK
+data/decision.npz: OK
+data/comparison.csv: OK
+src/shared.py: OK
+src/core.py: OK
+src/policy.py: OK
+src/network.py: OK
+src/test.py: OK
+test.sbatch: OK
+policy.sbatch: OK
+network.sbatch: OK
+docs/challenge.md: OK
+src/double.py: OK
+data/pose.npz: OK
+double.sbatch: OK
+2.7.1+cu128 NVIDIA H100 80GB HBM3
+fold 0 6.6
+fold 1 11.9
+fold 2 17.2
+fold 3 22.5
+fold 4 27.8
+fold 5 33.1
+fold 6 38.4
+fold 7 43.7
+fold 8 49.1
+fold 9 54.3
+fold 10 59.7
+fold 11 65.0
+fold 12 70.3
+fold 13 75.6
+fold 14 80.9
+fold 15 86.2
+fold 16 91.6
+fold 17 96.9
+fold 18 102.2
+fold 19 107.5
+fold 20 112.9
+fold 21 118.2
+fold 22 123.5
+fold 23 128.8
+fold 24 134.1
+fold 25 139.5
+fold 26 144.8
+fold 27 150.1
+fold 28 155.4
+fold 29 160.7
+fold 30 166.0
+fold 31 171.4
+fold 32 176.7
+fold 33 182.0
+fold 34 187.3
+fold 35 192.6
+fold 36 198.0
+fold 37 203.3
+fold 38 208.6
+fold 39 214.0
+fold 40 219.3
+fold 41 224.6
+fold 42 229.9
+fold 43 235.3
+fold 44 240.6
+fold 45 246.0
+fold 46 251.3
+fold 47 256.6
+fold 48 262.0
+fold 49 267.3
+fold 50 272.6
+fold 51 278.0
+fold 52 283.3
+fold 53 288.7
+fold 54 294.0
+fold 55 299.3
+fold 56 304.7
+fold 57 310.0
+fold 58 315.4
+fold 59 320.7
+saved 900 960
+4e8f77d8758b69abf1232eb45136fa91113f98e58038a8dff94371f5726a8c24  results/pair_fit.csv
+b03629ab47429331848702298ce3e4d13f534c036445bb140dbf0019d6196b7f  results/pair_codes.npz
+9506240105afabf773670e332f545bed017cf5696652a6e96f4ed5cfe67ce635  results/pairweights0.pt
+30c81afad4cac4c991b488b1c0ca8607eefcf3929b003a3f991d2380068bd60d  results/pairweights10.pt
+2c0abbdd5882e69ba8f0107df02074a28c4532a7876eafa5e8827beb25b12fc0  results/pairweights11.pt
+6550162f836c829a39e5dba02b126c75e376a3305444b3e07a1fed8506a17d89  results/pairweights12.pt
+87a6c4e1f96d08caef4d7b680830227d29d066cefc9a1260f1f9ad869548480b  results/pairweights13.pt
+3779b55f07e7d0436cd5fe1ea9ce65b0c3698224e97807ad5e3b8e0b9ebbc5c2  results/pairweights14.pt
+e3cf0126474764bd11717c79b576e1656fb63ba67c6320f4574c9813365eb981  results/pairweights15.pt
+4f0da688dea2ed9447243e840c7b0a980570e032c54aff0934e138bdfe9ea719  results/pairweights16.pt
+6071ae7de369422b6ac4035ffe84c47ee18000f757d6725693fdb94da461b341  results/pairweights17.pt
+27791b532cb6064199fb2987bc5589498b75a87b9c19421780647c16f5a3f9bb  results/pairweights18.pt
+646f4c78343271ff779d327a53574f48c505f44d41b2136bb12ce5cbc6be4481  results/pairweights19.pt
+1947ac2b49cabd8bac852f33103318ee3594f86d194587919e2067d127fac6f6  results/pairweights1.pt
+acbd7f1825c11507a5dbc76203e5b69cef83b9b74ff386e069c8305acdbf71f5  results/pairweights20.pt
+c7e2b550a464a1eb9e462c295fd72af189453286aaaf50adb01a9b004e45b3b7  results/pairweights21.pt
+655cf11f44cf93a8a641150671ece2775a54cb156ea6a678c5588f06d2e8047f  results/pairweights22.pt
+94e5034f2d306fac014d5b2530a3983d8c161bb9956e6aa4d047d4dcfe762832  results/pairweights23.pt
+1ce849083d578238aa9522ca908b7399a55bf5ac9041d2286b5ed478108d910e  results/pairweights24.pt
+dbd0c2c9a577c5f7a8e50ab98c32e44617b12619b355b57ee08223919de4aa61  results/pairweights25.pt
+48e9ea9fee01de44cf4ea7112ab1044685728d3fe54ae6afcd278dcea09eb621  results/pairweights26.pt
+925ab4790f58c4583076200e46f2c0f66834de9c3a7217610e23a8e2269715d2  results/pairweights27.pt
+ec01579d60d2577b328b5d424551d608ecc3bbba035e108fb0dd4fcbeb7e5c55  results/pairweights28.pt
+53e32afd4056bb9d72c007722bcc84717aeffd26564627cae7168dd5f679f23f  results/pairweights29.pt
+165150e92e4f2824e63b61cf20ff86237b7df222c63bd793c99ddec1aa04c697  results/pairweights2.pt
+c3a724e873a7f02a779549322666a0715606bb009d0b23427d574da5bbd8dd28  results/pairweights30.pt
+0937aa0e8d68e35f196527a5de8b122dbaf0bb942b8a7454282212a390dde44b  results/pairweights31.pt
+352cfcdf53498d4f5bb1a34049847a18556ce1a715425fa6835a4d61622eed86  results/pairweights32.pt
+81105b57282a625f649335f2915680e6bb4a9256552def17515d6a43bae1d3f8  results/pairweights33.pt
+0065ceff342835c6563d2388b5b05d242ca0cce939fac832057d999288a501bd  results/pairweights34.pt
+fc3e537567e3d547fc22a8737cbf299e0bb59a2b5270563b327b214fa9aa3eca  results/pairweights35.pt
+6ea230137d7ca1e76905a75e9c6c84a5a829d163125e6a5de002e2eca4db5397  results/pairweights36.pt
+33723f88bde99da15b67255d8d12f0880eea44643caf76cf2a9bb964ab24051a  results/pairweights37.pt
+ee7557e72d0a7194411c6b7db22ac1380a990df9b7124921e2d3cad0fa1ffec3  results/pairweights38.pt
+a1c0289563a610077eec7da3f106e1d62c6c3b07b1ee0ba822fb4f9084a8b022  results/pairweights39.pt
+200df99a1fbf8426952cf768f78a0523bdf1a95ef34ff864b21be015d12e53c6  results/pairweights3.pt
+38d32374fb2bc4db43023b2c360db26cdc923b3f7262737a7d9b19078d815eb7  results/pairweights40.pt
+48d91d5243b4af2a517420d0211f73e7beeb44e54244087af1d5d339c455a255  results/pairweights41.pt
+0189036e26e7b1dca86603f0b1e271289e5ab4cd5753559c2f62de3c7a6d99e7  results/pairweights42.pt
+f0f82eb8a05fed91f3a0ae5a46796e15c80882550876c9bde8fa01c102cc2153  results/pairweights43.pt
+d25c361fe287c92fad2efe09e1b82e23289baf5a02880015f9ee0408b5ec58d8  results/pairweights44.pt
+933d66c32b6e3271b957d761c7ad12672220a786118dfce03dccb95acf97a12c  results/pairweights45.pt
+8ab18b6191fb0ee2ec7e6c36f0af49594a98614a0a4cab9c733ed4671e3a2128  results/pairweights46.pt
+cc336d8720f374293a34a2d93e4b49ffdb8e13572d26e2ff4a13d4cc60b4fb13  results/pairweights47.pt
+bc8d125ae14e784ae758be69ca0dcef2745a89917b683512af8606735b409df9  results/pairweights48.pt
+30c72a7385365b76dfd997db8d5239a9a94183a1c37662f43d8fa783dfe8fbae  results/pairweights49.pt
+f2c10a3144beef9c79bcb97ff1ad5194239449105bf18082fc34e924662ee9d6  results/pairweights4.pt
+06d59fc840498763490c5b0a1de6d408feee9313cf3f871b114379bb2544d0e5  results/pairweights50.pt
+db731a9d7b173cf6492553e26c7aba139622040f3fae3652ec2fee8898838cce  results/pairweights51.pt
+c21aab3c5f33bebde7a2abc07965c7f252c6c7b448185f2feefbb650b0bcba4c  results/pairweights52.pt
+e030aa87c784925e2745c028a76cd3380c2dde567d89b5a59b8228faacc1a1e6  results/pairweights53.pt
+753eaa1812e56a0fef8819226e855aae99146a1ce14c4a59802ae3ec9a9d2918  results/pairweights54.pt
+7ecf2883e6450dd9c58daad23c07e1079b2616d7f112879a6c9e92a2eff56c14  results/pairweights55.pt
+5a97954b5d666c03e0e7c57b843eee474d5483dd12c92ebc14d0606f2bd738c4  results/pairweights56.pt
+aacc99beb384411d3e3544eaba57c7aa606e9032f017c1dd8618c037b273b93e  results/pairweights57.pt
+3a8e3779529d1bbbe670b922fac2bbe0c632ee0f2f284eb5362c591756ba3a30  results/pairweights58.pt
+c8a1c602a6a2f30ffddb451f7b38ff965d4d896c6b7b18b5281c6721bbe0e4c6  results/pairweights59.pt
+0a27e5c693a5c0ef00db4837ab5640c79d348df63801889feaaa813e2094a4de  results/pairweights5.pt
+b4be28471ff42c18ee71aad6d33a8b7fc29aea5bb3c68756708efaa926424254  results/pairweights6.pt
+9f5bbc6fe5e2c2435bfe410b5a45084c889ad782cf0318a68700883793a9ffa2  results/pairweights7.pt
+820c3c343e8e3b1be1605fa8cfc235f0643699b4728fc7a4acb9be5d65715a35  results/pairweights8.pt
+33abfbc69e1ddaa0906911bab8388c584c86b68a2e356c4451c0f04c7489db91  results/pairweights9.pt
+Fri Dec 25 12:41:04 PM UTC 2026

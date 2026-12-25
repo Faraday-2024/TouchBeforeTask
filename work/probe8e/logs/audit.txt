@@ -1,0 +1,2 @@
+PASS: 300 sensor hashes, 450 codes, 270 native heads, 570 original scores and 16200 calibration rows.
+PASS: 5 aggregate tables and 26 preregistered pairwise decisions.

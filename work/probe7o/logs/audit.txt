@@ -1,0 +1,7 @@
+indistinguishable one-visit laws verified for 5 flip rates
+joint state filtering verified, max error 1.3322676295501878e-15 receipts 110
+Bellman tests 6363 maximum value error 6.217248937900877e-15
+extended mixture relative logs 18 max error 4.973799150320701e-14 largest upper-bound slack 0.05308462493471211
+fee crossover threshold 1.1305348016578258
+fee crossover strata 1.2115002192590258
+confirmed finite loss throughout all individual trials

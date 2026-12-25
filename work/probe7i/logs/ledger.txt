@@ -1,0 +1,8 @@
+All 7920 full run charges reconciled.
+Traceback (most recent call last):
+  File ".\work\probe7i\src\ledger9.py", line 82, in <module>
+    run()
+  File ".\work\probe7i\src\ledger9.py", line 44, in run
+    first=int(r['first_positive'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1.0'

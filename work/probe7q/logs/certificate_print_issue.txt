@@ -1,0 +1,9 @@
+2026-12-25T17:15:25.0955271+08:00
+Traceback (most recent call last):
+  File ".\work\probe7q\src\certificate.py", line 35, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File ".\work\probe7q\src\certificate.py", line 32, in main
+    print(label,'no check ever (all beliefs) starting',min(r['t']for r in g),'peak from period 25',next(r['fromNow'] for r in g if r['t']==25),flush=True)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

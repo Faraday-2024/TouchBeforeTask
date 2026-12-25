@@ -1,0 +1,8 @@
+1296 [('.html', 647), ('.npy', 645), ('', 3), ('.DS_Store', 1)]
+fera_piab/dynamic_test/grit-220_horizontal_228g_0.1v_0.2a_low_timeseries.npy 5103014 104855 137937
+fera_piab/dynamic_test/grit-120_vertical_502g_0.7v_3.0a_high_timeseries.npy 7959246 371522 493474
+fera_piab/dynamic_test/plastic-film_horizontal_502g_0.7v_3.0a_high_timeseries.npy 8330921 969758 1294098
+fera_piab/dynamic_test/3D-print-rough_star_395g_0.3v_0.5a_medium_timeseries.npy 12056363 982272 1297581
+npy 645 591628635 777531647
+compression {8}
+other ['fera_piab/.DS_Store', '__MACOSX/fera_piab/._.DS_Store']

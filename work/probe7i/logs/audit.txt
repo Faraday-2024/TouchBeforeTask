@@ -1,0 +1,7 @@
+2026-12-25T13:18:00+08:00 audit9 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T13:18:01+08:00 Independent least squares check passed.
+2026-12-25T13:18:37+08:00 2510 window openings, actual available pairs and deletion rules checked.
+2026-12-25T13:18:38+08:00 24 first windows x 11 arms agree between independent trajectory and fork implementations.
+2026-12-25T13:18:50+08:00 Seven prior arms each reproduced on 73728 steps.
+2026-12-25T13:19:00+08:00 Masked all unbought signals and unselected outcomes; isolated predictions and actions match.
+2026-12-25T13:19:10+08:00 Mutating future objects, signals and outcomes leaves all preceding paths unchanged.

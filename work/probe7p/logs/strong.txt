@@ -1,0 +1,8 @@
+2026-12-25T16:54:14.0300930+08:00
+best 0.75 0.75 4 32 1 0 loss 0.0660067
+mixed done
+stable done
+lag done
+both done
+late done
+2026-12-25T16:54:34.2533224+08:00

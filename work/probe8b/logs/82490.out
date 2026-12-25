@@ -1,0 +1,56 @@
+compute-node
+Fri Dec 25 09:58:24 AM UTC 2026
+data/probes.npy: OK
+data/keys.npz: OK
+docs/protocol.md: OK
+checkpoints/feedback_149.pt: OK
+checkpoints/feedback_271.pt: OK
+checkpoints/feedback_83.pt: OK
+checkpoints/future_149.pt: OK
+checkpoints/future_271.pt: OK
+checkpoints/future_83.pt: OK
+checkpoints/latent_149.pt: OK
+checkpoints/latent_271.pt: OK
+checkpoints/latent_83.pt: OK
+checkpoints/random_149.pt: OK
+checkpoints/random_271.pt: OK
+checkpoints/random_83.pt: OK
+checkpoints/rank_149.pt: OK
+checkpoints/rank_271.pt: OK
+checkpoints/rank_83.pt: OK
+checkpoints/reconstruct_149.pt: OK
+checkpoints/reconstruct_271.pt: OK
+checkpoints/reconstruct_83.pt: OK
+checkpoints/shuffle_149.pt: OK
+checkpoints/shuffle_271.pt: OK
+checkpoints/shuffle_83.pt: OK
+results/codes.npz: OK
+results/fresh.npz: OK
+checkpoints/horizontal_149.pt: OK
+checkpoints/horizontal_271.pt: OK
+checkpoints/horizontal_83.pt: OK
+checkpoints/vertical_149.pt: OK
+checkpoints/vertical_271.pt: OK
+checkpoints/vertical_83.pt: OK
+checkpoints/mixedup_149.pt: OK
+checkpoints/mixedup_271.pt: OK
+checkpoints/mixedup_83.pt: OK
+checkpoints/sensory_149.pt: OK
+checkpoints/sensory_271.pt: OK
+checkpoints/sensory_83.pt: OK
+results/repeated.npz: OK
+checkpoints/exact_149.pt: OK
+checkpoints/exact_271.pt: OK
+checkpoints/exact_83.pt: OK
+checkpoints/canonical_149.pt: OK
+checkpoints/canonical_271.pt: OK
+checkpoints/canonical_83.pt: OK
+checkpoints/vary_149.pt: OK
+checkpoints/vary_271.pt: OK
+checkpoints/vary_83.pt: OK
+169830f2f8270205c6e0cc808592d3fa6caac4d48a886e2d171c26fb84992894  src/encode.py
+84fa58f78513409acd04fea3d47ccfe4bf70fb02c81dc4217ca3ac4e7c02337b  src/train.py
+af3e5b74043ae8146a0ddaf8f8a805ffb0fb12ce8c344dc77891651c82f37194  ../08a_sensory/results/scales.npz
+NVIDIA H100 80GB HBM3 2.7.1+cu128
+frozen encoders 42 max difference 0.0 shape (14848, 8)
+Fri Dec 25 09:58:27 AM UTC 2026

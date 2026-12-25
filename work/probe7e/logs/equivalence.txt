@@ -1,0 +1,7 @@
+2026-12-25T11:15:58+08:00 equivalence 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:16:09+08:00 r35_s opportunities counted
+2026-12-25T11:16:15+08:00 r35_p opportunities counted
+2026-12-25T11:16:20+08:00 r65_s opportunities counted
+2026-12-25T11:16:26+08:00 r65_p opportunities counted
+2026-12-25T11:16:31+08:00 r85_s opportunities counted
+2026-12-25T11:16:36+08:00 r85_p opportunities counted

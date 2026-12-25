@@ -1,0 +1,26 @@
+Thu Dec 24 05:54:00 PM UTC 2026
+compute-node
+47f6b62a6dd1f587ab624ae305e925e09dba18a7c285b3a78788c6d378167774  src/active.py
+4158f36a03d7aee3ae46b54a96fa535510dcf357c0a613bc822faafdde05adc9  src/audit.py
+231d155c96cc5aa7b81f346080da3e211173fa1fa50c21363efd3f974b615497  src/belief.py
+c544ca4deef3c0c1811ee1d6b5272fc8fb57860194de3b1f9c3bdf8e5cc95e78  src/experiment.py
+c4c4aeadbbd0cdd7ed40c74d3fdb429d83de066586182aadc457b58657587314  src/extra.py
+def79a384b9644e6cc364381e9c42388491b84a54603edb6c944b43679deea2e  src/timing.py
+842f0936decffd3acc097891ebb4ea9bde78540e99cbb7b8609706b831c7ac6d  run.sbatch
+302ad8560804045827592e71da0a37d592fca871f97350e28e4d39f19ffa1f48  docs/plan.md
+a0ecf4a7efa37eb4da656fe2b11e540c3f55ac3a0a531a2c35401ae0d8402401  results/bank.csv
+plan 400 0.0013021 0.08 0.99 iterations 1372 residual 9.912541898415839e-10
+eligible flip examples 0
+permanent adaptive 0.116478 30.67
+permanent belief_only 0.115273 0.0
+permanent rotated 0.116328 30.67
+recover adaptive 0.104484 18.88
+recover belief_only 0.115273 0.0
+recover rotated 0.10961 18.88
+short adaptive 0.122756 63.7
+short belief_only 0.12066 0.0
+short rotated 0.122348 63.7
+stable adaptive 0.092176 0.8
+stable belief_only 0.093523 0.0
+stable rotated 0.093363 0.8
+Thu Dec 24 05:54:05 PM UTC 2026

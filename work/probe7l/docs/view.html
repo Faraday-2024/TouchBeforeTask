@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>什么时候值得多查一次？ · 07L</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#132d2e;font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.7}main{max-width:1030px;margin:auto;padding:38px 24px}h1{font-size:clamp(29px,4.2vw,48px);margin:8px 0 0;line-height:1.35;letter-spacing:-.04em}h2{font-size:20px;margin:0}p{margin:8px 0 14px}small,.note{font-size:14px;color:#496166}header{padding:0 2px 16px}header small{letter-spacing:2px;font-weight:700;color:#00736a}section{padding:23px;background:#fff;border:1px solid #d7dfdc;border-radius:14px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{padding:16px 20px;border-radius:12px;background:#e0ece6}.stat:first-child{background:#f8e4d6}.stat b{display:block;font-size:28px;font-variant-numeric:tabular-nums}
+strong{color:#006655} .range{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.range input{accent-color:#006d63;min-width:160px;flex:auto}output{min-width:52px;font-size:22px;font-weight:bold;color:#006d63}.row{display:grid;grid-template-columns:165px minmax(100px,1fr) 88px 70px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #e6ebea;font-size:14px;font-variant-numeric:tabular-nums}.row>*:nth-child(n+3){text-align:right}.track{height:15px;background:#f3f5f4;border-radius:3px;display:flex;overflow:hidden}.error{background:#285968}.fee{background:#df9544}i{display:inline-block;height:11px;width:11px;margin:0 6px 0 14px}.row.best{color:#006655;font-weight:bold}.row.focus{background:#edf7f2}.head{font-size:12px;color:#53666b}.legend{font-size:13px;text-align:right}.warn{font-size:14px;border-left:3px solid #d98936;padding-left:13px;margin-top:14px}.caption{margin-top:0}footer{font-size:13px;color:#4a6062;padding:12px 2px}@media(max-width:650px){main{padding:22px 12px}.grid{grid-template-columns:1fr;gap:6px}.stat{padding:9px 15px}.stat b{font-size:21px;float:right}.stat small{display:block}section{padding:14px}.row{grid-template-columns:1fr 64px 52px;gap:5px}.row>*:nth-child(2){grid-column:1/4;grid-row:2}.row>*:nth-child(n+3){grid-row:1}.head>*:nth-child(2){display:none}.track{height:9px}.legend{text-align:left}i{margin-left:4px}}
+</style></head><body><main>
+<header><small>07L　记忆与主动探索　/　独立复核</small><h1>什么时候值得多查一次？</h1>
+<p>同一件东西第一下异常、第二下正常，可能只是我们专挑异常的时候复查。先看哪些抽查方式会让一个稳定的系统显得不稳定。</p></header>
+<div class="grid" id="facts"></div>
+<section><h2>改变未知情形出现的比例</h2>
+<p class="note">一种情形只是从通道故障转为固定物体的问题，或反过来。另一种情形中，原本罕见的短暂失准开始占主导。每条序列有 1024 个回合，每回合先测一次，最多再查一次。</p>
+<div class="range"><label for="rate">短暂失准开始占主导的序列比例</label><input type="range" id="rate" min="0" max="100" value="50" step="1"><output id="pct" for="rate"></output></div>
+<p id="winner" aria-live="polite"></p>
+<div class="legend"><i class="error"></i>误判损失<i class="fee"></i>全部接触费用　越短越好</div>
+<div class="row head"><span>策略</span><span>每回合总损失，轴从零开始</span><span>总损失</span><span>改查 A</span></div>
+<div id="bars"></div>
+<p class="note">“改查 A”指每条序列中，为核验旧解释而把原本的停止或查另一件，改成再查首件的平均次数。每笔接触收费 0.08，诊断错一次损失 1。即使两次接触价格相同，换对象也会改变诊断效果。</p>
+<div class="warn">浅绿底标出按证据强弱自调并校正的策略。排序仅比较本批模拟中的均值。拖动滑块是对两种既有情形重新加权，策略本身不变。未将有选择偏差的规则列入排名。</div></section>
+<section><h2>同样一条线索，怎样正确使用？</h2>
+<p>先给正常读数和异常读数都留一点被复查的机会，再记下每次复查的概率。一次少见的复查在统计中代表更多次机会。若只有异常才会查，正常读数永远没有对照，事后也补不回来。</p>
+<p class="note" id="detail"></p></section>
+<footer>数据来自 07L 的独立复核，每种环境各 256 条序列，跨环境共用同一批随机数。误报按整条序列是否至少报过一次统计。仅限这套模拟。适用于局部诊断的损失尺度与整程选物不同。</footer>
+</main><script>
+const data=__VALUES__;
+const labels={reuse:"自调并校正",floor4:"随机保底 1/4",floor8:"随机保底 1/8",floor16:"随机保底 1/16",adaptive:"事前自调",each4:"每 4 回合预查",each8:"每 8 回合预查",each16:"每 16 回合预查",each32:"每 32 回合预查",never:"无额外审计"};
+const id=x=>document.getElementById(x);
+function facts(){
+ const cnt=x=>Math.round(256*x)+" / 256";
+ id("facts").innerHTML=[["异常才查，直接计分",cnt(data.same.selected.alarm),"稳定序列误报"],["自调并校正",cnt(data.same.reuse.alarm),"稳定序列误报"],["自调并校正",cnt(data.missing.reuse.detected),"真正变化后才首次报警"]].map(a=>'<div class="stat"><b>'+a[1]+'</b>'+a[0]+'<small>'+a[2]+'</small></div>').join("");
+ id("detail").innerHTML="在短暂失准占主导的测试中，自调并校正平均用 "+data.missing.reuse.delay.toFixed(1)+" 回合报警。固定 1/4 的随机保底平均用 "+data.missing.floor4.delay.toFixed(1)+" 回合。未检出或提前误报的序列按剩余长度计入。验证旧解释失效，还不足以确定故障成因。";
+}
+function series(x){return Object.keys(labels).map(p=>{let mix=k=>x*data.missing[p][k]+(1-x)*data.swap[p][k];return {p,loss:mix("loss"),error:mix("error"),fee:mix("fee"),n:mix("net_A")}}).sort((a,b)=>a.loss-b.loss)}
+function refresh(){
+ let x=Number(id("rate").value)/100,items=series(x);
+ id("pct").textContent=Math.round(x*100)+"%";
+ id("winner").innerHTML="当前平均损失最低的是 <strong>"+labels[items[0].p]+"</strong>，与第二名相差 "+(items[1].loss-items[0].loss).toFixed(5)+"。";
+ id("bars").innerHTML=items.map((v,i)=>'<div class="row '+(i===0?'best ':'')+(v.p==='reuse'?'focus':'')+'"><span>'+labels[v.p]+'</span><div class="track"><div class="error" style="width:'+v.error*250+'%"></div><div class="fee" style="width:'+v.fee*250+'%"></div></div><span>'+v.loss.toFixed(5)+'</span><span>'+v.n.toFixed(1)+'</span></div>').join('');
+}
+facts();refresh();id("rate").addEventListener("input",refresh);
+</script></body></html>

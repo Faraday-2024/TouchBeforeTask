@@ -1,0 +1,9 @@
+compute-node
+Fri Dec 25 10:37:01 AM UTC 2026
+c93a066c87667b856cd52fdea4c7ee5df998b97aac84d03afc34c16fc377cecf  docs/reuse.md
+eb8f822302ac95b2e9b32a07b14218e3c40504aaf7d8d2c11e2a5850270b8214  src/sample2.py
+MuJoCo 3.3.2 NumPy 1.26.4
+pairs 1024
+pairs 2048
+unique 29696 new trajectories (2048, 2, 4, 160, 6)
+Fri Dec 25 10:37:13 AM UTC 2026

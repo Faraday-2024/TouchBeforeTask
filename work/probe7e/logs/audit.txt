@@ -1,0 +1,6 @@
+2026-12-25T11:15:35+08:00 Endpoint tapes exactly reproduce 07D. Durations and restoration verified.
+2026-12-25T11:15:44+08:00 Five original policies identical on 18432 steps each.
+2026-12-25T11:15:46+08:00 Scalar transition matrix and mixture-likelihood estimates matched the batch filter.
+2026-12-25T11:15:50+08:00 Grid unchanged with unbought bins poisoned, alternate payoffs removed and state deleted.
+2026-12-25T11:15:55+08:00 All nine action prefixes invariant to changed suffix.
+2026-12-25T11:15:55+08:00 Direct enumeration verified all 3,232 task decisions and their conditional choices.

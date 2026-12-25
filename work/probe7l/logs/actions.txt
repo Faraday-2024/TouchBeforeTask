@@ -1,0 +1,23 @@
+2026-12-25T14:41:34+08:00 building 1233001
+Traceback (most recent call last):
+  File ".\work\probe7l\src\actions12.py", line 136, in <module>
+    if __name__=='__main__':run_once('actions',lambda:run_actions('--verify' in sys.argv))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7j\src\worlds.py", line 181, in run_once
+    try:fn()
+        ^^^^
+  File ".\work\probe7l\src\actions12.py", line 136, in <lambda>
+    if __name__=='__main__':run_once('actions',lambda:run_actions('--verify' in sys.argv))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7l\src\actions12.py", line 127, in run_actions
+    a,plan=act(tab,cal,w,seed,run*32)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7l\src\actions12.py", line 99, in act
+    journal.observe(tab,t,w,ids,q,a,x,pick,k,b,rev,fb,like)
+  File ".\work\probe7l\src\actions12.py", line 47, in observe
+    ca=normal_choice(tab.lib.m,w.mem[t,ids[sub]],a[sub],x[sub])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7f\src\trial7f.py", line 50, in normal_choice
+    i,j=mem.transpose(2,0,1)
+        ^^^^^^^^^^^^^^^^^^^^
+ValueError: axes don't match array

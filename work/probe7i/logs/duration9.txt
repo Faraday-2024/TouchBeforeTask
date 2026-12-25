@@ -1,0 +1,6 @@
+2026-12-25T13:27:19+08:00 duration9 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T13:27:43+08:00 951421 128 paired histories with common action and evidence tapes until expiry
+2026-12-25T13:28:03+08:00 952421 128 paired histories with common action and evidence tapes until expiry
+2026-12-25T13:28:24+08:00 953421 128 paired histories with common action and evidence tapes until expiry
+2026-12-25T13:28:44+08:00 954421 128 paired histories with common action and evidence tapes until expiry
+2026-12-25T13:28:46+08:00 450 of 512 paid within identical first 41 steps.

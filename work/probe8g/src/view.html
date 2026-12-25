@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>08G · 换掉表面记忆之后</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#192f32;background:#f2f4ef;font-variant-numeric:tabular-nums}
+main,header{max-width:1020px;padding:26px 24px 10px;margin:auto}header{padding-top:40px}
+h1,h2,p{margin:0 0 12px}h1{font-size:clamp(26px,4.6vw,42px);line-height:1.35;letter-spacing:-.04em}h2{font-size:21px;line-height:1.4}
+.lead{max-width:820px;color:#3c575c}.eyebrow{font:700 12px/1.6 ui-monospace,monospace;color:#0f6857;letter-spacing:.12em;margin-bottom:16px}
+section{border-radius:16px;border:1px solid #d4dfd8;background:#fff;padding:24px;margin-bottom:20px;box-shadow:0 2px 4px #1b413206}
+.form{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:16px}
+label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600}select{font:inherit;font-size:15px;border:1px solid #99afa4;background:#fff;color:#123c32;padding:9px;border-radius:9px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+.tile{border-radius:12px;background:#153d38;color:#fff;padding:14px 20px}.tile small{display:block;color:#bbddd1}.tile b{font-size:clamp(21px,3.4vw,32px)}
+small,.note{font-size:14px;color:#52655e}.note{margin-top:12px;margin-bottom:6px}
+.pos{color:#006c53}.neg{color:#ac421b}.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.charts section{min-width:0}
+.row{display:grid;grid-template-columns:152px 1fr 73px;align-items:center;min-height:32px;font-size:13px;gap:10px}
+.axis{position:relative;height:14px;border-radius:3px;background:#f3f4f1}.axis:before{content:"";position:absolute;height:100%;width:1px;left:50%;background:#849991}
+.bar{position:absolute;top:2px;height:10px;background:#12846a;border-radius:2px}.bad{background:#ce653d}.row strong{text-align:right}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap;text-align:right}td,th{padding:8px 10px;border-bottom:1px solid #e5ebe7}th{font-size:12px;color:#425b5c;background:#f4f7f5}td:first-child,th:first-child{text-align:left}
+.emph{font-weight:700;background:#f2faf7}.tail{padding-bottom:32px}.legend{display:flex;gap:16px;font-size:13px;margin:10px 0 14px;flex-wrap:wrap}
+@media(max-width:870px){.charts{grid-template-columns:1fr;gap:0}}@media(max-width:590px){main,header{padding:15px 12px 0}section{padding:15px}.tiles{gap:6px}.tile{padding:9px}.tile small{font-size:11px}.row{grid-template-columns:122px 1fr 63px;gap:5px;font-size:12px}h2{font-size:18px}}
+</style></head><body>
+<header><div class="eyebrow">08G &nbsp; / &nbsp; UR5e × Piab &nbsp; / &nbsp; 480 条实测记录</div>
+<h1>固定负载和档位，换掉记忆会怎样？</h1>
+<p class="lead">先把一次探测的腕部读数压缩为 8 个数。冻结后，才让读出器选择两个新动作里哪一个峰值更低。现在保持其他条件相同，把记忆换成另一种未见表面的记忆。</p>
+<div class="form"><label>选择题<select id="task"><option value="last3">B　后三列幅值峰值</option><option value="first3">A　前三列幅值峰值</option></select></label>
+<label>对照<select id="against"><option value="swapped">同配置换另一表面记忆</option><option value="cell">训练时只打乱表面</option><option value="cross_break">训练时完全打乱配对</option><option value="energy">腕部变化统计</option><option value="pose_energy">位姿变化统计</option><option value="pose">只读位姿的网络</option><option value="rank">自身后果排序</option><option value="blank">空白记忆</option></select></label></div></header>
+<main>
+<div class="tiles" id="tiles" aria-live="polite"></div>
+<section><h2>两个表面同时留出</h2>
+<p class="note">显示对照损失减去跨动作排序记忆的损失。每对都重新在其余三个表面训练，图中十对反复使用同五种表面。</p>
+<div class="legend"><span class="neg">← 对照更好</span><span class="pos">跨动作排序更好 →</span><span id="extent"></span></div>
+<div id="pairs"></div>
+<p class="note" id="compare"></p></section>
+<div class="charts"><section><h2>固定配置后还能预测多少？</h2>
+<p class="note">源侧按负载与档位查表，再用记忆预测剩余偏差。表格为十对平均。误差比小于 1 才有改善。</p>
+<div id="residual"></div>
+<p class="note">查表额外使用已知配置，只用于诊断。位姿也可能携带接触与装夹信息。</p></section>
+<section><h2>哪些动作从正确配对中获益？</h2>
+<p class="note">此图固定使用同配置换面作对照，按两个候选动作拆分。正值代表用正确记忆减少了错选损失。</p><div id="motions"></div>
+<p class="note">这是看到主结果后追加的分析。</p></section></div>
+<section><h2>每次只留一个表面</h2>
+<p class="note">每种方法看同一次探测。以下网络与上图分别训练，训练面有四个。错配列将原记忆换成同面其他负载或档位的记忆。损失越低越好。</p>
+<div class="scroll"><table><thead><tr><th>写入方法</th><th>正确记忆</th><th>全部错配</th><th>只换负载</th><th>只换档位</th></tr></thead><tbody id="single"></tbody></table></div></section>
+<section><h2>值得付费看第二条吗？</h2>
+<p class="note">仅用预测后果的模型，单面留出。门槛从源侧交叉拟合，测试时逐条决定。随机策略在每个测试块用相同补测比例。</p>
+<div class="form"><label>第二次观测价格<select id="price"><option value="0">免费</option><option value="0.02">0.02</option><option value="0.05" selected>0.05</option><option value="0.1">0.10</option><option value="0.2">0.20</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>策略</th><th>补测率</th><th>只测一次</th><th>每次都补</th><th>同频随机</th><th>策略含费</th><th>每笔实际净收益</th></tr></thead><tbody id="active"></tbody></table></div>
+<p class="note">费用按源平均绝对候选差归一。所有结果来自档案重放，不能折算成真实作业时间或安全收益。</p></section>
+<p class="note tail">2026 年 12 月 25 日　·　08G 开发实验　·　数据源 Rocca 等（2025），DOI 10.5281/zenodo.17572045，CC BY 4.0。图表在本地运行。</p>
+</main>
+<script>
+const D=__SCORES__;
+const get=k=>document.getElementById(k),set=(k,v)=>get(k).innerHTML=v;
+const fmt=(x,d=4)=>Number.isFinite(+x)?(+x).toFixed(d):'—';
+const color=v=>v<0?'neg':'pos';
+const surf={'3D-print-rough':'粗糙打印','3D-print-smooth':'光滑打印',foam:'泡沫',cardboard:'纸板','plastic-film':'塑料膜'};
+const motion={circular:'圆周',horizontal:'水平',vertical:'竖直',star:'星形'};
+const names={cross:'跨动作排序',rank:'自身后果排序',cross_break:'跨动作配对打乱',future:'后果预测',choice:'按选择损失训练',choice_break:'选择时打乱另一动作',choice_shuffle:'选择监督完全打乱',energy:'八项变化统计',latent:'表征预测',stats:'八项幅值统计',recon:'重建',blank:'空白'};
+function chart(id,list){
+ let limit=Math.max(.001,...list.map(x=>Math.abs(x[1])));
+ set(id,list.map(([s,v])=>{const w=49*Math.abs(v)/limit;return '<div class="row"><span>'+s+'</span><div class="axis"><i class="bar '+(v<0?'bad':'')+'" style="left:'+(v<0?50-w:50)+'%;width:'+w+'%"></i></div><strong class="'+color(v)+'">'+(v>0?'+':'')+fmt(v)+'</strong></div>'}).join(''));
+ return limit
+}
+function render(){
+ const task=get('task').value,m=get('against').value,price=+get('price').value;
+ const rows=k=>D[k].filter(r=>r.task===task);
+ const row=rows('total').find(r=>r.method==='cross');
+ const series=rows('pair').filter(r=>r.method==='cross').map(r=>{
+ const c=m==='swapped'?r.swapped:rows('pair').find(s=>s.pair===r.pair&&s.method===m).cost;
+ return [surf[r.left]+' · '+surf[r.right],c-r.cost]});
+ const avg=series.reduce((s,r)=>s+r[1],0)/10;
+ const lim=chart('pairs',series);
+ set('extent','横轴两端 ±'+fmt(lim));
+ set('tiles',[['跨动作排序损失',fmt(row.cost)],['对照损失',fmt(+row.cost+avg)],['排序获胜的表面对',series.filter(x=>x[1]>1e-12).length+' / 10']].map(([k,v])=>'<div class="tile"><small>'+k+'</small><b>'+v+'</b></div>').join(''));
+ set('compare','平均差值为 '+fmt(avg)+'。两个表面上最优动作不同的配置占 '+fmt(100*row.flip,1)+'%。');
+ set('residual','<table><tbody>'+[['仅查表的错选损失',row.table],['查表再加记忆修正',row.augmented],['修正后均方误差比',row.mse_ratio],['表面差距排序准确率',row.order_acc],['按实测差距加权的错序率',row.order_error]].map(([k,v])=>'<tr><td>'+k+'</td><td>'+fmt(v)+'</td></tr>').join('')+'</tbody></table>');
+ chart('motions',rows('diag').map(r=>[r.name.split('+').map(s=>motion[s]).join(' · '),+r.gain]));
+ set('single',Object.entries(names).map(([k,v])=>{const r=rows('trial').find(x=>x.method===k);return '<tr class="'+(k==='cross'?'emph':'')+'"><td>'+v+'</td>'+['cost','mismatch','vary_mass','vary_setting'].map(a=>'<td>'+fmt(r[a])+'</td>').join('')+'</tr>'}).join(''));
+ set('active',rows('curve').filter(x=>+x.price===price).map(r=>'<tr><td>'+(r.rule==='old'?'预测补测收益':'首次差距门槛')+'</td><td>'+fmt(100*r.rate,1)+'%</td>'+['stop','always','random','cost'].map(a=>'<td>'+fmt(r[a])+'</td>').join('')+'<td class="'+color(r.net_per_buy)+'">'+fmt(r.net_per_buy)+'</td></tr>').join(''))
+}
+for(const id of ['task','price','against'])get(id).addEventListener('change',render);
+render()
+</script></body></html>

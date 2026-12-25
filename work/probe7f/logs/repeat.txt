@@ -1,0 +1,37 @@
+2026-12-25T11:47:59+08:00 main 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:48:18+08:00 stable complete
+2026-12-25T11:48:40+08:00 mix complete
+2026-12-25T11:48:56+08:00 plus complete
+2026-12-25T11:49:11+08:00 minus complete
+2026-12-25T11:49:31+08:00 r0_s complete
+2026-12-25T11:49:51+08:00 r0_p complete
+2026-12-25T11:50:11+08:00 r40_s complete
+2026-12-25T11:50:29+08:00 r40_p complete
+2026-12-25T11:50:49+08:00 r60_s complete
+2026-12-25T11:51:09+08:00 r60_p complete
+2026-12-25T11:51:28+08:00 r80_s complete
+2026-12-25T11:51:51+08:00 r80_p complete
+2026-12-25T11:52:10+08:00 r100_s complete
+2026-12-25T11:52:29+08:00 r100_p complete
+2026-12-25T11:52:46+08:00 brief_s complete
+2026-12-25T11:53:02+08:00 brief_p complete
+2026-12-25T11:53:22+08:00 fade_s complete
+2026-12-25T11:53:40+08:00 fade_p complete
+2026-12-25T11:53:41+08:00 11520 closed-loop and 4608 one-step records
+2026-12-25T11:53:49+08:00 Reconciled all bills, response counts and one-step differences.
+2026-12-25T11:53:50+08:00 dual 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:54:11+08:00 r0_s both host actions verified
+2026-12-25T11:54:26+08:00 r0_p both host actions verified
+2026-12-25T11:54:41+08:00 r40_s both host actions verified
+2026-12-25T11:54:56+08:00 r40_p both host actions verified
+2026-12-25T11:55:11+08:00 r80_s both host actions verified
+2026-12-25T11:55:27+08:00 r80_p both host actions verified
+2026-12-25T11:55:43+08:00 r100_s both host actions verified
+2026-12-25T11:55:59+08:00 r100_p both host actions verified
+2026-12-25T11:56:02+08:00 audit 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:56:07+08:00 All bin marginals identical across explanations. Verified 2560 independent state-weighted action problems and permutations.
+2026-12-25T11:56:21+08:00 All five 06/07D/07E policy control tapes are identical on 18432 steps each.
+2026-12-25T11:56:27+08:00 Joint identical with shadows removed, all unbought readings poisoned, hidden labels removed, unchosen outcomes masked.
+2026-12-25T11:56:33+08:00 Four common arms identical in both simulators.
+2026-12-25T11:56:37+08:00 All policy and shadow decisions before a changed suffix reproduced.
+Compared 9 computed CSV files. Non-identical: []

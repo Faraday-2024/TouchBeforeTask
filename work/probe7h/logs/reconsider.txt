@@ -1,0 +1,15 @@
+2026-12-25T12:56:09+08:00 reconsider 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+Traceback (most recent call last):
+  File ".\work\probe7h\src\reconsider.py", line 153, in <module>
+    if __name__=='__main__':execute('reconsider',main)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7e\src\experiment7e.py", line 143, in execute
+    try:fn()
+        ^^^^
+  File ".\work\probe7h\src\reconsider.py", line 146, in main
+    part=decide_later(tab,w,h[:,0],[z[q] for z in records],switch)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7h\src\reconsider.py", line 63, in decide_later
+    y[ok]=reveal(ok,pick[ok],audit[ok],step)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: decide_later.<locals>.reveal() takes 3 positional arguments but 4 were given

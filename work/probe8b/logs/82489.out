@@ -1,0 +1,15 @@
+compute-node
+Fri Dec 25 09:57:45 AM UTC 2026
+b1902c5a963df852f5091a4cf8320d0c739e26175f1bc631fd3121f0c3e0120c  docs/protocol.md
+cef4c4304729fdab5b66671bcb5c239b1a4be6425078ee653a8c82157aa19ae8  src/generate.py
+6b0d507455b4756cbbfcebd597c913fd9016e91e8e352218cb5eaf3705e7f45e  src/collect.py
+e28aadcd4f0cf952e039e8d6fc4110a829e9f8fe6e9040d17c4c7e7436c8e0de  src/legacy.py
+3.3.2 1.26.4
+finished pairs 256
+finished pairs 512
+finished pairs 768
+finished pairs 1024
+finished pairs 1280
+finished pairs 1536
+saved (1536, 2, 4, 160, 6) 8192 unique parameter sets including 08A
+Fri Dec 25 09:57:55 AM UTC 2026

@@ -1,0 +1,49 @@
+compute-node
+Fri Dec 25 12:06:09 PM UTC 2026
+docs/external.md: OK
+docs/secondary.md: OK
+docs/conventions.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+src/external.py: OK
+src/shared.py: OK
+src/train.py: OK
+src/decide.py: OK
+external.sbatch: OK
+train.sbatch: OK
+decision.sbatch: OK
+2.7.1+cu128 NVIDIA H100 80GB HBM3
+done fold 0 7.6
+done fold 1 13.7
+done fold 2 19.9
+done fold 3 26.0
+done fold 4 32.2
+done fold 5 38.4
+done fold 6 44.5
+done fold 7 50.7
+done fold 8 56.9
+done fold 9 63.1
+done fold 10 69.2
+done fold 11 75.4
+done fold 12 81.5
+done fold 13 87.7
+done fold 14 93.8
+done fold 15 100.0
+done fold 16 106.1
+done fold 17 112.3
+done fold 18 118.4
+done fold 19 124.6
+done fold 20 130.7
+done fold 21 136.9
+done fold 22 143.1
+done fold 23 149.2
+done fold 24 155.4
+done fold 25 161.5
+done fold 26 167.7
+done fold 27 173.8
+done fold 28 180.0
+done fold 29 186.1
+wrote 630 660 186.3
+e76eeb643554647991914254b71aab9b5c530e3006712be805c1758611ff036b  results/training.csv
+175932016e3119ead2781affc812537adbbd8952f347f5a2e877988bc2824636  results/codes.npz
+Fri Dec 25 12:09:17 PM UTC 2026

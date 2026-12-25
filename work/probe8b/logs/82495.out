@@ -1,0 +1,9 @@
+compute-node
+Fri Dec 25 09:59:27 AM UTC 2026
+results/choice.npz: OK
+results/near.npz: OK
+fdc91d5d6abb36130215ec7a91dd2589164d6ca622711177b9aa6d0ae6f71d01  src/measure.py
+old (2560, 4) counterfactual pairs (1536, 2, 4) range [3.11924474e-03 1.27933971e+00 1.38998725e+00 4.60798850e+00] [ 2.58276515  5.12999448  1.8106048  21.88309554]
+max clean vertical-signal change for friction-only intervention [0. 0. 0. 0.]
+max clean vertical-signal change for stiffness-only intervention [0.00000000e+00 3.81147983e+00 0.00000000e+00 6.11569392e-04]
+Fri Dec 25 09:59:41 AM UTC 2026

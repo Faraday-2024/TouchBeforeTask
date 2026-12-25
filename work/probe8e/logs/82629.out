@@ -1,0 +1,17 @@
+compute-node
+Fri Dec 25 11:40:12 AM UTC 2026
+docs/protocol.md: OK
+data/trials.csv: OK
+data/real.npz: OK
+src/shared.py: OK
+src/learn.py: OK
+train.sbatch: OK
+PASS: 880 diagnostics, 240 possible acquisitions, 140 linear control rows.
+neural same 0.77985 0.6838 0.64311 0.66561 0.72146
+neural new 0.26552 2.0596 1.21775 1.19449 1.49339
+linear same 0.78802 0.44524 0.37599 0.415 0.63677
+linear new 0.11831 1.74237 0.98967 0.99864 1.21475
+mixed same 0.78802 0.6838 0.66075 0.67277 0.79781
+mixed new 0.11831 2.0596 1.05845 1.06492 1.42633
+fd39e829327978b712145025d5a0f8c51a76c93040e1ec134797502be31215e6  results/attribution.csv
+Fri Dec 25 11:40:13 AM UTC 2026

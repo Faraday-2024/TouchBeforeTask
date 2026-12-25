@@ -1,0 +1,15 @@
+2026-12-25T16:09:14.8191459+08:00
+discount 0.0262691 picked 0.95
+mix 0.0270118 picked 0.2
+done long
+done short
+done default
+done blend
+done adapt
+done always
+done random
+done cycle
+done randomFixed
+done randomBlend
+done fixed
+2026-12-25T16:10:17.7868585+08:00

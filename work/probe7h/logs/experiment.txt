@@ -1,0 +1,19 @@
+2026-12-25T12:40:00+08:00 trial8 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:40:16+08:00 851201 709 complete decision windows
+2026-12-25T12:40:21+08:00 851201 matched actions and bills
+2026-12-25T12:40:33+08:00 852201 737 complete decision windows
+2026-12-25T12:40:37+08:00 852201 matched actions and bills
+2026-12-25T12:40:49+08:00 853201 751 complete decision windows
+2026-12-25T12:40:54+08:00 853201 matched actions and bills
+2026-12-25T12:40:54+08:00 2197 fit observations, model frozen
+2026-12-25T12:41:35+08:00 861401 571 complete decision windows
+2026-12-25T12:41:38+08:00 861401 matched actions and bills
+2026-12-25T12:42:16+08:00 862401 587 complete decision windows
+2026-12-25T12:42:20+08:00 862401 matched actions and bills
+2026-12-25T12:43:00+08:00 863401 589 complete decision windows
+2026-12-25T12:43:05+08:00 863401 matched actions and bills
+2026-12-25T12:43:44+08:00 864401 573 complete decision windows
+2026-12-25T12:43:48+08:00 864401 matched actions and bills
+2026-12-25T12:44:27+08:00 865401 585 complete decision windows
+2026-12-25T12:44:30+08:00 865401 matched actions and bills
+2026-12-25T12:44:31+08:00 5720 trajectories and 2905 test windows

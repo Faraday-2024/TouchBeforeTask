@@ -1,0 +1,37 @@
+2026-12-25T10:45:48+08:00 begin 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T10:45:52+08:00 risks [[0.04975311 0.02878936]
+ [0.01000046 0.01312611]]
+2026-12-25T10:45:57+08:00 validation stable
+2026-12-25T10:46:05+08:00 validation mix
+2026-12-25T10:46:11+08:00 validation iid_s
+2026-12-25T10:46:18+08:00 validation iid_p
+2026-12-25T10:46:18+08:00 frozen 0.9628810111390504
+2026-12-25T10:46:26+08:00 test stable
+2026-12-25T10:46:44+08:00 test mix
+2026-12-25T10:46:58+08:00 test iid_s
+2026-12-25T10:47:10+08:00 test iid_p
+2026-12-25T10:47:22+08:00 test rev_s
+2026-12-25T10:47:34+08:00 test rev_p
+2026-12-25T10:47:42+08:00 test plus
+2026-12-25T10:47:49+08:00 test minus
+2026-12-25T10:48:01+08:00 test half_s
+2026-12-25T10:48:15+08:00 test half_p
+2026-12-25T10:48:15+08:00 done
+2026-12-25T10:48:25+08:00  8960 series, 429 contrasts. Accounting checked.
+2026-12-25T10:48:26+08:00 start challenge 0.9628810111390504
+2026-12-25T10:48:39+08:00 stable blind control matched
+2026-12-25T10:48:59+08:00 mix blind control matched
+2026-12-25T10:49:12+08:00 iid_s blind control matched
+2026-12-25T10:49:26+08:00 iid_p blind control matched
+2026-12-25T10:49:39+08:00 rev_s blind control matched
+2026-12-25T10:49:53+08:00 rev_p blind control matched
+2026-12-25T10:49:59+08:00 check_ 5376 series, 296 contrasts. Accounting checked.
+2026-12-25T10:50:11+08:00 Verified both endpoints against the original simulator.
+Both conditional mean tables match 07C.
+Validation order statistics verified, gate = 0.9628810111390504
+Old task request, pad and paid review identical to 06 controller on 24576 steps.
+Common arms identical under independent challenge runner.
+Unbought readings poisoned and unchosen outcomes removed for value, 24576 steps.
+Suffix replacement left all 7 policy prefixes unchanged.
+Independently integrated actual cost matrices: 5254 opportunities, 44 purchases.
+Compared 12 computed CSV files. Non-identical: []

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第一次再试，从哪里来？｜07M</title>
+<style>
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#193244;background:#f4f4ef;line-height:1.6;--teal:#006c67;--gold:#b9680b}
+*{box-sizing:border-box}main{max-width:970px;margin:auto;padding:32px 20px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.03em;line-height:1.25;margin:10px 0 14px}header small{letter-spacing:.14em;font-weight:700;color:var(--teal)}h2{font-size:19px;margin:0}section{background:white;border:1px solid #dce3de;border-radius:16px;padding:22px;margin:16px 0}p{margin:8px 0}label{font-weight:600}select{font:inherit;padding:6px 12px;margin:6px;border-radius:8px;background:white;border:1px solid #8b9b9e;color:inherit}.controls,.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.row input{accent-color:var(--teal);min-width:130px;flex:1}output{font-weight:700;color:var(--teal);font-variant-numeric:tabular-nums}.hint{color:#47606a;font-size:14px}.stat{flex:1;background:#e4f2eb;padding:13px 18px;border-radius:10px;min-width:150px}.stat b{display:block;font-size:25px}.stat:last-child{background:#f8eedb}svg{width:100%;display:block;min-height:140px}#reading{padding:12px 14px;background:#eff4f5;border-left:4px solid #315164;border-radius:3px}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px 5px;border-bottom:1px solid #e0e6e7}td:first-child,th:first-child{text-align:left}.on{background:#e4f2eb}.small{overflow:auto}button{border:1px solid var(--teal);background:white;color:var(--teal);border-radius:7px;font:inherit;font-size:14px;padding:5px 10px;cursor:pointer}button:hover{background:#eaf8ed}.legend{font-size:14px;text-align:right}i{display:inline-block;height:3px;vertical-align:middle;width:23px;margin:0 5px 0 15px}footer{font-size:13px;color:#496163}@media(max-width:580px){section{padding:14px}main{padding:16px 6px}header{padding:0 10px}.row{gap:8px}.stat{min-width:130px;padding:12px}.stat b{font-size:21px}table{min-width:560px}.controls{gap:3px}svg{min-height:110px}.legend{font-size:12px;text-align:left}}
+</style></head><body><main>
+<header><small>07M　记忆与主动探索</small><h1>第一次再试，从哪里来？</h1>
+<p>保护动作每次都能把风险降回原点，也让机器看不到危险是否已消失。假如一直没有得到能区分新旧机制的反馈，它还会再试一次吗？</p></header>
+<section>
+<div class="controls">
+<label>解除保护后得到反馈的概率<select id="f"><option value="1">100%</option><option value="0.25">25%</option><option value="0">0%</option></select></label>
+<label>旧危险增加的失准率<select id="d"><option value="0.16">16 个百分点</option><option value="0.32">32 个百分点</option></select></label>
+</div>
+<div class="row"><div class="stat">首个主动动作<b id="first"></b></div><div class="stat">预定行动门槛<b id="gate"></b></div><div class="stat">动作类型<b id="kind"></b></div></div>
+<div class="legend"><i style="background:#006c67"></i>旧危险已消失的预测概率<i style="background:#b9680b"></i>第一次行动门槛</div>
+<svg viewBox="0 0 820 250" id="plot" aria-label="在持续没有新证据的条件下，预测概率逐步接近一半，可能跨过行动门槛"></svg>
+<div class="row"><label for="time">已过回合</label><input id="time" type="range" min="0" max="767" value="150"><output id="at"></output><button id="jump">定位到首次行动</button></div>
+<p id="reading" aria-live="polite"></p>
+<p class="hint">模型事先相信每轮有 1/512 的概率切换机制。无信息时，走过 t 回合后的概率为 [1 − (1 − 2/512)ᵗ] / 2。虚线延长部分假设强制不取新证据，实际行动后轨迹可能改变。所有门槛都来自 128 回合滚动规划。</p>
+</section>
+<section><h2>六种条件的实际仿真结果</h2><p class="hint">完整运行 768 回合。稳定和中途改变各占一半，每个条件 512 个独立编号。</p>
+<div class="small"><table><thead><tr><th>反馈供给</th><th>旧危害</th><th>首次动作</th><th>付费核验次数</th><th>可用业务反馈数</th><th>单位总损失</th></tr></thead><tbody id="stats"></tbody></table></div>
+<p class="hint">每回合保护代价 0.08，额外核验 0.16。单位总损失是在知道真实机制时可节省的操作代价和失准损失，加付费核验的费用。首次动作以第 1 回合开始计数。</p></section>
+<footer>基于 07M 的二状态仿真。模型已知两种解释、危害幅度和反馈可用率。概率回升来自先验遗忘，不能作为实际环境已经改变的证据。</footer>
+</main><script>
+const data=[{"f": 0.0, "d": 0.16, "t": 535, "level": 0.4385, "mode": "先买旁路读数", "n": 5.482421875, "nat": 0.0, "loss": 0.02216481526692713}, {"f": 0.25, "d": 0.16, "t": 267, "level": 0.324, "mode": "试着解除保护", "n": 0.0, "nat": 57.8017578125, "loss": 0.017317504882812487}, {"f": 1.0, "d": 0.16, "t": 152, "level": 0.2235, "mode": "试着解除保护", "n": 0.0, "nat": 242.705078125, "loss": 0.013865661621093754}, {"f": 0.0, "d": 0.32, "t": 853, "level": 0.4825, "mode": "先买旁路读数", "n": 0.0, "nat": 0.0, "loss": 0.023245951334635542}, {"f": 0.25, "d": 0.32, "t": 308, "level": 0.35, "mode": "先买旁路读数", "n": 14.65625, "nat": 26.4091796875, "loss": 0.01737447102864585}, {"f": 1.0, "d": 0.32, "t": 148, "level": 0.219, "mode": "先买旁路读数", "n": 11.298828125, "nat": 185.455078125, "loss": 0.014376118977864597}];
+const $=x=>document.getElementById(x);
+function belief(t){return (1-Math.pow(1-2/512,t))/2}
+function current(){return data.find(a=>a.f===Number($("f").value)&&a.d===Number($("d").value))}
+const when=a=>a.t<768?"第 "+(a.t+1)+" 回合":"期内未触发";
+const pct=x=>(100*x).toFixed(2)+"%";
+function draw(){
+ let a=current(),t=Number($("time").value),p=belief(t);
+ $("first").textContent=when(a);$("kind").textContent=a.t<768?a.mode:"维持保护";$("gate").textContent=pct(a.level);
+ $("at").textContent=t+" / 767";
+ let X=x=>54+x*740/767,Y=y=>214-y*380;
+ let line=(start,end,props)=>'<line x1="'+start[0]+'" y1="'+start[1]+'" x2="'+end[0]+'" y2="'+end[1]+'" '+props+'/>';
+ let txt=(x,y,s)=>'<text x="'+x+'" y="'+y+'" font-size="16" fill="#456272">'+s+'</text>';
+ let plot="";
+ for(let y of [0,.1,.2,.3,.4,.5])plot+=line([54,Y(y)],[794,Y(y)],'stroke="#d7e0e1"')+txt(6,Y(y)+5,Math.round(100*y)+"%");
+ for(let k of [0,192,384,576,767])plot+=txt(X(k)-8,242,k);
+ let curve=(left,right,dash)=>'<polyline fill="none" stroke="#006c67" stroke-width="3" stroke-dasharray="'+dash+'" points="'+Array.from({length:right-left+1},(_,j)=>X(left+j)+','+Y(belief(left+j))).join(" ")+'"/>';
+ plot+=curve(0,Math.min(767,a.t),"none");if(a.t<767)plot+=curve(a.t,767,"6,6");
+ plot+=line([54,Y(a.level)],[794,Y(a.level)],'stroke="#b9680b" stroke-width="2"');
+ plot+=line([X(t),214],[X(t),Y(p)],'stroke="#193244" stroke-dasharray="3,4"')+'<circle cx="'+X(t)+'" cy="'+Y(p)+'" r="6" fill="#193244"/>';
+ $("plot").innerHTML=plot;
+ $("reading").textContent="第 "+(t+1)+" 回合开始，若还没有新证据，模型给出 "+pct(p)+"。"+(t<a.t?"当前仍选择保护。":t===a.t?"此时首次选择"+a.mode+"。":"此时已越过首次行动时间，图中只显示假设继续没有证据的路径。");
+ $("stats").innerHTML=data.map(z=>'<tr class="'+(a===z?'on':'')+'"><td>'+z.f*100+'%</td><td>+'+z.d*100+'%</td><td>'+when(z)+'</td><td>'+z.n.toFixed(2)+'</td><td>'+z.nat.toFixed(2)+'</td><td>'+z.loss.toFixed(5)+'</td></tr>').join("");
+}
+$("jump").onclick=()=>{$("time").value=Math.min(current().t,767);draw()};
+for(let n of ['d','f','time'])$(n).oninput=draw;
+draw()
+</script></body></html>

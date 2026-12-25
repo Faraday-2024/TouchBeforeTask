@@ -1,0 +1,27 @@
+2026-12-25T16:08:33.0192191+08:00
+In file included from src/main.cpp:1:
+src/forecast.hpp: In member function 'void Forecast::next(bool)':
+src/forecast.hpp:67:23: error: reference to 'decay' is ambiguous
+   67 |   if(rule.initial==0.)decay(h,rule.retention);
+      |                       ^~~~~
+In file included from C:/msys64/ucrt64/include/c++/15.2.0/bits/cpp_type_traits.h:42,
+                 from C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_algobase.h:61,
+                 from C:/msys64/ucrt64/include/c++/15.2.0/algorithm:62,
+                 from src/clock.hpp:3,
+                 from src/lattice.hpp:2,
+                 from src/forecast.hpp:2:
+C:/msys64/ucrt64/include/c++/15.2.0/type_traits:2386:12: note: candidates are: 'template<class _Tp> struct std::decay'
+ 2386 |     struct decay
+      |            ^~~~~
+src/forecast.hpp:41:6: note:                 'void decay(Lattice&, double)'
+   41 | void decay(Lattice& b,double k){
+      |      ^~~~~
+src/forecast.hpp:70:3: error: reference to 'decay' is ambiguous
+   70 |   decay(s,.80);young=s.calc(full);
+      |   ^~~~~
+C:/msys64/ucrt64/include/c++/15.2.0/type_traits:2386:12: note: candidates are: 'template<class _Tp> struct std::decay'
+ 2386 |     struct decay
+      |            ^~~~~
+src/forecast.hpp:41:6: note:                 'void decay(Lattice&, double)'
+   41 | void decay(Lattice& b,double k){
+      |      ^~~~~

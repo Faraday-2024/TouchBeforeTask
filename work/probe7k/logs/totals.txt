@@ -1,0 +1,2 @@
+Prefix: 5120 matched records. Identity, first difference, monotonicity, and all 20 summary groups checked.
+Joint transfer: 4032 ledgers, 1152 observer records and 103 main contrasts reconciled.

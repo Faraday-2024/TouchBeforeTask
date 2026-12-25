@@ -1,0 +1,6 @@
+independent cost grid B 28.03483840636523 difference 0.0 max difference across offers 7.521353726502866e-06
+independent cost grid E 21.25329060293383 difference 3.552713678800501e-15 max difference across offers 1.4327923601342718e-05
+verified likelihoods 46
+single bit independently valued 0.9049374222706348
+new paired batches 65536 extra rate 0.7316741943359375 first cost 0.25446319580078125 bit rate 0.335784912109375 saved 1.1271438598632812 95% 0.9549762894225419 1.2993114303040207
+PASS

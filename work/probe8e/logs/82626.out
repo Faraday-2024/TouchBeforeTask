@@ -1,0 +1,23 @@
+compute-node
+Fri Dec 25 11:33:29 AM UTC 2026
+docs/protocol.md: OK
+data/trials.csv: OK
+data/real.npz: OK
+src/shared.py: OK
+src/learn.py: OK
+train.sbatch: OK
+checked 0
+checked 1
+checked 3
+checked 4
+checked 6
+checked 7
+checked 9
+checked 10
+checked 12
+checked 13
+max code / head 1.1237441359985058e-06 4.6909688e-07
+verified 300 2160
+f06d3554189b247a469ec469e3249100b9f6b8c8b8716a5e08ead5dd0f4ea014  results/reload.csv
+0bcd8c450f2b9395edf96b3991fd58b2044d787f092439f02a03d0f94838d137  results/effects.csv
+Fri Dec 25 11:33:43 AM UTC 2026

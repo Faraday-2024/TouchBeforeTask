@@ -1,0 +1,19 @@
+compute-node
+Fri Dec 25 11:30:09 AM UTC 2026
+residual passes
+absolute passes
+res_shuf passes
+abs_shuf passes
+recon passes
+static passes
+spatial passes
+latent passes
+rank passes
+random passes
+no change after replacement of all held-out future records
+early (300, 64, 320)
+pre (300, 64, 320)
+loc (300, 64, 2944)
+late (300, 64, 320)
+300 hashes verified and pack sums agree
+Fri Dec 25 11:30:14 AM UTC 2026

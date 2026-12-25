@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>08F · 旧经验的适用范围</title>
+<style>
+:root{--ink:#173b41;--teal:#087a71;--rust:#ab5424;--gray:#e9eeec}*{box-sizing:border-box}body{margin:0;background:#f3f4f0;color:var(--ink);font:16px/1.68 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1080px;margin:auto;padding:35px 4vw}header{max-width:820px}h1,h2,p{margin:0 0 8px}h1{font-size:clamp(26px,4vw,42px);line-height:1.33}h2{font-size:clamp(18px,2.3vw,24px)}small,a{color:var(--teal)}small{font-weight:700;letter-spacing:.08em}section{background:#fff;border:1px solid #d6dfdb;border-radius:14px;padding:23px;margin:17px 0}section p,footer{font-size:14px;color:#485f64}label{font-size:13px;font-weight:600;display:grid;gap:4px}select{border:1px solid #b1c5bf;color:var(--ink);font:inherit;font-size:15px;background:white;border-radius:8px;width:100%;padding:9px 6px}
+.filters,.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}.tiles div{border-left:3px solid var(--teal);padding-left:14px}.tiles strong{display:block;line-height:1.25;font-size:clamp(20px,3.5vw,30px);font-variant-numeric:tabular-nums}.tiles span{font-size:13px;color:#3d6266}b{color:var(--teal)}.legend,.row{display:grid;align-items:center;grid-template-columns:130px 1fr 145px 65px;gap:10px;font-size:14px;font-variant-numeric:tabular-nums}.legend{padding:7px 0;color:#586c70;font-size:13px}.row{padding:8px 0;border-top:1px solid var(--gray)}.pair{display:grid;gap:4px}.pair i{height:8px;border-radius:0 5px 5px 0;display:block}.bar1{background:#7c90a0}.bar2{background:#0c8577}.bar3{background:#c27142}.l1{color:#526982}.l2{color:#007067}.l3{color:#994317}.panel{overflow-x:auto}.rows{min-width:580px}.info{padding:12px;background:#f0f7f3;border-radius:8px;margin:12px 0 0}.tiny{font-size:13px}.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid var(--gray);padding:9px 11px}td:first-child,th:first-child{text-align:left}th{color:#576e76;font-weight:500}.first{background:#e6f5ed}.risk{background:#fff1e8}summary{cursor:pointer;padding:8px 0;font-size:14px}footer{margin-top:16px}
+@media(max-width:640px){section{padding:15px}.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.tiles{gap:5px}.tiles div{padding-left:6px}.tiles span{font-size:12px}main{padding:22px 3vw}}
+</style><main>
+<header><small>具身智能 · 08F ／ 独立设备复验</small><h1>看懂过去，能预判下一步吗？</h1><p>用另一台机械臂记录的真实信号，检查两件事。旧模型该不该打折？为了做出更好的选择，值不值得再看一次传感记录？</p></header>
+<section><small>01　原定主实验</small><h2>遮一段自检，会让预测更准吗？</h2>
+<p>模型学过一种运动。给它一段新表面的观测，轮流遮住八段中的一段。用重建结果估计要听取多少旧预测。每个表面含 24 个重量和动力组合。误差比越小越好，直接沿用前半均值为 1。</p>
+<div class="filters"><label>测量信号<select id="sensor"><option value="wrench">腕部前三列幅值</option><option value="suction">吸附读数</option></select></label>
+<label>源动作<select id="source"></select></label><label>测试动作<select id="target"></select></label></div>
+<div class="tiles" id="first"></div><div class="panel"><div id="rows" class="rows"></div></div><p class="info" id="explain"></p>
+<details><summary>展开全部陌生动作的结论</summary><p>原定主量上，自检只在 60 个块中的 11 个降低旧模型损失，要求至少 45 个且每种表面的均值都降低。自检后误差比 0.976，不自检为 0.767。近似重建当前观测的能力不能直接替代预测未来的价值。</p></details></section>
+<section><small>02　冻结的记忆与补测</small><h2>多读一条记录，够不够抵消费用？</h2>
+<p>探测与候选操作使用不同的运动。只根据一个探测决定是否要看第二条，再从另两种候选操作中选峰值较低的那个。价格以训练表面的候选平均绝对差为单位。每种探索顺序和表面等权，表中含费损失越小越好。</p>
+<div class="filters"><label>记忆方式<select id="method"></select></label><label>选择目标<select id="task"><option value="first3">A · 前三列峰值小</option><option value="last3">B · 后三列峰值小</option></select></label><label>额外观测价格<select id="cost"><option value="0">免费</option><option value="2">0.02</option><option value="5" selected>0.05（主价）</option><option value="10">0.10</option><option value="20">0.20</option></select></label></div>
+<div id="policy" class="tiles"></div><div class="scroll"><table><thead><tr><th>测试表面</th><th>不补测</th><th>模型决定</th><th>总补测</th><th>等频随机</th><th>补测率</th></tr></thead><tbody id="values"></tbody></table></div>
+<p class="info" id="verdict"></p><p class="tiny">颜色表示相对不补测的损失变化。绿色为降低，橙色为升高。等频随机与模型在每个测试块花相同预算。记录事先已经采好，实际没有发出机器人动作。</p></section>
+<section><small>03　追加的独立留出</small><h2>只看一次，哪种记忆更好？</h2>
+<p>初次比较后，另外留出 28 个有完整四种动作的条件。这里按三个新表面等权，显示不再补测的选择损失。两个砂纸表面可能相似，不能把重复组合当作独立物体。</p>
+<div class="filters"><label>选择目标<select id="holdtask"><option value="first3">A · 前三列峰值小</option><option value="last3">B · 后三列峰值小</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>记忆方式</th><th>三表面平均</th><th>砂纸 120</th><th>砂纸 320</th><th>正弦复合面</th><th>错配平均</th></tr></thead><tbody id="hold"></tbody></table></div></section>
+<footer>来源　<a href="https://zenodo.org/records/17572045">Rocca 等，2025，UR5e 与 Piab 动态吸附实验</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。按行序重采样并计算，不代表实际安全风险。页面完全离线运行。</footer></main>
+<script>
+const [M,P,R]=DATA_MARKER;
+const id=k=>document.getElementById(k),get=k=>id(k).value,f=x=>x.toFixed(3),pct=x=>(x*100).toFixed(1)+'%',avg=(a,i)=>a.reduce((s,r)=>s+r[i],0)/a.length;
+const surfaces=['粗糙打印面','光滑打印面','纸板','泡沫','塑料膜'],actions={circular:'圆周',horizontal:'水平',star:'星形',vertical:'竖直'},methods={future:'预测后半',shuffle:'打乱后果',delta:'预测变化',recon:'重建前半',latent:'预测潜在表征',rank:'变化幅度排序',random:'随机网络',pca:'主成分',bins:'八段均值',stats:'八项幅值统计',blank:'空白记忆',wide:'全部 384 个数'};
+function opts(k,h,v){id(k).innerHTML=Object.entries(h).map(([x,t])=>'<option value="'+x+'">'+t+'</option>').join('');id(k).value=v}
+opts('method',methods,'future');opts('source',actions,'horizontal');opts('target',actions,'circular');
+function tiles(k,rows){id(k).innerHTML=rows.map(([name,val])=>'<div><span>'+name+'</span><strong>'+val+'</strong></div>').join('')}
+function main(){
+const a=M[[get('sensor'),get('source'),get('target')].join('|')],mx=Math.max(...a.flatMap(r=>[r[1],r[2]]),1),wins=a.filter(r=>r[2]<r[1]).length;
+tiles('first',[['原模型误差比',f(avg(a,1))],['自检后误差比',f(avg(a,2))],['平均信任权重',pct(avg(a,3))]]);
+id('rows').innerHTML='<div class="legend"><span>表面</span><span>上 · 原模型　下 · 自检后</span><span>误差比变化</span><span>权重</span></div>'+a.map(([i,b,c,d])=>'<div class="row"><span>'+surfaces[i]+'</span><div class="pair"><i class="bar1" style="width:'+pct(b/mx)+'"></i><i class="'+(c<b?'bar2':'bar3')+'" style="width:'+pct(c/mx)+'"></i></div><span>'+f(b)+' → '+f(c)+'</span><span>'+pct(d)+'</span></div>').join('');
+id('explain').textContent=(get('source')===get('target')?'动作熟悉。':'动作陌生。')+'自检后有 '+wins+' 个表面误差降低。当前显示一种动作组合，完整结论要看全部组合。';
+}
+function policy(){
+const a=P[[get('task'),get('method'),get('cost')].join('|')];
+tiles('policy',[['不补测损失',f(avg(a,1))],['含费损失',f(avg(a,2))],['补测率',pct(avg(a,5))]]);
+id('values').innerHTML=a.map(([i,s,h,t,u,b])=>'<tr><td>'+surfaces[i]+'</td><td>'+f(s)+'</td><td class="'+(h<s?'first':h>s?'risk':'')+'">'+f(h)+'</td><td>'+f(t)+'</td><td>'+f(u)+'</td><td>'+pct(b)+'</td></tr>').join('');
+id('verdict').textContent='五个表面中，有 '+a.filter(r=>r[2]<r[1]).length+' 个优于不补测，'+a.filter(r=>r[2]<r[4]).length+' 个优于等频随机。将买到的记录换成别的配置，平均含费损失为 '+f(avg(a,6))+'。';
+}
+function hold(){
+let h={rank:methods.rank,rank_shuf:'打乱排序反馈',energy:'八项变化统计',...methods};
+id('hold').innerHTML=Object.entries(h).map(([k,t])=>{const d=R[get('holdtask')+'|'+k];return '<tr><td>'+t+'</td><td><b>'+f(avg(d,1))+'</b></td>'+d.map(r=>'<td>'+f(r[1])+'</td>').join('')+'<td>'+f(avg(d,2))+'</td></tr>'}).join('');
+}
+function refresh(){main();policy();hold()}
+document.querySelectorAll('select').forEach(o=>o.addEventListener('change',refresh));refresh()
+</script></html>

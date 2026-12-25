@@ -1,0 +1,9 @@
+Order: all 256 complete matched cubes, costs and 5 contrasts verified.
+memory 124 correct directions of 192
+pair 167 correct directions of 192
+single 147 correct directions of 192
+wide 158 correct directions of 192
+quiet 123 correct directions of 192
+Paired checks: 5760 costs, 720 schedules, 7 contrasts verified.
+Autonomous doubt: 3840 ledgers, alarm accounting, 8 contrasts verified.
+Combined: 3840 ledgers and 45 contrasts checked independently.

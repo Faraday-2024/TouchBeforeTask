@@ -1,0 +1,32 @@
+compute-node
+Fri Dec 25 12:29:34 PM UTC 2026
+docs/development.md: OK
+docs/protocol.md: OK
+docs/source.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+data/codes.npz: OK
+data/ctrl_codes.npz: OK
+data/scenario.csv: OK
+data/decision.npz: OK
+data/comparison.csv: OK
+src/shared.py: OK
+src/core.py: OK
+src/policy.py: OK
+src/network.py: OK
+src/test.py: OK
+test.sbatch: OK
+policy.sbatch: OK
+network.sbatch: OK
+first3 old 0.212775 0.21501 0.228535 0.214476 0.250463 0.143069 0.058925 0.008925
+first3 margin 0.209894 0.21501 0.228535 0.212681 0.178935 0.190609 0.078588 0.028588
+last3 old 0.237628 0.227389 0.291517 0.234375 0.106481 0.139026 -0.04616 -0.09616
+last3 margin 0.231403 0.227389 0.291517 0.232317 0.087963 0.144228 0.004361 -0.045639
+21af885fbca0c593546943ca3ba87f63c45c33fc936ac16f2dbbf18f9b813b36  results/purchase_checks.csv
+4fc90f03d65f4c92433638214ab31c075e90232f65a4b00b97441843e878355b  results/purchase_index.csv
+09812f9135c3defe90ac94747ae07fcc8a8ed4e6a9960d9544234bc2481deccb  results/purchase.npz
+e4d652c8ce9f8bb100d2b8a271d0571cfabba14f370fbc07159dea8b1e140db7  results/purchases.csv
+c5938e0bc310598f8a1749e268928f77932492e793c49227bda5d39b4beb2c3d  results/purchase_seed.csv
+ef1e075a34b00897b34d6d35552f116695ea0a1effc58851eb68614d95972268  results/purchase_summary.csv
+68a1dc2c4635038f23986263bd72af0bb7bbbe945af3907b0b2a6c24d926fc17  results/purchase_surface.csv
+Fri Dec 25 12:29:35 PM UTC 2026

@@ -1,0 +1,8 @@
+example,case,forward,reverse,blind
+complementary,positive,0.5,0.1,0.3
+complementary,independent,0.5,0.5,0.5
+complementary,reverse,0.5,0.9,0.7
+independent_signs,positive,0.625,0.375,0.5
+independent_signs,independent,0.5,0.5,0.5
+independent_signs,reverse,0.375,0.625,0.5
+independent_signs,quality,0.42500000000000004,0.17500000000000004,0.30000000000000004

@@ -1,0 +1,5 @@
+sensor,case,n,valid,vs_ridge,vs_carry,surface_ridge_r,surface_ridge_mse,surface_carry_r,surface_carry_mse,risk,positive,kept
+wrench,same,20,1,3,17,1,1,5,5,-,-,1
+wrench,new,60,1,11,47,1,1,4,5,0,0,-
+suction,same,20,1,4,17,1,1,4,4,-,-,1
+suction,new,60,1,12,56,1,1,4,5,0,0,-

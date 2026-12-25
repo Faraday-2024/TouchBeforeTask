@@ -1,0 +1,79 @@
+compute-node
+Fri Dec 25 12:09:17 PM UTC 2026
+docs/external.md: OK
+docs/secondary.md: OK
+docs/conventions.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+src/external.py: OK
+src/shared.py: OK
+src/train.py: OK
+src/decide.py: OK
+external.sbatch: OK
+train.sbatch: OK
+decision.sbatch: OK
+score 0 0.13
+score 1 0.26
+score 2 0.39
+score 3 0.51
+score 4 0.64
+score 5 0.77
+score 6 0.89
+score 7 1.02
+score 8 1.15
+score 9 1.27
+score 10 1.4
+score 11 1.53
+score 12 1.65
+score 13 1.78
+score 14 1.91
+score 15 2.03
+score 16 2.16
+score 17 2.28
+score 18 2.41
+score 19 2.53
+score 20 2.66
+score 21 2.79
+score 22 2.91
+score 23 3.04
+score 24 3.17
+score 25 3.29
+score 26 3.42
+score 27 3.55
+score 28 3.67
+score 29 3.8
+price 0.05
+future first3 0.21277 0.20025 0.25046 0.21501 0.22853 0.21448 0.2522
+future last3 0.23763 0.2323 0.10648 0.22739 0.29152 0.23438 0.24261
+shuffle first3 0.23805 0.22808 0.19931 0.23651 0.27094 0.23977 0.25832
+shuffle last3 0.23646 0.22455 0.23819 0.23302 0.27019 0.23671 0.25311
+recon first3 0.21513 0.20291 0.24444 0.2166 0.23585 0.21487 0.24476
+recon last3 0.23091 0.22591 0.1 0.22341 0.28335 0.23004 0.23978
+delta first3 0.22922 0.2167 0.25046 0.22812 0.25998 0.22966 0.26467
+delta last3 0.21864 0.20908 0.1912 0.22704 0.25734 0.22638 0.24444
+latent first3 0.21155 0.20229 0.18519 0.21158 0.22572 0.21338 0.23338
+latent last3 0.24197 0.24058 0.02778 0.23697 0.30395 0.24005 0.23693
+rank first3 0.16411 0.16117 0.0588 0.16041 0.20943 0.16405 0.17247
+rank last3 0.18185 0.1782 0.07292 0.17416 0.23699 0.18142 0.18184
+random first3 0.25154 0.23709 0.28912 0.23537 0.28693 0.24947 0.28761
+random last3 0.27476 0.25898 0.31551 0.26992 0.30384 0.27717 0.30913
+pca first3 0.19547 0.18383 0.23264 0.19367 0.24846 0.19959 0.2326
+pca last3 0.22184 0.20878 0.26111 0.2103 0.23246 0.21518 0.24735
+bins first3 0.23047 0.2237 0.13542 0.22133 0.26222 0.22747 0.25568
+bins last3 0.23787 0.23301 0.09722 0.23385 0.28648 0.23864 0.25313
+stats first3 0.17668 0.16414 0.25069 0.17957 0.21224 0.18587 0.21581
+stats last3 0.20392 0.19611 0.15625 0.18647 0.23993 0.19714 0.2072
+blank first3 0.26237 0.26237 0.0 0.26237 0.31237 0.26237 0.26237
+blank last3 0.2124 0.2124 0.0 0.2124 0.2624 0.2124 0.2124
+wide first3 0.30362 0.28355 0.40139 0.3126 0.28663 0.29986 0.36316
+wide last3 0.28166 0.26211 0.39097 0.29021 0.26151 0.28196 0.33244
+first3 [('stop', 1, 0), ('always', 4, 1), ('uniform', 2, 0), ('mismatch', 4, 1), ('shuffle', 2, 0), ('recon', 3, 0), ('pca', 2, 0), ('stats', 1, 0), ('bins', 2, 0), ('blank', 3, 0), ('wide', 4, 1)]
+last3 [('stop', 0, 0), ('always', 5, 1), ('uniform', 2, 0), ('mismatch', 3, 1), ('shuffle', 1, 0), ('recon', 3, 0), ('pca', 1, 0), ('stats', 1, 0), ('bins', 3, 0), ('blank', 0, 0), ('wide', 4, 1)]
+15a8b82927b3041bcc3460b6f56f4dad4c8b34aa56b0a100fc76e1b43e474851  results/choice_gates.csv
+563f74c1ade6cce0ccb354ceaab0f5d6e8f14cf463c8b617f83f9722a8e57e1e  results/choices.csv
+bf44afb7ec0eba373599ea9f0d35e788aa0726a7abe26cca9f7e2c6f0af99413  results/choice_seeds.csv
+18e8cffbe132662ab4142506a1349f993b7685ee5380715110207606df90021d  results/choice_summary.csv
+18d1a319eff5ce5a739c3173891e9cf101d9ee96bb005eea30d5e6c826a36c10  results/choice_surfaces.csv
+f0fae54e0512d42b00923825a7232627721e68c475239f4245a02d34bd9fabca  results/decision.npz
+1e59a08d57c6ebc5a62a8bbb87758bd256f2bde97043b9694e4473d0f7203cb3  results/scenario.csv
+Fri Dec 25 12:09:22 PM UTC 2026

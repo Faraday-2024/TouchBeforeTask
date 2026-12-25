@@ -1,0 +1,6 @@
+2026-12-25T15:43:39.6945398+08:00
+Traceback (most recent call last):
+  File ".\work\probe7n\src\cross_stats.py", line 7, in <module>
+    v[a,b,'main']=np.mean([v[a,b,w] for w in ['early','late','center','split']],0)
+                           ~^^^^^^^
+KeyError: ('learn', 'learn', 'early')

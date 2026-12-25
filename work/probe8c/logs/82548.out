@@ -1,0 +1,8 @@
+compute-node
+Fri Dec 25 10:29:26 AM UTC 2026
+results/seen.npz: OK
+results/trainmore.npz: OK
+results/testmore.npz: OK
+source feedback (5120, 2, 3)
+source baselines (59904, 160, 6)
+Fri Dec 25 10:29:56 AM UTC 2026

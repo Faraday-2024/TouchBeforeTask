@@ -1,0 +1,6 @@
+2026-12-25T14:27:50+08:00 Validation only. Fixed bandwidth 0.2
+2026-12-25T14:28:10+08:00 Original sensor model reproduced at all steps, largest discrepancy 7.771561172376096e-15
+2026-12-25T14:28:10+08:00 Saved band 4
+2026-12-25T14:28:10+08:00 Saved precision 1536
+2026-12-25T14:28:10+08:00 Saved precision_summary 9
+2026-12-25T14:28:10+08:00 Saved precision_paired 12

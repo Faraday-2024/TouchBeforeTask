@@ -1,0 +1,17 @@
+compute-node
+Fri Dec 25 10:01:03 AM UTC 2026
+fb303ff477fbd46126414accdba3757a975b7ceb9f768cce377307116c4d1b65  src/score.py
+inputs verified
+seeds 94
+primary 4
+identity 152
+contrasts 272
+neighbors 304
+decisions 152
+strata 152
+main hypothesis True
+{'group': 'friction', 'reference': 'blank', 'difference': 0.3639322916666667, 'lower': 0.33517659505208347, 'upper': 0.39268798828125, 'passed': True}
+{'group': 'friction', 'reference': 'exact', 'difference': 0.707248263888889, 'lower': 0.6697048611111107, 'upper': 0.7437065972222219, 'passed': True}
+{'group': 'stiffness', 'reference': 'blank', 'difference': 0.37282986111111116, 'lower': 0.34375000000000006, 'upper': 0.4008246527777776, 'passed': True}
+{'group': 'stiffness', 'reference': 'exact', 'difference': 0.6128472222222222, 'lower': 0.5740017361111104, 'upper': 0.6496324327256939, 'passed': True}
+Fri Dec 25 10:01:08 AM UTC 2026

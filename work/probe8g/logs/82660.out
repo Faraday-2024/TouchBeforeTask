@@ -1,0 +1,7 @@
+compute-node
+Fri Dec 25 12:41:07 PM UTC 2026
+src/checkpair.py: OK
+checkpair.sbatch: OK
+PASS independent CPU reload 900 max normalized difference 2.291062236403534e-06
+PASS 2160 surface-pair designs, 4320 choice/swapped and residual comparisons. Cell permutation verified.
+Fri Dec 25 12:41:14 PM UTC 2026

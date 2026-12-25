@@ -1,0 +1,3 @@
+2026-12-25T15:28:26+08:00 300 posterior forecast integrations, worst absolute error 2.7755575615628914e-17
+2026-12-25T15:28:27+08:00 grid refinements 2 0.0018976103505963238
+2026-12-25T15:28:27+08:00 matched grid_check 6

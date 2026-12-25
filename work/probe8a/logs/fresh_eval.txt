@@ -1,0 +1,38 @@
+sha256 OK 39
+primary scores replay 104 max diff 4.440892098500626e-16
+fresh_pairs 384
+raw familiar 0.9115 0.975 0.9519 0.7953
+raw changed 0.8768 0.9369 0.9281 0.7524
+pca8 familiar 0.9388 0.9808 0.9923 0.8329
+pca8 changed 0.8838 0.8963 0.9611 0.7853
+summary8 familiar 0.8701 0.9704 0.988 0.6274
+summary8 changed 0.744 0.864 0.9619 0.3701
+blank familiar 0.0 0.0 0.0 0.0
+blank changed 0.0 0.0 0.0 0.0
+commands familiar 0.0035 -0.0431 -0.0039 0.0645
+commands changed 0.0018 0.0168 -0.065 0.0575
+random familiar 0.8779 0.9247 0.9529 0.7431
+random changed 0.6808 0.7374 0.8609 0.4201
+reconstruct familiar 0.9532 0.985 0.9916 0.8751
+reconstruct changed 0.8522 0.8954 0.9414 0.706
+latent familiar 0.7774 0.8943 0.939 0.4682
+latent changed 0.5613 0.7736 0.7588 0.1046
+future familiar 0.964 0.9977 0.9965 0.8903
+future changed 0.9535 0.9947 0.9943 0.8623
+feedback familiar 0.9615 0.9961 0.9919 0.889
+feedback changed 0.9536 0.9926 0.9869 0.873
+rank familiar 0.9614 0.9952 0.9949 0.8863
+rank changed 0.9593 0.9947 0.9929 0.8821
+shuffle familiar 0.6706 0.681 0.777 0.5428
+shuffle changed 0.3001 0.4073 0.3219 0.1545
+horizontal familiar 0.9649 0.9975 0.9961 0.8936
+horizontal changed 0.9517 0.9957 0.9935 0.856
+vertical familiar 0.7551 0.4044 0.9955 0.8928
+vertical changed 0.6563 0.1604 0.9782 0.8706
+mixedup familiar 0.7005 0.6926 0.8432 0.5542
+mixedup changed 0.2725 0.223 0.4506 0.1349
+sensory familiar 0.951 0.9783 0.9923 0.8751
+sensory changed 0.8636 0.8876 0.9582 0.733
+fresh_per_seed 76
+fresh_summary 32
+fresh_paired 192

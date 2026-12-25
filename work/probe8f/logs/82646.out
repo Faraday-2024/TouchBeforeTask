@@ -1,0 +1,19 @@
+compute-node
+Fri Dec 25 12:12:25 PM UTC 2026
+docs/external.md: OK
+docs/secondary.md: OK
+docs/conventions.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+src/external.py: OK
+src/shared.py: OK
+src/train.py: OK
+src/decide.py: OK
+external.sbatch: OK
+train.sbatch: OK
+decision.sbatch: OK
+NVIDIA H100 80GB HBM3
+done 90 34.5
+8cbc08e4ecef4dbe2d917af0d7255d3ead14b3cffcd1677cb5415b3b5d0a272a  results/ctrl_codes.npz
+e6eab1a00c0e174e1eac790c0249daf5e6b377f1948c0790315ec387b1633f32  results/ctrl_train.csv
+Fri Dec 25 12:13:01 PM UTC 2026

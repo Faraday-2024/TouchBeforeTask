@@ -1,0 +1,13 @@
+laws: 25 temporal and two channel-pair distributions, all 6561 outcomes, benefit 0.03753319364248801
+static offers 735 agreement 0.6171530180266842
+grid samples 4095 trace steps 1024
+nine-state offers 2560 largest absolute difference 1.163513729807164e-13
+one receipt maximum gross 0.006072707151959703 two full same-slot receipts
+chance first useful 2.6744868267660924e-06 gross option per remaining 3.3939469387481406e-10 two net using fixed actions within batch (1024) -0.03999965313862286
+second compulsory action could save 0.001721176258799921 two full with online action -0.038278476879822936
+gate saving overall {'gain': np.float64(0.000791821479797422), 'low': np.float64(0.00026387202739734287), 'high': np.float64(0.0013300813436508058)} first 28 {'gain': np.float64(0.0004467064993722689), 'low': np.float64(-4.106344495484378e-05), 'high': np.float64(0.0009370207105364205)} final 4 {'gain': np.float64(0.003207626342773494), 'low': np.float64(0.00206450271606449), 'high': np.float64(0.004405860900878975)}
+share in last four 0.5063682952239005
+batch last check in late recovery after recovery 0
+rank last check in late recovery after recovery 382
+verified free meter choice exactly equals anchor-only on 3584 records
+AUDIT PASSED

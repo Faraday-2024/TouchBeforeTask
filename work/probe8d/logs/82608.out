@@ -1,0 +1,35 @@
+compute-node
+Fri Dec 25 11:16:18 AM UTC 2026
+data/real.npz: OK
+data/trials.csv: OK
+docs/protocol.md: OK
+docs/interventions.md: OK
+src/common.py: OK
+src/train.py: OK
+src/score.py: OK
+src/intervene.py: OK
+src/audit.py: OK
+src/extract.py: OK
+src/download.py: OK
+src/raw.py: OK
+train.sbatch: OK
+intervene.sbatch: OK
+future 0.4833 0.5
+recon 0.4689 0.4733
+shuffle 0.4911 0.5244
+delta 0.5367 0.52
+delta_shuffle 0.4922 0.5422
+pre 0.4733 0.4933
+latent 0.5333 0.4956
+rank 0.5189 0.51
+weak 0.5289 0.5244
+random 0.51 0.4856
+pca 0.47 0.4733
+pre_pca 0.4833 0.5767
+total 0.5067 0.5
+full 0.52 0.51
+blank 0.5 0.5
+later 0.5467 0.4933
+1f21d4e98de6a93c3b1aab00abcbbcae4867872cfd7fbf97051bcb5752abd5eb  results/pairs.csv
+90d5027b76730500eacf142d7683d237eb94375f813a7c875412ec76f4d64061  results/local.csv
+Fri Dec 25 11:16:18 AM UTC 2026

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File ".\work\probe7i\src\spread.py", line 65, in <module>
+    if __name__=='__main__':audit()
+                            ^^^^^^^
+  File ".\work\probe7i\src\spread.py", line 34, in audit
+    groups[tag]=[i for i in groups['paid_by_40'] if int(lookup[i,8]['channel'])==c]
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '0.0'

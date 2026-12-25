@@ -1,0 +1,24 @@
+3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]
+Chosen by expected net [('blind', 128, 0.0), ('forward', 128, 0.0), ('alternate', 128, 0.0), ('two', 128, 0.2), ('three', 128, 0.2), ('conditional', 128, 0.0)]
+mix done
+stable done
+reverse done
+independent done
+quality done
+combined done
+Toy checks identical
+2026-12-25T09:42:10+08:00 cal stable
+2026-12-25T09:42:18+08:00 cal mix
+2026-12-25T09:42:23+08:00 cal iid_s
+2026-12-25T09:42:30+08:00 cal iid_p
+2026-12-25T09:42:38+08:00 test stable 1792
+2026-12-25T09:42:46+08:00 test mix 1792
+2026-12-25T09:42:53+08:00 test iid_s 1792
+2026-12-25T09:43:00+08:00 test iid_p 1792
+2026-12-25T09:43:08+08:00 test rev_s 1792
+2026-12-25T09:43:16+08:00 test rev_p 1792
+2026-12-25T09:43:25+08:00 test plus 1792
+2026-12-25T09:43:33+08:00 test minus 1792
+All calibration cutoffs, cost accounting, event scoring and exposure matches passed.
+Masked feedback, true scores and event metadata. 24576 choices unchanged. 07A baseline detectors agree.
+Compared 17 computed CSV files. Non-identical: []

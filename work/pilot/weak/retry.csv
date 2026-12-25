@@ -1,0 +1,9 @@
+robot,task,subset,once_pct,always_pct,random_pct,uncertain_pct,delta_pp,lo_pp,hi_pp,fixed_per90,spoiled_per90
+Baxter,weight,all_pairs,95.111,97.111,95.556,97.5,1.944,0.932,3.074,2.4,0.25
+Baxter,weight,trial0_to_1,94.444,97.778,95.185,96.667,1.481,-0.494,4.321,2.0,0.0
+Baxter,content,all_pairs,41.556,47.222,42.815,43.667,0.852,-0.852,2.605,4.3,2.4
+Baxter,content,trial0_to_1,42.222,48.889,43.704,45.556,1.852,-2.716,6.79,5.0,2.0
+UR5,weight,all_pairs,97.778,98.0,97.827,98.389,0.562,0.043,1.21,0.6,0.05
+UR5,weight,trial0_to_1,96.667,96.667,96.667,97.778,1.111,0.0,3.086,1.0,0.0
+UR5,content,all_pairs,57.778,61.111,58.519,59.889,1.37,-0.136,2.858,4.3,2.4
+UR5,content,trial0_to_1,56.667,61.111,57.654,60.0,2.346,-2.222,7.037,5.0,2.0

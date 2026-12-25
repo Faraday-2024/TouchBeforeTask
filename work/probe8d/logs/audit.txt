@@ -1,0 +1,1 @@
+PASS: 300 input hashes and physical targets, 10 train-only channel masks, 700 one-shot and ridge rows, 150 paired averages, 30 summaries, 14 decisions.

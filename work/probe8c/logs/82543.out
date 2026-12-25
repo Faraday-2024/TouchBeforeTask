@@ -1,0 +1,16 @@
+compute-node
+Fri Dec 25 10:28:23 AM UTC 2026
+60003fa0ca809cc2b393016c17017fbacde3bbc9cb469ac2f072e907e23d0d83  docs/protocol.md
+5cae17ea3d6edb1a2d044a008d710f88028bc18781e852cd2cc3c5bdcfd6245e  src/sample.py
+6b0d507455b4756cbbfcebd597c913fd9016e91e8e352218cb5eaf3705e7f45e  src/collect.py
+e28aadcd4f0cf952e039e8d6fc4110a829e9f8fe6e9040d17c4c7e7436c8e0de  src/legacy.py
+MuJoCo 3.3.2 NumPy 1.26.4
+pairs 1024
+pairs 2048
+pairs 3072
+pairs 4096
+pairs 5120
+pairs 6144
+pairs 7168
+unique 25600 new trajectories (7168, 2, 4, 160, 6)
+Fri Dec 25 10:29:07 AM UTC 2026

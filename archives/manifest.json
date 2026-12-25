@@ -1,0 +1,448 @@
+[
+  {
+    "name": "02-delayed-goal-study.zip",
+    "sha256": "335284ba6804d79f8a893ae9dd4627f9c3a657b8f47707eb73487c890a31fbf5",
+    "bytes": 14394679,
+    "files": 24,
+    "modified": [
+      "manifest.json"
+    ],
+    "original_sha256": "be05bf2cf8a2cabcb02ce8d03877fd0b0535b66212ac153e93dfbfa11d0a0463"
+  },
+  {
+    "name": "03-interaction-memory.zip",
+    "sha256": "8bca343ffd9e111e93a926560f8387da93bad496b39a3d59bd2edc09c41cdead",
+    "bytes": 2731093,
+    "files": 32,
+    "modified": [
+      "interaction_memory/README.md",
+      "interaction_memory/audit.sbatch",
+      "interaction_memory/run.sbatch",
+      "interaction_memory/SHA256SUMS"
+    ],
+    "original_sha256": "ac10c842038a0a15ae4a3a610b9f5f50c32fb0b01b171adeda414a01c8cef07c"
+  },
+  {
+    "name": "04-active-sensing.zip",
+    "sha256": "96b158f73657946d20069451ca4d6b7abb4130f745d1bb141cf4f2a31ce11b5a",
+    "bytes": 639508,
+    "files": 35,
+    "modified": [
+      "04_active_sensing/README.md",
+      "04_active_sensing/run.sbatch",
+      "04_active_sensing/stream.sbatch",
+      "04_active_sensing/SHA256SUMS"
+    ],
+    "original_sha256": "416de16a617d42086c66ba4c2f4cd0b2dc4019899a858bea9d751b4833e6184c"
+  },
+  {
+    "name": "05-reconsider.zip",
+    "sha256": "3e51434301cbc5eeba5b9bc86a8c009ccf60bd7a3cc4393c56e5d6b649d4baa8",
+    "bytes": 1470939,
+    "files": 46,
+    "modified": [
+      "05_reconsider/README.md",
+      "05_reconsider/run.sbatch",
+      "05_reconsider/timing.sbatch",
+      "05_reconsider/mechanism.sbatch",
+      "05_reconsider/reproduce.sbatch",
+      "05_reconsider/SHA256SUMS"
+    ],
+    "original_sha256": "fbbbe96971351c693e2f9ad7523d9d4b3dedcc78b8551bcb697f396085834b27"
+  },
+  {
+    "name": "06-attribution.zip",
+    "sha256": "65bfda0a7c53453182fcd2748e5e9a03a5da7f505a8a32b946a31691cad706e2",
+    "bytes": 11252944,
+    "files": 62,
+    "modified": [
+      "06_attribution/run.sbatch",
+      "06_attribution/curves.sbatch",
+      "06_attribution/gate.sbatch",
+      "06_attribution/intervene.sbatch",
+      "06_attribution/strict.sbatch",
+      "06_attribution/verify_gate.sbatch",
+      "06_attribution/SHA256SUMS"
+    ],
+    "original_sha256": "0633f9e31b366e25918ccfcceb6bd737296cb28f45ce8ae5d13c3a152a371ac8"
+  },
+  {
+    "name": "07c-context.zip",
+    "sha256": "25758a2412e033170d83ab134f9bfc73ed75ba11778c9cfe165e53639dc20a89",
+    "bytes": 1031224,
+    "files": 63,
+    "modified": [
+      "07c/outputs/Gemini-研究讨论记录.md",
+      "07c/SHA256SUMS"
+    ],
+    "original_sha256": "2ebb2b90df144bc2f17a7d60c8c79d96d141ab5a9ce5f10786c2a64ae25647b6"
+  },
+  {
+    "name": "07d-loop.zip",
+    "sha256": "66ade71e7541f6c108e06cfe7e8ebaef8d7b714ff34abc1d1d6709b157755cd7",
+    "bytes": 1052258,
+    "files": 50,
+    "modified": [
+      "07d/outputs/Gemini-研究讨论记录.md",
+      "07d/SHA256SUMS"
+    ],
+    "original_sha256": "6bc4e23d6d945fcfe35ed1f7b6dc5aebe1ee56a598ba066dd964ac6aad8e1b43"
+  },
+  {
+    "name": "07e-weight.zip",
+    "sha256": "632075fc654979ee7ed42bbd207265295b5ffd370bca858e466593f7df197da8",
+    "bytes": 1236734,
+    "files": 66,
+    "modified": [
+      "07e/outputs/Gemini-研究讨论记录.md",
+      "07e/SHA256SUMS"
+    ],
+    "original_sha256": "ebe25bf5d39939b80750a65e7f2dca4fea6f7d5bdd884c37eceef0f8225e8435"
+  },
+  {
+    "name": "07f-uncertainty.zip",
+    "sha256": "540a95f37a75c7807c0e3c80ab9ec2e4402b127ca8632a16433659f742bfbb74",
+    "bytes": 1349157,
+    "files": 56,
+    "modified": [
+      "07f/outputs/Gemini-研究讨论记录.md",
+      "07f/SHA256SUMS"
+    ],
+    "original_sha256": "a59d402e3c223e0cf28a5404194fa169a0eaa7fa7bab0b263813b11446762721"
+  },
+  {
+    "name": "07g-retry.zip",
+    "sha256": "5fb5dc22910724ed6381022392d368dd68b517dbbbca769a44d7b4d9240a2a47",
+    "bytes": 1063332,
+    "files": 58,
+    "modified": [
+      "07g/work/probe7g/logs/main.txt",
+      "07g/outputs/Gemini-研究讨论记录.md",
+      "07g/SHA256SUMS"
+    ],
+    "original_sha256": "5d1ebf3455649b691f3fc26245900e258f0fcf899906f1f9cbb4fdb785ad794c"
+  },
+  {
+    "name": "07h-evidence.zip",
+    "sha256": "9e865025a8d264f8c45009762e52233a7564b557a7fff667434a14d0297d7e9d",
+    "bytes": 2042794,
+    "files": 81,
+    "modified": [
+      "07h/work/probe7h/logs/reconsider.txt",
+      "07h/work/probe7h/logs/trial.txt",
+      "07h/outputs/Gemini-研究讨论记录.md",
+      "07h/SHA256SUMS"
+    ],
+    "original_sha256": "695d5c65b545c2236c632ac3f18986cb5d8fe15dfb91ef4a6c2b01841d05c7cc"
+  },
+  {
+    "name": "07i-second.zip",
+    "sha256": "b78baa1f7b741f4c3c766dd01d2d444ff32a98ae548b59a74867d7c030ef8ee4",
+    "bytes": 2618109,
+    "files": 73,
+    "modified": [
+      "07i/work/probe7i/logs/ledger.txt",
+      "07i/work/probe7i/logs/spread.txt",
+      "07i/outputs/Gemini-研究讨论记录.md",
+      "07i/SHA256SUMS"
+    ],
+    "original_sha256": "8e26227db5937173808ac139e0d822090fa8e120a4627ad64539c05d450cf58e"
+  },
+  {
+    "name": "07j-memory.zip",
+    "sha256": "86811eb7e8d8fad9e782fcfcd2bdf79dc147e3414d4378f4481e6020b1338c01",
+    "bytes": 2882384,
+    "files": 81,
+    "modified": [],
+    "original_sha256": "86811eb7e8d8fad9e782fcfcd2bdf79dc147e3414d4378f4481e6020b1338c01"
+  },
+  {
+    "name": "07k-evidence.zip",
+    "sha256": "740881f9e5038b63d860f934e34561ab6005d597e545bcf8ad89f438192538b3",
+    "bytes": 5137627,
+    "files": 94,
+    "modified": [
+      "07k/work/probe7k/logs/score.txt",
+      "07k/work/probe7k/logs/train.txt",
+      "07k/SHA256SUMS"
+    ],
+    "original_sha256": "1db413ff34fc25dd8d01db82910c265246244b4a162d90e94225d486078de774"
+  },
+  {
+    "name": "07l-evidence.zip",
+    "sha256": "64ce1e279c9af1a6c6613dde6445c0a6d54b4670f54d4d9e75f5d2780f02b127",
+    "bytes": 6059885,
+    "files": 113,
+    "modified": [
+      "07l/work/probe7l/logs/actions.txt",
+      "07l/SHA256SUMS"
+    ],
+    "original_sha256": "88fd1bb319ddd13f2d8822a01ed3414d0e73df9bac341d42c631a175e131a2eb"
+  },
+  {
+    "name": "07m-evidence.zip",
+    "sha256": "c0ba57e490da240046e04281bea737d698c2f75799679343f2c4807d329d4bf9",
+    "bytes": 16751870,
+    "files": 84,
+    "modified": [
+      "07m/work/probe7m/logs/decision.txt",
+      "07m/SHA256SUMS"
+    ],
+    "original_sha256": "250b93e3986756392c3d78f112399adebe150e18bb59df601bd31c976fc8cb7a"
+  },
+  {
+    "name": "07n-evidence.zip",
+    "sha256": "107f26e929f7f41c196b818e4178f74feb46cfbf57ef5eb3a0f26c19eef80894",
+    "bytes": 7725958,
+    "files": 102,
+    "modified": [
+      "work/probe7n/logs/aborted/cross_stats.txt",
+      "SHA256SUMS.txt"
+    ],
+    "original_sha256": "195f0fbc74af528e78ca4b3a427539f0c58e570ecda50dd9e2ff9a14cc7d355e"
+  },
+  {
+    "name": "07o-evidence.zip",
+    "sha256": "1c7658eae40d500d307e3b86a19b2f14b0173d3d8cca64d7f1f1348d875e6b24",
+    "bytes": 8123219,
+    "files": 92,
+    "modified": [],
+    "original_sha256": "1c7658eae40d500d307e3b86a19b2f14b0173d3d8cca64d7f1f1348d875e6b24"
+  },
+  {
+    "name": "07p-evidence.zip",
+    "sha256": "be7874ec37192dd80adac67e8fb900fb3ff4fbc331925fa0f3680b2bacb3b91a",
+    "bytes": 6555267,
+    "files": 87,
+    "modified": [],
+    "original_sha256": "be7874ec37192dd80adac67e8fb900fb3ff4fbc331925fa0f3680b2bacb3b91a"
+  },
+  {
+    "name": "07q-evidence.zip",
+    "sha256": "624a5d1997b716a3105ec06e27ba8e5b89727c2497e09d05a1ff9fe30ade2375",
+    "bytes": 5690849,
+    "files": 49,
+    "modified": [
+      "work/probe7q/logs/certificate_print_issue.txt",
+      "SHA256SUMS.txt"
+    ],
+    "original_sha256": "843460da9bf03108379717c334b7e4d8ac38b575bb0f9354522fdba7a3339678"
+  },
+  {
+    "name": "08a-evidence.zip",
+    "sha256": "e9b9addfc4d7458ef293304703007fa0f68f7706b2e42e15a0861cc0d43c6c28",
+    "bytes": 138336373,
+    "files": 128,
+    "modified": [
+      "collect.sbatch",
+      "more.sbatch",
+      "newdata.sbatch",
+      "repeat.sbatch",
+      "repeatdata.sbatch",
+      "train.sbatch",
+      "logs/82469.out",
+      "logs/82470.out",
+      "logs/82478.out",
+      "logs/82479.out",
+      "logs/82482.out",
+      "logs/82484.out",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "2fdca46ece588889840a8190aa9f0a46f104baf0ca3b8ad3331ff8551bbf4898"
+  },
+  {
+    "name": "08b-evidence.zip",
+    "sha256": "ab2097d236d37d1497cbea550313eb9095d5fe2f6f2a638f88763a7eb7bf1dd9",
+    "bytes": 182459992,
+    "files": 132,
+    "modified": [
+      "08b_pairs/choose.sbatch",
+      "08b_pairs/encode.sbatch",
+      "08b_pairs/final.sbatch",
+      "08b_pairs/fixed.sbatch",
+      "08b_pairs/generate.sbatch",
+      "08b_pairs/logs/82489.out",
+      "08b_pairs/logs/82490.out",
+      "08b_pairs/logs/82492.out",
+      "08b_pairs/logs/82495.out",
+      "08b_pairs/logs/82498.out",
+      "08b_pairs/logs/82503.out",
+      "08b_pairs/logs/82504.out",
+      "08b_pairs/logs/82510.out",
+      "08b_pairs/measure.sbatch",
+      "08b_pairs/narrow.sbatch",
+      "08b_pairs/score.sbatch",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "2c26da8eb5fd5a17f6749b3bbf5f74e4e176915696680c3133000e3ae82e45df"
+  },
+  {
+    "name": "08c-evidence.zip",
+    "sha256": "e52cf9bc4a3ad8c5f64a0872e1f54129ef2e14a44f84a6249ab4f32553c481aa",
+    "bytes": 152677328,
+    "files": 193,
+    "modified": [
+      "08c_active/commit.sbatch",
+      "08c_active/encode.sbatch",
+      "08c_active/extra.sbatch",
+      "08c_active/held.sbatch",
+      "08c_active/held2.sbatch",
+      "08c_active/learn.sbatch",
+      "08c_active/logs/82543.out",
+      "08c_active/logs/82547.out",
+      "08c_active/logs/82548.out",
+      "08c_active/logs/82551.out",
+      "08c_active/logs/82559.out",
+      "08c_active/logs/82560.out",
+      "08c_active/logs/82562.out",
+      "08c_active/logs/82563.out",
+      "08c_active/logs/82565.out",
+      "08c_active/logs/82566.out",
+      "08c_active/logs/82571.out",
+      "08c_active/logs/82573.out",
+      "08c_active/logs/82574.out",
+      "08c_active/logs/82575.out",
+      "08c_active/relabel.sbatch",
+      "08c_active/sample.sbatch",
+      "08c_active/sample2.sbatch",
+      "08c_active/score.sbatch",
+      "08c_active/score2.sbatch",
+      "08c_active/source.sbatch",
+      "08c_active/swapdata.sbatch",
+      "08c_active/swapencode.sbatch",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "977a422d5cf26e1e40e592f79b28b63820f0908341c57b6b6d1daa98e1c42644"
+  },
+  {
+    "name": "08d-evidence.zip",
+    "sha256": "379514a99cd7371b288c02df9971743ad20913112caf579eae34e601c8106f5a",
+    "bytes": 22785337,
+    "files": 70,
+    "modified": [
+      "docs/checks.sha256",
+      "fetch.sbatch",
+      "intervene.sbatch",
+      "logs/82589.err",
+      "logs/82589.out",
+      "logs/82602.out",
+      "logs/82604.out",
+      "logs/82607.out",
+      "logs/82608.out",
+      "logs/82609.out",
+      "logs/82611.out",
+      "near.sbatch",
+      "pairs.sbatch",
+      "probe.sbatch",
+      "smoke.sbatch",
+      "train.sbatch",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "d746dde6f9a75d58025bdb2c6e4ddafbd258c7ec0ae0f6203ddc8cc321e0aa68"
+  },
+  {
+    "name": "08e-evidence.zip",
+    "sha256": "25a0598c97ed5af50a8a8cd215718213a85c794f9f7ae027a5e694b354bd0b89",
+    "bytes": 26271960,
+    "files": 76,
+    "modified": [
+      "challenge.sbatch",
+      "diagnose.sbatch",
+      "docs/inputs.sha256",
+      "linear.sbatch",
+      "logs/82621.out",
+      "logs/82622.out",
+      "logs/82623.out",
+      "logs/82626.out",
+      "logs/82627.out",
+      "logs/82628.out",
+      "logs/82629.out",
+      "replicate.sbatch",
+      "score.sbatch",
+      "smoke.sbatch",
+      "train.sbatch",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "2024c1c3c98bbd066f16c49d3123c5e48a7eac5b99c0d79b67f6d47def1f323f"
+  },
+  {
+    "name": "08f-evidence.zip",
+    "sha256": "69f84685fb41720a0d188f3f4c7984db1ca4de04a0c81949871f15b1cfde20de",
+    "bytes": 19995999,
+    "files": 115,
+    "modified": [
+      "calibrate.sbatch",
+      "control.sbatch",
+      "decision.sbatch",
+      "docs/hold.sha256",
+      "docs/inputs.sha256",
+      "docs/reproduce.md",
+      "external.sbatch",
+      "holdcheck.sbatch",
+      "holdout.sbatch",
+      "logs/82633.out",
+      "logs/82634.out",
+      "logs/82637.out",
+      "logs/82638.out",
+      "logs/82639.out",
+      "logs/82640.out",
+      "logs/82641.out",
+      "logs/82646.out",
+      "logs/82647.out",
+      "logs/82651.out",
+      "logs/82652.out",
+      "logs/verify_files.txt",
+      "oldcontrol.sbatch",
+      "sanity.sbatch",
+      "smoke.sbatch",
+      "train.sbatch",
+      "verify.sbatch",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "a0ecb28745f83beb0a74bd9267aff136d1b089c492a52a8113718c61c84da98b"
+  },
+  {
+    "name": "08g-evidence.zip",
+    "sha256": "987d2cdf6a5f286bde2ee871ad8f3f6a6bedd94dad93ca5e7587ad49ab214243",
+    "bytes": 28325068,
+    "files": 99,
+    "modified": [
+      "checkpair.sbatch",
+      "docs/checkpair.sha256",
+      "docs/double.sha256",
+      "docs/inputs.sha256",
+      "docs/pairscore.sha256",
+      "docs/readout.sha256",
+      "docs/reproduce.md",
+      "docs/robust.sha256",
+      "docs/verify.sha256",
+      "double.sbatch",
+      "logs/82653.out",
+      "logs/82654.out",
+      "logs/82655.out",
+      "logs/82656.out",
+      "logs/82657.out",
+      "logs/82658.out",
+      "logs/82659.out",
+      "logs/82660.out",
+      "logs/82661.out",
+      "network.sbatch",
+      "pairscore.sbatch",
+      "policy.sbatch",
+      "readout.sbatch",
+      "robust.sbatch",
+      "test.sbatch",
+      "verify.sbatch",
+      "SHA256SUMS"
+    ],
+    "original_sha256": "329da1af583b44c81f1ee21bd0f291606c844c68222baa921ac4b48add84af0f"
+  },
+  {
+    "name": "shake-memory-replication.zip",
+    "sha256": "16a8212b88340276cda34a184801b98f8946a88f22c6ea0fe42f543249c38f8f",
+    "bytes": 964566,
+    "files": 20,
+    "modified": [],
+    "original_sha256": "16a8212b88340276cda34a184801b98f8946a88f22c6ea0fe42f543249c38f8f"
+  }
+]

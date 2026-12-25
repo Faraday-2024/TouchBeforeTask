@@ -1,0 +1,5 @@
+2026-12-25T15:17:39+08:00 independent block 0 training True
+2026-12-25T15:17:49+08:00 independent block 1 training True
+2026-12-25T15:17:59+08:00 independent block 2 training True
+2026-12-25T15:17:59+08:00 saved continuation 96
+2026-12-25T15:17:59+08:00 saved fixed_cost 12

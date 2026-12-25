@@ -1,0 +1,22 @@
+2026-12-25T12:39:27+08:00 trial8 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:39:44+08:00 851201 709 complete decision windows
+Traceback (most recent call last):
+  File ".\work\probe7h\src\trial8.py", line 162, in <module>
+    if __name__=='__main__':execute('trial8',main)
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7e\src\experiment7e.py", line 143, in execute
+    try:fn()
+        ^^^^
+  File ".\work\probe7h\src\trial8.py", line 147, in main
+    _,z=sample(tab,va,scale,BASE,seed,16,16*i,['random'],None)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7h\src\trial8.py", line 120, in sample
+    data=replay(tab,w,h,part)
+         ^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7h\src\trial8.py", line 65, in replay
+    audit,buy=a.review()
+              ^^^^^^^^^^
+  File ".\work\probe7d\src\control.py", line 177, in review
+    self.spent&=self.last==self.previous if self.clock else False
+                           ^^^^^^^^^^^^^
+AttributeError: 'Joint' object has no attribute 'previous'. Did you mean: 'reviews'?

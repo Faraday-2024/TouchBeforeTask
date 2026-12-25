@@ -1,0 +1,13 @@
+2026-12-25T15:45:46.7300441+08:00
+selected fixed time 5
+one check: habit
+one check: fixed
+one check: random
+one check: cycle
+one check: reset
+one check: now
+one check: future
+one check: variance
+one check: option
+one check: option8
+2026-12-25T15:46:35.3550142+08:00

@@ -1,0 +1,20 @@
+2026-12-25T11:39:15+08:00 main 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:39:35+08:00 stable complete
+2026-12-25T11:39:59+08:00 mix complete
+2026-12-25T11:40:15+08:00 plus complete
+2026-12-25T11:40:31+08:00 minus complete
+2026-12-25T11:40:51+08:00 r0_s complete
+2026-12-25T11:41:11+08:00 r0_p complete
+2026-12-25T11:41:32+08:00 r40_s complete
+2026-12-25T11:41:52+08:00 r40_p complete
+2026-12-25T11:42:12+08:00 r60_s complete
+2026-12-25T11:42:31+08:00 r60_p complete
+2026-12-25T11:42:51+08:00 r80_s complete
+2026-12-25T11:43:11+08:00 r80_p complete
+2026-12-25T11:43:30+08:00 r100_s complete
+2026-12-25T11:43:50+08:00 r100_p complete
+2026-12-25T11:44:07+08:00 brief_s complete
+2026-12-25T11:44:24+08:00 brief_p complete
+2026-12-25T11:44:43+08:00 fade_s complete
+2026-12-25T11:45:02+08:00 fade_p complete
+2026-12-25T11:45:02+08:00 11520 closed-loop and 4608 one-step records

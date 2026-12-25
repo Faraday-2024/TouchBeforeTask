@@ -1,0 +1,8 @@
+compute-node
+Fri Dec 25 12:33:15 PM UTC 2026
+src/verify.py: OK
+verify.sbatch: OK
+PASS independent source thresholds, one- and two-probe forecasts, correction and harm 3600
+PASS CPU reload 540 max normalized deviation 4.2372722868294355e-06
+PASS SVD, sign covariance partition and permutation expectations 5280
+Fri Dec 25 12:33:23 PM UTC 2026

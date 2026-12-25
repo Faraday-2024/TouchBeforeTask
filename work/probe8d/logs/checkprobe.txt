@@ -1,0 +1,1 @@
+PASS: 700 rows from sparse totals, two separate scalar outcomes and adjacent order checks, 13 remote file hashes.

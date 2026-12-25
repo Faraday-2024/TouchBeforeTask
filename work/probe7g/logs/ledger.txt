@@ -1,0 +1,16 @@
+main 6336 ledgers checked
+stress_ 2304 ledgers checked
+Reference minus adapt, another bootstrap backoff -3.623941878789388e-05 -0.00013161451899461286 5.9832804040443064e-05
+Reference minus adapt, another bootstrap fixed32 5.4389783011280553e-05 -3.706946430513192e-05 0.00014005805892287762
+long_p 128 complete, 41 large changes, shift contrast 8.352e-05
+long_s 128 complete, 46 large changes, shift contrast -7.008e-05
+pulse_p 128 complete, 40 large changes, shift contrast 0.00013901
+pulse_s 128 complete, 55 large changes, shift contrast 0.00023462
+r100_p 50 complete, 38 large changes, shift contrast 0.00032785
+r100_s 55 complete, 35 large changes, shift contrast -0.00019804
+temp_p 128 complete, 45 large changes, shift contrast 6.28e-06
+temp_s 128 complete, 55 large changes, shift contrast 1.78e-06
+Exact conditional expectation of permutation independently matched.
+early4 873 additional checks in 873 windows
+late64 873 additional checks in 873 windows
+none 0 additional checks in 873 windows

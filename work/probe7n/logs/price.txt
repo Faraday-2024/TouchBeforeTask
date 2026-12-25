@@ -1,0 +1,26 @@
+2026-12-25T15:48:46.0768000+08:00
+selected 8 cycle 40
+selected 8 variance 48
+8 done across
+8 done option
+8 done fixedprice
+8 done none
+8 done immediate
+8 done variance
+8 done cycle
+8 done random
+8 done cap_cycle
+8 done cap_var
+selected 96 cycle 48
+selected 96 variance 48
+96 done across
+96 done option
+96 done fixedprice
+96 done none
+96 done immediate
+96 done variance
+96 done cycle
+96 done random
+96 done cap_cycle
+96 done cap_var
+2026-12-25T15:49:42.9936069+08:00

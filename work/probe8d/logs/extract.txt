@@ -1,0 +1,26 @@
+parsed 1 0.4
+parsed 21 6.0
+parsed 41 11.6
+parsed 61 17.9
+parsed 81 24.3
+parsed 101 33.2
+parsed 121 79.8
+parsed 141 130.2
+parsed 161 176.8
+parsed 181 229.1
+parsed 201 282.0
+parsed 221 333.6
+parsed 241 385.7
+parsed 261 442.9
+parsed 281 498.1
+verified 60ac6f12924764dc813977c053934c98 ec534a68ced0e36926b901af17aa10408805a3d57f115a086100acc37d88e4e2
+unique 300 300
+seconds [ 4.928     7.468052 10.004161]
+touch_ms [ 7.652 14.607 20.72 ]
+joint_ms [2.436 2.52  5.978]
+touch_unique [140. 144. 144.]
+joint_unique [144. 144. 144.]
+active [101. 208. 257.]
+lo [0. 0. 0.]
+hi [ 20. 255. 255.]
+size 17219989 0fddc0a5f84843a300f514ecfc92fab050f47e49c94100f75ac7cdb25908ef29

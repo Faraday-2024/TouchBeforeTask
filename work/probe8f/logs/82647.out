@@ -1,0 +1,18 @@
+compute-node
+Fri Dec 25 12:13:37 PM UTC 2026
+future first3 0.21501
+future last3 0.22739
+rank first3 0.16041
+rank last3 0.17416
+rank_shuf first3 0.227
+rank_shuf last3 0.22866
+energy first3 0.174
+energy last3 0.15919
+stats first3 0.17957
+stats last3 0.18647
+blank first3 0.26237
+blank last3 0.2124
+recon first3 0.2166
+recon last3 0.22341
+a15ae4f0317efaa81e100ab2dac75de90da4e21b379e4bc78f0a00b70018c3c4  results/comparison.csv
+Fri Dec 25 12:13:39 PM UTC 2026

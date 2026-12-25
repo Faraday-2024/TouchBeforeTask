@@ -1,0 +1,15 @@
+2026-12-25T16:22:24.6792123+08:00
+clear 1 0.0695104
+period 3 0.0727059
+random 2 0.0728497
+schedule 6 0.0685892
+single 7 0.0695055
+stable done
+slow done
+medium done
+fast done
+accelerate done
+settle done
+blip done
+fake done
+2026-12-25T16:22:40.8245985+08:00

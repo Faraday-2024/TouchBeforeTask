@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哪种旧经验值得信？</title>
+<style>
+:root{color-scheme:light;--ink:#19333a;--base:#f5f4ed;--teal:#097664;--rose:#b0462f;--line:#deded3}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100% - 34px,980px);margin:42px auto 72px}header{border-top:4px solid var(--ink);padding:22px 0 12px}small,.eyebrow{font-size:13px;color:#526669} .eyebrow{letter-spacing:.14em;font-weight:650} h1,h2,p{margin:0 0 12px}h1{font-size:clamp(25px,4.4vw,40px);letter-spacing:-.025em}h2{font-size:19px}
+.panel{border:1px solid var(--line);background:#fffefa;border-radius:16px;padding:clamp(15px,3vw,28px);margin-top:20px}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:28px}label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px}output{font-size:21px;font-weight:700;color:var(--teal)}
+input{width:100%;accent-color:var(--teal);margin:14px 0 7px} button{background:#f1f4ef;color:var(--ink);border:1px solid #cbd5ca;border-radius:8px;padding:9px 14px;font:inherit;font-size:14px;cursor:pointer}button:hover{background:#dbece5}button:focus-visible,input:focus-visible{outline:3px solid #d69933}
+.options{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0}.mix{font-size:14px;margin-top:18px}.segments{display:flex;overflow:hidden;height:10px;margin-top:8px;border-radius:5px}.segments span{transition:width .12s}
+#best{font-size:17px;font-weight:650;color:var(--teal);background:#e8f3ed;padding:12px 16px;border-radius:9px;margin-top:16px}
+.row{display:grid;grid-template-columns:110px 1fr 84px;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid #eeeee7}
+.track{height:35px;position:relative;background:linear-gradient(90deg,#fdf7f5 50%,#f1f8f3 50%);border-radius:3px}.track:after{content:"";position:absolute;width:1px;background:#889d96;height:100%;left:50%}.fill{position:absolute;height:17px;top:9px;border-radius:3px}.num{font-size:17px;text-align:right;font-weight:650}.cap{display:flex;justify-content:space-between;color:#526669;font-size:13px;margin:14px 90px 0 118px}
+.table{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px}td,th{padding:10px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}strong{color:var(--teal)}.weak{color:var(--rose)}footer{padding:20px 3px;color:#526669;font-size:14px}
+@media(max-width:640px){main{margin:18px auto 35px}.inputs{grid-template-columns:1fr;gap:14px}.row{grid-template-columns:83px 1fr 61px;font-size:14px}.num{font-size:14px}.cap{margin:8px 67px 0 89px}.panel{margin-top:13px}.options{gap:6px}button{padding:7px 10px}}
+.big{display:flex;align-items:baseline;gap:1em;flex-wrap:wrap;margin:12px 0}.big strong{font-size:36px;line-height:1.1}.summary{min-height:2em;font-weight:600}.scale{display:flex;justify-content:space-between;font-size:13px;color:#526669}.graph{display:block;width:100%;height:auto;margin-top:8px}.stamp{font-size:13px;color:#526669}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{min-width:0;display:flex;flex-direction:column}.panel p{line-height:1.6}.panel .description{min-height:7.6em}.panel label{margin-top:auto}a{color:var(--teal)}input{height:24px;margin:8px 0 2px}button{font-size:13px;padding:6px 10px}.note{padding:18px 0 6px;border-top:1px solid var(--line);margin-top:22px;font-size:14px} @media(max-width:790px){.grid{grid-template-columns:1fr;gap:6px}.panel .description{min-height:auto}}
+</style>
+</head>
+<body><main>
+<header><p class="eyebrow">具身智能研究　/　07J　·　条件与收益</p>
+<h1>多查一次划算吗？旧经验还能信吗？</h1>
+<p>左图检验什么时候值得主动复查。右图把旧证据重新排序，检验过去变化的快慢是否还值得相信。下方第三项在新序列上比较两种记忆。各实验使用不同样本，滑块只改变对应的环境占比。</p>
+<small>前两图纵轴为每 1,000 步折算的平均净节省，含测量费。向上为省钱，向下为多花。色带是每个占比各自的 95% 配对区间。</small></header><div class="grid"><section class="panel"><p class="eyebrow">01　补充证据</p><h2>缺证后连查两次</h2><p class="description">模型久未核实某一路、又认为它最可疑时，先查一次，再找机会查第二次。与原先根据单笔预期价值决定是否付费的方法比较。</p>
+<label for="s0">反复失准与恢复的环境占比<output id="w0" for="s0"></output></label>
+<input id="s0" type="range" min="0" max="100" step="1" value="30">
+<div class="scale"><span>0%</span><span>100%</span></div><div class="options"><button data-x="0,0">只看静态</button><button data-x="0,30">七成静态</button><button data-x="0,100">全部反复变化</button></div>
+<div aria-live="polite"><div class="big"><strong id="avg0"></strong><span id="ci0" class="stamp"></span></div><div class="summary" id="line0"></div></div>
+<svg viewBox="0 0 400 230" class="graph" id="chart0" role="img" aria-label="反复失准与恢复的环境占比和净节省的关系"></svg>
+<small>其余为全程正常或全程失准，三个静态条件等权。反复变化组分快慢两种，滑动和按压共四个条件等权。</small></section><section class="panel"><p class="eyebrow">02　调整信任</p><h2>保留旧经验的权重</h2><p class="description">两份旧记录所含的证据完全相同，排列有快慢之分。看完相同的最近 64 步后，比较保留快慢权重和只把这两个权重重新均分。</p>
+<label for="s1">以后速度与过去匹配的比例<output id="w1" for="s1"></output></label>
+<input id="s1" type="range" min="0" max="100" step="1" value="50">
+<div class="scale"><span>0%</span><span>100%</span></div><div class="options"><button data-x="1,0">全都换速</button><button data-x="1,50">各占一半</button><button data-x="1,100">全都匹配</button></div>
+<div aria-live="polite"><div class="big"><strong id="avg1"></strong><span id="ci1" class="stamp"></span></div><div class="summary" id="line1"></div></div>
+<svg viewBox="0 0 400 230" class="graph" id="chart1" role="img" aria-label="以后速度与过去匹配的比例和净节省的关系"></svg>
+<small>其余情形在快慢之间换速。两种未来等权。下游实际观察 384 步，图上按每 1,000 步换算。</small></section></div>
+<section class="panel"><p class="eyebrow">03　能认出快慢，也能省钱吗？</p><h2>成对检查时，让旧证据逐步减弱</h2><p>两种方法都在缺证后成对检查。一种保留所有旧证据的快慢权重，另一种每步向均分靠近 1/512。拖动滑块，比较后一种的得失。</p><label for="ratio">中途换速的序列占比<output id="rate" for="ratio"></output></label><input type="range" id="ratio" min="0" max="100" step="1" value="50"><div class="scale"><span>都不换速</span><span>全部换速</span></div><div class="grid" aria-live="polite"><div><div class="big"><strong id="dir"></strong></div><b>判断最终速度的准确率变化</b><small id="rdir"></small></div><div><div class="big"><strong id="money"></strong></div><b>每 1,000 步净节省</b><small id="rmoney"></small></div></div><p class="note">全程总损失包含换速前的支出。即使速度判断变准，选物和测量的收益也可能不确定。</p></section>
+<p class="note">滑块是用实测的配对结果作加权，不代表现实中这些情形的真实概率。这里只能判断选定组合下的平均表现。第一项在同样的复查次数下没有明确胜过延迟第二次复查，在静态环境中也更容易误报。第二项保留权重的差异主要来自换速时的损失。</p>
+<footer>每个位置按同一物理序列配对重抽 20,000 次，未做多重校正，不能从曲线读出通用决策阈值。<a href="07J-何时该怀疑经验的有效期.md">实验报告与复算说明</a></footer></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id);
+function combo(){
+ const p=Number($('ratio').value);$('rate').textContent=p+'%';
+ for(let i=2;i<=3;i++){
+   const k=i===2?'dir':'money',scale=i===2 ? 0.1 : 1,unit=i===2?' 个百分点':'';
+   function out(x){return (x>0?'+':'')+(x*scale).toFixed(i===2?2:3)}
+   const [a,l,h]=data[i][p];$(k).textContent=out(a)+unit;
+   $(k).style.color=l>0?'#097664':h<0?'#b0462f':'#435b66';
+   $('r'+k).textContent='95% 区间 ['+out(l)+', '+out(h)+']'+unit;
+ }
+}
+$('ratio').addEventListener('input',combo);combo();
+const fmt=v=>(v>0?'+':'')+v.toFixed(3);
+const X=t=>48+3.34*t,Y=v=>98-v*72;
+function draw(i){
+ const t=Number($('s'+i).value),v=data[i],[a,l,h]=v[t];
+ const color=l>0?'#097664':h<0?'#b0462f':'#435b66';
+ $('w'+i).textContent=t+'%';$('avg'+i).textContent=fmt(a);$('avg'+i).style.color=color;
+ $('ci'+i).textContent='区间 ['+fmt(l)+', '+fmt(h)+']';
+ $('line'+i).textContent=l>0?'平均能省下成本':h<0?'平均会增加成本':'区间包含零，方向尚不确定';
+ const series=k=>v.map((r,j)=>X(j)+','+Y(r[k]));
+ let svg=[-1,0,1].map(b=>'<line x1="48" x2="382" y1="'+Y(b)+'" y2="'+Y(b)+'" stroke="'+(b?'#e0e5df':'#627979')+'"/><text x="36" y="'+(Y(b)+5)+'" text-anchor="end" fill="#526669" font-size="14">'+b+'</text>').join('');
+ svg+='<polygon points="'+series(1).concat(series(2).reverse()).join(' ')+'" fill="#096e65" opacity=".13"/><polyline points="'+series(0).join(' ')+'" fill="none" stroke="#097664" stroke-width="2.7"/>';
+ svg+='<line x1="'+X(t)+'" x2="'+X(t)+'" y1="7" y2="191" stroke="#405759" stroke-dasharray="3 4"/><circle cx="'+X(t)+'" cy="'+Y(a)+'" r="6" fill="'+color+'" stroke="#fff" stroke-width="2"/>';
+ for(let x=0;x<=100;x+=25)svg+='<text x="'+X(x)+'" y="213" text-anchor="middle" font-size="14" fill="#526669">'+x+'%</text>';
+ $('chart'+i).innerHTML=svg;
+}
+for(let i=0;i<2;i++){$('s'+i).addEventListener('input',()=>draw(i));draw(i)}
+document.querySelectorAll('[data-x]').forEach(b=>b.addEventListener('click',()=>{
+ const [i,x]=b.dataset.x.split(',').map(Number);$('s'+i).value=x;draw(i);
+}));
+</script></body></html>

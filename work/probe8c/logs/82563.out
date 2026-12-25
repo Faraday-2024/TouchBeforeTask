@@ -1,0 +1,21 @@
+compute-node
+Fri Dec 25 10:34:09 AM UTC 2026
+bd86e2d87579b5d271b912f0db7dbba4b219530f057fbd0922cd41faf076a1df  docs/mechanism.md
+56ee2253690440609f8f5768fecbb8e9fcebfc405dad5f799ab24e461e6d1d7d  src/counter.py
+sweep chosen 0.08061 0.0 0.0 0.0
+sweep opposite 0.08915 0.00854 0.00559 0.01169
+sweep repeat 0.09112 0.01051 0.00773 0.0136
+sweep match 0.07 -0.01061 -0.01435 -0.00706
+sweep standard 0.06852 -0.0121 -0.01588 -0.00858
+sweep standardWeak 0.06626 -0.01435 -0.01854 -0.01033
+sweep sameCountRandom 0.082 0.00139 -0.00083 0.00358
+sweep startStandard 0.0057 -0.07492 -0.08009 -0.07016
+pulse chosen 0.01841 0.0 0.0 0.0
+pulse opposite 0.01885 0.00043 7e-05 0.00082
+pulse repeat 0.02136 0.00295 0.00232 0.00362
+pulse match 0.01822 -0.00019 -0.00037 -2e-05
+pulse standard 0.02019 0.00178 0.00126 0.00238
+pulse standardWeak 0.0204 0.00198 0.00143 0.0026
+pulse sameCountRandom 0.02024 0.00182 0.00146 0.0022
+pulse startStandard 0.00145 -0.01696 -0.01778 -0.01616
+Fri Dec 25 10:34:11 AM UTC 2026

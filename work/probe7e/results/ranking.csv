@@ -1,0 +1,3 @@
+channel,n,higher,tied,lower,changed,same_action,different_weight_same_action,task_agree
+s,128,122,0,6,128,28,28,0.8307647705078125
+p,128,118,0,10,128,26,26,0.9228642781575521

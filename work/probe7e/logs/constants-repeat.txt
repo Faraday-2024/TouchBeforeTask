@@ -1,0 +1,8 @@
+2026-12-25T11:26:54+08:00 r35_s full-weight arm verified
+2026-12-25T11:27:06+08:00 r35_p full-weight arm verified
+2026-12-25T11:27:19+08:00 r65_s full-weight arm verified
+2026-12-25T11:27:32+08:00 r65_p full-weight arm verified
+2026-12-25T11:27:46+08:00 r85_s full-weight arm verified
+2026-12-25T11:27:58+08:00 r85_p full-weight arm verified
+Matching table: diagnostics\constant_series.csv
+Matching table: diagnostics\constant_summary.csv

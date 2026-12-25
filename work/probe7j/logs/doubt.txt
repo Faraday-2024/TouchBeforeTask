@@ -1,0 +1,6 @@
+2026-12-25T13:54:57+08:00 Speed doubt
+2026-12-25T13:55:23+08:00 own paired prefixes, paid readings, outcomes checked.
+2026-12-25T13:55:45+08:00 extra paired prefixes, paid readings, outcomes checked.
+2026-12-25T13:55:45+08:00 Saved doubt 3840
+2026-12-25T13:55:46+08:00 Saved doubt_summary 60
+2026-12-25T13:55:46+08:00 Saved doubt_paired 420

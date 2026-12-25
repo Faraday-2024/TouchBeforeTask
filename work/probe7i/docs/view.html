@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第二笔证据值得买吗？</title>
+<style>
+:root{color-scheme:light;--ink:#19333a;--base:#f5f4ed;--teal:#097664;--rose:#b0462f;--line:#deded3}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100% - 34px,980px);margin:42px auto 72px}header{border-top:4px solid var(--ink);padding:22px 0 12px}small,.eyebrow{font-size:13px;color:#526669} .eyebrow{letter-spacing:.14em;font-weight:650} h1,h2,p{margin:0 0 12px}h1{font-size:clamp(25px,4.4vw,40px);letter-spacing:-.025em}h2{font-size:19px}
+.panel{border:1px solid var(--line);background:#fffefa;border-radius:16px;padding:clamp(15px,3vw,28px);margin-top:20px}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:28px}label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px}output{font-size:21px;font-weight:700;color:var(--teal)}
+input{width:100%;accent-color:var(--teal);margin:14px 0 7px} button{background:#f1f4ef;color:var(--ink);border:1px solid #cbd5ca;border-radius:8px;padding:9px 14px;font:inherit;font-size:14px;cursor:pointer}button:hover{background:#dbece5}button:focus-visible,input:focus-visible{outline:3px solid #d69933}
+.options{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0}.mix{font-size:14px;margin-top:18px}.segments{display:flex;overflow:hidden;height:10px;margin-top:8px;border-radius:5px}.segments span{transition:width .12s}
+#best{font-size:17px;font-weight:650;color:var(--teal);background:#e8f3ed;padding:12px 16px;border-radius:9px;margin-top:16px}
+.row{display:grid;grid-template-columns:110px 1fr 84px;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid #eeeee7}
+.track{height:35px;position:relative;background:linear-gradient(90deg,#fdf7f5 50%,#f1f8f3 50%);border-radius:3px}.track:after{content:"";position:absolute;width:1px;background:#889d96;height:100%;left:50%}.fill{position:absolute;height:17px;top:9px;border-radius:3px}.num{font-size:17px;text-align:right;font-weight:650}.cap{display:flex;justify-content:space-between;color:#526669;font-size:13px;margin:14px 90px 0 118px}
+.table{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px}td,th{padding:10px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}strong{color:var(--teal)}.weak{color:var(--rose)}footer{padding:20px 3px;color:#526669;font-size:14px}
+@media(max-width:640px){main{margin:18px auto 35px}.inputs{grid-template-columns:1fr;gap:14px}.row{grid-template-columns:83px 1fr 61px;font-size:14px}.num{font-size:14px}.cap{margin:8px 67px 0 89px}.panel{margin-top:13px}.options{gap:6px}button{padding:7px 10px}}
+.inputs{gap:18px 36px}.row{grid-template-columns:128px 1fr 84px}.cap{margin-left:136px}.num{font-size:15px}input{margin:8px 0 0}a{color:var(--teal)}label{font-weight:600}input[type=range]{height:22px}small{display:block}output{min-width:60px;text-align:right}.note{margin:16px 0 0;font-size:14px} @media(max-width:640px){.row{grid-template-columns:83px 1fr 66px}.cap{margin-left:91px}.num{font-size:14px}}
+.ci{display:grid;grid-template-columns:52px 1fr 78px;align-items:center;gap:12px;margin:13px 0}.ci b{text-align:right}.ci .track{height:38px}.ci .interval{position:absolute;top:18px;height:3px;background:currentColor}.ci .dot{height:13px;width:13px;position:absolute;top:13px;transform:translateX(-50%);background:currentColor;border:1px solid white;border-radius:50%;z-index:2}select{font:inherit;max-width:100%;color:var(--ink);border:1px solid #829a91;background:white;padding:7px 10px;border-radius:8px;margin:6px 0 12px}.ci-label{display:block}.cihead{margin:12px 88px 0 64px}.detail{font-size:14px;padding-top:8px}#focus{color:var(--teal);font-weight:650}summary{cursor:pointer}details{font-size:14px;margin-top:12px}
+</style>
+</head>
+<body><main>
+<header><p class="eyebrow">具身智能研究　/　07I　·　长时间没有验证后</p>
+<h1>第二笔证据值得买吗？</h1>
+<p>触觉曾经失准。已经额外查过一次，如果从第 33 步起还有机会，要不要再花 0.08 验证一下？关键问题是，刚恢复的触觉还能信多久。</p></header>
+<section class="panel"><p class="eyebrow">01　固定恢复时间，改变持续长度</p>
+<h2>拿到的第二笔证据一样，为什么收益会变号？</h2>
+<p>450 条经历里，触觉都在第 33 步恢复，同一策略在第 40 步前（含当步）拿到了同一笔额外读数和相同的执行反馈。每条经历接上四种未来。横线是配对 95% 区间，圆点是每 128 步相对等待的平均净节省。</p>
+<label class="ci-label" for="mode">选择比较方式</label>
+<select id="mode"><option value="gain">遇到矛盾证据才撤销第一笔</option><option value="gain_keep">始终保留第一笔</option><option value="equal_fee">遇冲突才撤，两边都收第二笔钱</option></select>
+<small>左侧为恢复持续的步数。向左多花，向右省钱。</small>
+<div class="cap cihead"><span>−0.7</span><span>0</span><span>+0.7</span></div>
+<div class="ci"><span>8 步</span><div class="track" id="tr0"><span class="interval" id="ci0"></span><span class="dot" id="dot0"></span></div><b id="v0"></b></div><div class="ci"><span>24 步</span><div class="track" id="tr1"><span class="interval" id="ci1"></span><span class="dot" id="dot1"></span></div><b id="v1"></b></div><div class="ci"><span>48 步</span><div class="track" id="tr2"><span class="interval" id="ci2"></span><span class="dot" id="dot2"></span></div><b id="v2"></b></div><div class="ci"><span>95 步</span><div class="track" id="tr3"><span class="interval" id="ci3"></span><span class="dot" id="dot3"></span></div><b id="v3"></b></div>
+<p id="focus" aria-live="polite"></p>
+<small>在默认规则下，持续恢复 95 步时有 201 条省钱，242 条多花，7 条持平。平均省钱仍可能只让少数情况受益。</small>
+<details><summary>查看本图各项区间</summary><div class="table"><table><thead><tr><th>持续长度</th><th>均值</th><th>下限</th><th>上限</th></tr></thead><tbody><tr><td>8 步</td><td id="est0"></td><td id="lo0"></td><td id="hi0"></td></tr><tr><td>24 步</td><td id="est1"></td><td id="lo1"></td><td id="hi1"></td></tr><tr><td>48 步</td><td id="est2"></td><td id="lo2"></td><td id="hi2"></td></tr><tr><td>95 步</td><td id="est3"></td><td id="lo3"></td><td id="hi3"></td></tr></tbody></table></div></details>
+</section>
+<section class="panel"><p class="eyebrow">02　另一批 512 条经历，改变环境占比</p><h2>哪些情形更常见，会影响购买决定吗？</h2><p>试试「只看持久恢复」和「只看短暂恢复」。两者的恢复时刻一一配对。这里购买时读数可能已不同。</p>
+<div class="inputs"><div><label for="w0">始终失准<output id="o0" for="w0">25%</output></label><input id="w0" type="range" min="0" max="100" value="25"><small>触觉读数与真实属性持续无关。</small></div><div><label for="w1">立刻恢复<output id="o1" for="w1">25%</output></label><input id="w1" type="range" min="0" max="100" value="25"><small>刚好在第一笔读数时就已恢复。</small></div><div><label for="w2">迟些恢复，维持到结束<output id="o2" for="w2">25%</output></label><input id="w2" type="range" min="0" max="100" value="25"><small>在第 1 至 64 步之间随机恢复。</small></div><div><label for="w3">迟些恢复，只维持 32 步<output id="o3" for="w3">25%</output></label><input id="w3" type="range" min="0" max="100" value="25"><small>和持久恢复的起点一一配对。</small></div></div>
+<div class="options"><button data-x="25,25,25,25">四类等权</button><button data-x="70,10,10,10">七成始终失准</button><button data-x="0,0,100,0">只看持久恢复</button><button data-x="0,0,0,100">只看短暂恢复</button></div>
+<p class="note">滑块设权重，显示值为归一化后的占比。若同时归零，自动恢复等权。</p>
+</section>
+<section class="panel" aria-live="polite"><h2>相对等待日常验证，128 步能省多少？</h2>
+<small>每条柱表示平均净节省，含全部测量费。正值省钱，负值增加损失。两种策略都优先用本来就会买到的证据。</small>
+<div class="cap"><span>−0.3</span><span>0</span><span>+0.3</span></div>
+<div class="row"><span>总是允许再买</span><div class="track"><span class="fill" id="bar0"></span></div><span class="num" id="n0"></span></div><div class="row"><span>模型选择许可</span><div class="track"><span class="fill" id="bar1"></span></div><span class="num" id="n1"></span></div>
+<p id="best"></p>
+<div class="table"><table><thead><tr><th>策略</th><th>平均总损失</th><th>额外买第二笔的比例</th></tr></thead><tbody>
+<tr><td>等待日常验证</td><td id="cost0"></td><td id="paid0"></td></tr><tr><td>总是允许再买</td><td id="cost1"></td><td id="paid1"></td></tr><tr><td>模型选择许可</td><td id="cost2"></td><td id="paid2"></td></tr>
+</tbody></table></div></section>
+<footer>第二部分的滑块只重算 512 条经历的加权均值。每一种情境都使用同一套记忆撤销规则。权重是你的假设，不能由图中差异推断现实频率或统计显著性。两种预先指定的混合情境中，固定允许相对等待的区间都包含零。<a href="07I-第二笔证据值得买吗.md">实验方法与区间</a></footer>
+</main><script>
+const data=__DATA__, names=['等待日常验证','总是允许再买','模型选择许可'];
+const $=id=>document.getElementById(id);
+function compute(weights){
+ let total=weights.reduce((a,b)=>a+b,0);
+ const mix=total?weights.map(w=>w/total):[.25,.25,.25,.25];
+ const sums=data[0].map((_,i)=>mix.reduce((s,w,j)=>s+w*data[j][i],0));
+ const cost=sums.slice(0,3),gain=cost.map(x=>cost[0]-x);
+ return {mix,cost,gain,paid:[0,sums[3],sums[4]],best:cost.indexOf(Math.min(...cost))};
+}
+const effect=__DURATION__;
+function updateEffect(){
+ const values=effect[$('mode').value||'gain'];
+ const pct=x=>(x+.7)*100/1.4+'%';
+ const num=x=>(x>0?'+':'')+x.toFixed(3);
+ values.slice(0,4).forEach(([est,lo,hi],i)=>{
+    $('tr'+i).style.color=est>0?'var(--teal)':'var(--rose)';
+    $('ci'+i).style.left=pct(lo);$('ci'+i).style.width=(hi-lo)*100/1.4+'%';
+    $('dot'+i).style.left=pct(est);
+    $('v'+i).textContent=num(est);
+    $('est'+i).textContent=num(est);
+    $('lo'+i).textContent=num(lo);
+    $('hi'+i).textContent=num(hi);
+ });
+ const [e,l,h]=values[4];
+ $('focus').textContent='恢复 95 步与 8 步的净节省之差为 '+num(e)+'，配对区间为 ['+num(l)+', '+num(h)+']。';
+}
+$('mode').addEventListener('change',updateEffect);updateEffect();
+const sliders=[0,1,2,3].map(i=>$('w'+i));
+function refresh(){
+ if(sliders.every(s=>+s.value===0))sliders.forEach(s=>s.value=25);
+ const v=compute(sliders.map(s=>+s.value));
+ v.mix.forEach((x,i)=>$('o'+i).textContent=(100*x).toFixed(1)+'%');
+ v.gain.slice(1).forEach((g,i)=>{
+   const style=$('bar'+i).style,color=g>=0?'var(--teal)':'var(--rose)';
+   style.width=Math.abs(g)*50/.3+'%';style.left=50+Math.min(0,g)*50/.3+'%';style.background=color;
+   $('n'+i).style.color=color;$('n'+i).textContent=(g>0?'+':'')+g.toFixed(4);
+ });
+ v.cost.forEach((x,i)=>{$('cost'+i).textContent=x.toFixed(4);$('paid'+i).textContent=(100*v.paid[i]).toFixed(1)+'%'});
+ $('best').textContent='按当前权重，平均总损失最低的是「'+names[v.best]+'」。';
+}
+sliders.forEach(s=>s.addEventListener('input',refresh));
+document.querySelectorAll('[data-x]').forEach(b=>b.addEventListener('click',()=>{
+ b.dataset.x.split(',').forEach((x,i)=>sliders[i].value=x);refresh();
+}));refresh();
+</script></body></html>

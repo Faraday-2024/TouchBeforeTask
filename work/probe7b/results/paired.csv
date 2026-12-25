@@ -1,0 +1,17 @@
+case,left,right,metric,wins,losses,diff,low,high
+rev_s,base_group,base_bias,hit,2,0,0.015625,0.0,0.0390625
+rev_s,suspect_group,suspect_bias,hit,6,0,0.046875,0.015625,0.0859375
+rev_s,suspect_group,base_group,correct,6,2,0.03125,-0.0078125,0.078125
+rev_s,coin_group,base_group,correct,2,2,0.0,-0.03125,0.03125
+rev_s,suspect_group,coin_group,correct,5,1,0.03125,0.0,0.0703125
+rev_s,base_group,base_sign,correct,0,7,-0.0546875,-0.09375,-0.015625
+rev_s,suspect_group,suspect_sign,correct,3,11,-0.0625,-0.1171875,-0.0078125
+rev_s,suspect_only_new,coin_only_new,correct,2,4,-0.015625,-0.0546875,0.0234375
+rev_p,base_group,base_bias,hit,1,2,-0.0078125,-0.03125,0.015625
+rev_p,suspect_group,suspect_bias,hit,46,0,0.359375,0.2734375,0.4453125
+rev_p,suspect_group,base_group,correct,46,0,0.359375,0.28125,0.4453125
+rev_p,coin_group,base_group,correct,11,0,0.0859375,0.0390625,0.140625
+rev_p,suspect_group,coin_group,correct,36,1,0.2734375,0.1953125,0.3515625
+rev_p,base_group,base_sign,correct,1,11,-0.078125,-0.1328125,-0.03125
+rev_p,suspect_group,suspect_sign,correct,8,44,-0.28125,-0.3828125,-0.1796875
+rev_p,suspect_only_new,coin_only_new,correct,33,4,0.2265625,0.140625,0.3125

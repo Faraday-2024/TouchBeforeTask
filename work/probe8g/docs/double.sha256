@@ -1,0 +1,4 @@
+b27f31a96c8c2b8f98888fe17273ef24230304db8584f32eceb41b8544e7a11c  docs/challenge.md
+fb29f05e3eafaf4eced7659c927edbdfe168ce3eed9b0318d72a116e3af81c7c  src/double.py
+bd8caeef8a3c8a1520a9db018c4561b87e726c8d7dd47b5691274ac0b013a237  data/pose.npz
+b9dae3bb3f5e9d060a87fb2f143d42ca2a796145e67c898fcbf8cabd5ee5b9da  double.sbatch

@@ -1,0 +1,2 @@
+Checked each detector cutoff on the independent validation split.
+Passed rep, event, cost and per-stream per-channel count checks. No expired blocks.

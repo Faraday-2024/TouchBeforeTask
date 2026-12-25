@@ -1,0 +1,6 @@
+2026-12-25T11:47:27+08:00 audit 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T11:47:31+08:00 All bin marginals identical across explanations. Verified 2560 independent state-weighted action problems and permutations.
+2026-12-25T11:47:44+08:00 All five 06/07D/07E policy control tapes are identical on 18432 steps each.
+2026-12-25T11:47:49+08:00 Joint identical with shadows removed, all unbought readings poisoned, hidden labels removed, unchosen outcomes masked.
+2026-12-25T11:47:54+08:00 Four common arms identical in both simulators.
+2026-12-25T11:47:57+08:00 All policy and shadow decisions before a changed suffix reproduced.

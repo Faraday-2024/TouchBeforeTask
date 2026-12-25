@@ -1,0 +1,13 @@
+2026-12-25T14:11:55+08:00 Test 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T14:12:39+08:00 1123301 behaviour and forecasts 2880
+2026-12-25T14:12:49+08:00 1123301 2169 replayed forks, same-code budgets checked
+2026-12-25T14:13:12+08:00 1123301 complete
+2026-12-25T14:13:54+08:00 1124301 behaviour and forecasts 2880
+2026-12-25T14:14:05+08:00 1124301 2206 replayed forks, same-code budgets checked
+2026-12-25T14:14:28+08:00 1124301 complete
+2026-12-25T14:15:10+08:00 1125301 behaviour and forecasts 2880
+2026-12-25T14:15:20+08:00 1125301 2189 replayed forks, same-code budgets checked
+2026-12-25T14:15:46+08:00 1125301 complete
+2026-12-25T14:15:47+08:00 Saved series 10368
+2026-12-25T14:15:47+08:00 Saved forecasts 3456
+2026-12-25T14:15:47+08:00 Saved test 6564

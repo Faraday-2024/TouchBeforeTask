@@ -1,0 +1,1 @@
+PASS synthetic 10 split layouts, all paired shuffles, independent directions and repeats, two eight-number controls

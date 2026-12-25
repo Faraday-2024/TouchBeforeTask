@@ -1,0 +1,22 @@
+compute-node
+Fri Dec 25 12:29:17 PM UTC 2026
+docs/development.md: OK
+docs/protocol.md: OK
+docs/source.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+data/codes.npz: OK
+data/ctrl_codes.npz: OK
+data/scenario.csv: OK
+data/decision.npz: OK
+data/comparison.csv: OK
+src/shared.py: OK
+src/core.py: OK
+src/policy.py: OK
+src/network.py: OK
+src/test.py: OK
+test.sbatch: OK
+policy.sbatch: OK
+network.sbatch: OK
+PASS synthetic no held influence, matched controls, independent first probes, zero value for duplicate
+Fri Dec 25 12:29:19 PM UTC 2026

@@ -1,0 +1,32 @@
+Thu Dec 24 05:45:37 PM UTC 2026
+compute-node
+47f6b62a6dd1f587ab624ae305e925e09dba18a7c285b3a78788c6d378167774  src/active.py
+4158f36a03d7aee3ae46b54a96fa535510dcf357c0a613bc822faafdde05adc9  src/audit.py
+231d155c96cc5aa7b81f346080da3e211173fa1fa50c21363efd3f974b615497  src/belief.py
+c544ca4deef3c0c1811ee1d6b5272fc8fb57860194de3b1f9c3bdf8e5cc95e78  src/experiment.py
+c4c4aeadbbd0cdd7ed40c74d3fdb429d83de066586182aadc457b58657587314  src/extra.py
+842f0936decffd3acc097891ebb4ea9bde78540e99cbb7b8609706b831c7ac6d  run.sbatch
+302ad8560804045827592e71da0a37d592fca871f97350e28e4d39f19ffa1f48  docs/plan.md
+a0ecf4a7efa37eb4da656fe2b11e540c3f55ac3a0a531a2c35401ae0d8402401  results/bank.csv
+plan 400 0.0013021 0.08 0.99 iterations 1372 residual 9.912541898415839e-10
+plan 400 0.0003255 0.08 0.99 iterations 1640 residual 9.907243914142327e-10
+plan 400 0.0013021 0.08 0.99 iterations 1385 residual 9.992628946520199e-10
+plan 400 0.0052083 0.08 0.99 iterations 869 residual 9.700258374323312e-10
+plan 400 0.03125 0.08 0.99 iterations 188 residual 9.367382425296e-10
+stable 0.0 [('base', 0.090629), ('both', 0.090602), ('learn_rate', 0.090602), ('noise_monitor', 0.090629)]
+stable 0.35 [('base', 0.092429), ('both', 0.093709), ('learn_rate', 0.093747), ('noise_monitor', 0.092423)]
+stable 0.7 [('base', 0.109404), ('both', 0.103932), ('learn_rate', 0.116568), ('noise_monitor', 0.091897)]
+stable 1.0 [('base', 0.117033), ('both', 0.11119), ('learn_rate', 0.119045), ('noise_monitor', 0.099215)]
+stable 1.5 [('base', 0.119375), ('both', 0.119211), ('learn_rate', 0.119957), ('noise_monitor', 0.112855)]
+recover 0.0 [('base', 0.103358), ('both', 0.103639), ('learn_rate', 0.103639), ('noise_monitor', 0.103358)]
+recover 0.35 [('base', 0.104985), ('both', 0.10661), ('learn_rate', 0.106717), ('noise_monitor', 0.104979)]
+recover 0.7 [('base', 0.114057), ('both', 0.114966), ('learn_rate', 0.117554), ('noise_monitor', 0.107288)]
+recover 1.0 [('base', 0.118516), ('both', 0.11823), ('learn_rate', 0.119609), ('noise_monitor', 0.111524)]
+recover 1.5 [('base', 0.12022), ('both', 0.119703), ('learn_rate', 0.12024), ('noise_monitor', 0.117014)]
+short 0.0 [('base', 0.121933), ('both', 0.12063), ('learn_rate', 0.12063), ('noise_monitor', 0.121933)]
+short 0.35 [('base', 0.122247), ('both', 0.120832), ('learn_rate', 0.120779), ('noise_monitor', 0.122204)]
+short 0.7 [('base', 0.122142), ('both', 0.120558), ('learn_rate', 0.120862), ('noise_monitor', 0.122293)]
+short 1.0 [('base', 0.12193), ('both', 0.120735), ('learn_rate', 0.120896), ('noise_monitor', 0.121841)]
+short 1.5 [('base', 0.121411), ('both', 0.12053), ('learn_rate', 0.120853), ('noise_monitor', 0.121354)]
+permanent 0.0 [('base', 0.115635), ('both', 0.115385), ('learn_rate', 0.115385), ('noise_monitor', 0.115635)]
+Thu Dec 24 05:45:56 PM UTC 2026

@@ -1,0 +1,16 @@
+compute-node
+Fri Dec 25 10:31:29 AM UTC 2026
+results/actors.npz: OK
+results/validation.npz: OK
+cc8f3e03f580a5dddb8c0fe8b91c2a544e81788fdb9ada0c43a277aa01331a1b  src/target.py
+862305ef493e019443c36aa7c6791faa422fc6ca8414a264827ddf35222d1cee  src/commit.py
+eb85dbde150733bcee462a0545d7ff2816db30fb5af30363b4d086fdf8341fac  src/calibrate.py
+parameters (56, 5, 4)
+demo (64, 2) [0.09954742 0.2279136 ]
+locked 144 action tables before held-out outcomes
+59a04743fc21c6a058f088a2dfc429703d2256f3b1048ef7b0c69d74858b898a  results/locked.npz
+969d0100d1024c5fc391f74a90263824caef7059562a7a39d4d0657a42586024  results/forecast.npz
+38dfdbae123f0b96c8a6d65b49a176baeb003a4450728674306460490af898ac  results/gains.npz
+15516817cc0a86ab77b726124ec5b8aee6a15f8839a544df9cafa4b6f9b5567e  results/calibration.npy
+e54808a941fb5a149aa3540869430bb767923d3e80ffad24bfa50d5b3f6f4423  data/demo.npy
+Fri Dec 25 10:31:32 AM UTC 2026

@@ -1,0 +1,5 @@
+2026-12-25T16:24:04.2406664+08:00
+threshold 0.25 0.55 0.0684785
+original series complete
+grid check complete
+2026-12-25T16:24:21.4928458+08:00

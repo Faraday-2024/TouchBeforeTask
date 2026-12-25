@@ -1,0 +1,6 @@
+Conditional expectations and minimum factors checked.
+2026-12-25T14:57:37+08:00 validated 0
+2026-12-25T14:57:45+08:00 validated 1
+2026-12-25T14:57:50+08:00 Matched reuse 19200
+2026-12-25T14:57:50+08:00 Matched reuse_summary 90
+2026-12-25T14:57:50+08:00 Matched reuse_paired 512

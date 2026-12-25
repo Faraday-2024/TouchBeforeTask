@@ -1,0 +1,4 @@
+2026-12-25T16:12:27.8585280+08:00
+E abs(signal) 0.521294 E squared 0.339383
+finished paired experiment
+2026-12-25T16:12:37.0772897+08:00

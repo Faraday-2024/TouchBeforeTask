@@ -1,0 +1,4 @@
+2026-12-25T15:22:23+08:00 8000 explicit alternatives plus old model, errors in 108 acquisitions, unseen predictions, next flag, log ratio [2.09597964e-15 8.60422844e-16 6.66133815e-16 1.06581410e-14]
+2026-12-25T15:22:23+08:00 Unforced G/R/S all receipts and choices identical for both magnitudes.
+2026-12-25T15:22:25+08:00 Paired setting swap leaves restricted traces identical. Withheld labels and counterfactual responses, replayed (256, 48)
+2026-12-25T15:22:27+08:00 Ledger checks 50688 records. Alternative prior mass on no change = 0.140608

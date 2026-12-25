@@ -1,0 +1,7 @@
+2026-12-25T12:32:17+08:00 pulsecheck 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:32:41+08:00 same_s paired prefix verified
+2026-12-25T12:33:02+08:00 same_p paired prefix verified
+2026-12-25T12:33:22+08:00 phase_s paired prefix verified
+2026-12-25T12:33:41+08:00 phase_p paired prefix verified
+2026-12-25T12:33:42+08:00 Matched diagnostics\pulse_series.csv
+2026-12-25T12:33:42+08:00 Matched diagnostics\pulse_summary.csv

@@ -1,0 +1,35 @@
+compute-node
+Fri Dec 25 09:45:18 AM UTC 2026
+checkpoints/feedback_149.pt: OK
+checkpoints/feedback_271.pt: OK
+checkpoints/feedback_83.pt: OK
+checkpoints/future_149.pt: OK
+checkpoints/future_271.pt: OK
+checkpoints/future_83.pt: OK
+checkpoints/latent_149.pt: OK
+checkpoints/latent_271.pt: OK
+checkpoints/latent_83.pt: OK
+checkpoints/random_149.pt: OK
+checkpoints/random_271.pt: OK
+checkpoints/random_83.pt: OK
+checkpoints/rank_149.pt: OK
+checkpoints/rank_271.pt: OK
+checkpoints/rank_83.pt: OK
+checkpoints/reconstruct_149.pt: OK
+checkpoints/reconstruct_271.pt: OK
+checkpoints/reconstruct_83.pt: OK
+checkpoints/shuffle_149.pt: OK
+checkpoints/shuffle_271.pt: OK
+checkpoints/shuffle_83.pt: OK
+results/codes.npz: OK
+NVIDIA H100 80GB HBM3 2.7.1+cu128
+exact 83 0.007623853161931038
+exact 149 0.007894364185631275
+exact 271 0.01128406822681427
+canonical 83 0.002946535823866725
+canonical 149 0.0032459658104926348
+canonical 271 0.005038964096456766
+vary 83 0.05039834603667259
+vary 149 0.05238291621208191
+vary 271 0.05438177287578583
+Fri Dec 25 09:45:37 AM UTC 2026

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07N　它学到的是恢复时间还是检查习惯？</title>
+<style>
+:root{--ink:#172f3e;--sub:#49616d;--jade:#087565;--warm:#ad491c;--hair:#d7dfdd;--tint:#e5f4ef}
+*{box-sizing:border-box}body{margin:0;background:#f2f4ef;color:var(--ink);font:16px/1.72 "Microsoft YaHei",system-ui,sans-serif}main{max-width:1024px;margin:auto;padding:36px 20px 56px}h1,h2,p{margin:0 0 .65em}h1{font-size:clamp(26px,4vw,38px);line-height:1.35}h2{font-size:23px}b{color:var(--jade)}.cap{font:bold 13px system-ui;letter-spacing:.12em;color:var(--jade);margin-bottom:14px}header p,p.small,footer{color:var(--sub);font-size:14px}section{background:white;border:1px solid var(--hair);border-radius:15px;padding:clamp(16px,3vw,30px);margin:22px 0}.num{font:600 13px system-ui;letter-spacing:.06em;color:var(--jade);margin-bottom:10px}label{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 14px 8px 0}select,button{color:var(--ink);background:white;border:1px solid #b6c7c8;border-radius:7px;padding:7px 12px;font:inherit}button:hover,select:hover{border-color:var(--jade)}button{cursor:pointer}input{accent-color:var(--jade);width:min(42vw,285px)}.well{background:var(--tint);padding:12px 15px;border-radius:9px;margin:16px 0}table{width:100%;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid var(--hair);padding:9px 8px;white-space:nowrap}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-weight:500;color:var(--sub)}.scroller{overflow:auto}svg{display:block;width:100%;min-width:550px}.key{display:flex;flex-wrap:wrap;gap:22px;font-size:14px}.key span:before{content:"";display:inline-block;background:currentColor;width:17px;height:4px;vertical-align:middle;margin-right:6px}tr.em{background:var(--tint)}.em td:first-child{padding-left:6px}.border{border-top:1px solid var(--hair);margin-top:12px;padding-top:12px}.a{color:var(--jade)}.b{color:var(--warm)}.small{margin-top:10px}.bar{display:block;background:#e9efef;width:100%;height:5px;border-radius:8px}i{display:block;background:var(--jade);height:5px;border-radius:8px}.loss{min-width:106px}
+</style>
+<main>
+<header><div class="cap">具身智能研究　 /　 07N　 /　 可复算模拟</div>
+<h1>它学到的是恢复时间，还是检查习惯？</h1><p>保护期间，危险已经消退和危险依然存在，业务反馈完全一样。下图使用三批独立试验，分别查看智能体学到了什么、何时停、停下以后还会不会再看。</p></header>
+<section><div class="num">01　可见证据　·　192 个独立编号</div><h2>越少去看的时段，估计有多准？</h2>
+<label>恢复分布<select id="world"><option value="early">通常很早</option><option value="late">通常很晚</option><option value="center">集中在中间</option><option value="split">分成早晚两批</option></select></label>
+<label>查看<select id="metric"><option value="1">到此时已经安全的概率</option><option value="2">该时段付费核验的比例</option></select></label>
+<div class="key"><span id="truth">实际安全概率</span><span class="a">只规划这次警报</span><span class="b">简单门槛</span></div>
+<div class="scroller" id="plot"></div>
+<label>时段<input type="range" min="1" max="12" value="2" step="1" id="at"></label><div class="well" id="reading" aria-live="polite"></div><p class="small">平均分布预测来自本次警报尚未读取任何新标记时的记忆，含学习开始时的冷启动。实线连接离散时段。</p></section>
+<section><div class="num">02　只改变停点　·　512 个独立编号</div>
+<h2>查到第几次，可以先停下来？</h2>
+<label>未来用途<select id="h"><option>8</option><option>96</option></select> 次</label>
+<label>环境<select id="test"><option value="main">四个稳定分布等权</option><option value="new">陌生分布</option><option value="later">由早变晚</option><option value="sooner">由晚变早</option></select></label>
+<div id="sTable" class="scroller"></div><p class="small">可抽查的 48 次里，每次至多一笔。后续使用不再核验。自定与同环境交换的总笔数严格相同。总损失计入学习和部署，越低越好。节省为相对各行对照自定停止所省的金额。</p>
+<div class="well" id="stopNote" aria-live="polite"></div></section>
+<section><div class="num">03　允许重开　·　384 个新编号</div>
+<h2>如果变化更少，还值得让旧证据逐渐失效吗？</h2>
+<label>压力条件<select id="stress"><option value="shift">改变后保持</option><option value="brief">只改变六次</option><option value="constant">一直有危险</option></select></label>
+<label>占比<input type="range" min="0" max="100" step="5" value="50" id="weight"><b id="pct"></b></label><button id="reset">回到主组</button>
+<div class="scroller" id="mix"></div><div class="well" id="verdict" aria-live="polite"></div><p class="small">其余比例由早晚两类稳定分布各占一半。带衰减的策略每过一次警报保留原有对数似然的 92%。重开率为曾经停下又买到读数的序列比例。滑动只重算组均值，未重新训练，也没有为每个混合比例单独做显著性检验。</p></section>
+<footer>离线页面　·　每次操作损失均相对于知道危险状态的行动，含额外检测费用。三部分的权限与计费不同，数值请在同一张表内比较。数据来自 07N 的 profile、stop_mean、stop_paired 与 control_mean。</footer></main>
+<script>
+const {C,S,I,P}=/*DATA*/;
+const el=x=>document.getElementById(x),val=x=>el(x).value;
+const fmt=(v,n=5)=>v.toFixed(n),pct=v=>fmt(100*v,1)+'%',sign=v=>(v>0?'+':'')+fmt(v,6);
+const box=(h,rows)=>'<table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+function chart(){
+let d=P[val('world')],a=+val('at')-1,m=+val('metric'),x=i=>62+67*i,y=p=>232-206*p;
+let z='<svg viewBox="0 0 838 269" role="img" aria-label="十二个时段的概率"><rect fill="#e5f4ef" x="'+(x(a)-15)+'" width="30" height="225" y="15"/>';
+for(let i=0;i<=4;i++){let t=y(i/4);z+='<path stroke="#d7dfdd" d="M54 '+t+' H816"/><text x="45" y="'+(t+5)+'" text-anchor="end" font-size="14" fill="#49616d">'+25*i+'%</text>'}
+for(let j=0;j<12;j++)z+='<text font-size="14" x="'+x(j)+'" y="256" text-anchor="middle" fill="#49616d">'+(j+1)+'</text>';
+function line(data,col,color){z+='<polyline fill="none" stroke-width="3" stroke="'+color+'" points="'+data.map((r,i)=>x(i)+','+y(r[col])).join(' ')+'"/>';data.forEach((r,i)=>z+='<circle r="'+(i==a?6:3.3)+'" cx="'+x(i)+'" cy="'+y(r[col])+'" fill="'+color+'"/>')}
+el('truth').hidden=m==2;if(m==1)line(d.learn,0,'#172f3e');line(d.learn,m,'#087565');line(d.band,m,'#ad491c');el('plot').innerHTML=z+'</svg>';
+el('reading').innerHTML='第 '+(a+1)+' 段'+(m==1?'实际安全概率为 '+pct(d.learn[a][0])+'。预测值':'，实际核验比例')+'分别为 <b>'+pct(d.learn[a][m])+'</b>（本次规划）和 <b class="b">'+pct(d.band[a][m])+'</b>（简单门槛）。';
+}
+function stopping(){
+let id=val('h')+val('test'),d=S[id],c=I[id],names={self:'自定停止',fixed:'验证选固定次数',all:'每次都查',within:'同环境交换停点',swap:'跨环境轮换停点'};
+el('sTable').innerHTML=box(['策略','平均笔数','部署损失','总损失','自定节省'],Object.keys(names).filter(k=>d[k]).map(k=>'<tr'+(k=='self'?' class="em"':'')+'><td>'+names[k]+'</td><td>'+fmt(d[k][1],2)+'</td><td>'+fmt(d[k][2],6)+'</td><td>'+fmt(d[k][0],6)+'</td><td>'+(k=='self'?'—':sign(c[k][0]))+'</td></tr>'));
+let a=c.fixed;el('stopNote').textContent='相对验证选出的固定笔数，自定停止平均节省 '+sign(a[0])+'。配对 95% 区间为 ['+sign(a[1])+', '+sign(a[2])+']。'+(a[1]>0?'本组自定停止损失较低。':a[2]<0?'本组固定笔数损失较低。':'区间跨零，差异不明确。');
+}
+function mix(){
+let p=+val('weight')/100,d=C[val('stress')],b=C.stable,names={decay:'衰减后自定',all_decay:'衰减且每次查',freeze:'衰减后停查即冻结',all_flat:'不衰减且每次查',original:'不衰减自定'};
+el('pct').textContent=pct(p);let a=Object.keys(names).map(k=>[k,...b[k].map((v,i)=>v*(1-p)+d[k][i]*p)]).sort((u,v)=>u[1]-v[1]);
+el('mix').innerHTML=box(['策略','总损失','平均笔数','重开率','高置信误报'],a.map(([k,c,n,r,w,m,h])=>'<tr'+(k=='decay'?' class="em"':'')+'><td>'+names[k]+'</td><td class="loss">'+fmt(c,6)+'<span class="bar"><i style="width:'+Math.min(100,c*2300)+'%"></i></span></td><td>'+fmt(n,2)+'</td><td>'+pct(r)+'</td><td>'+pct(h)+'</td></tr>'));
+let find=k=>a.find(q=>q[0]==k)[1];el('verdict').textContent='这组占比下，平均总损失最低的是“'+names[a[0][0]]+'”。保持衰减不变，自定相对每次都查节省 '+sign(find('all_decay')-find('decay'))+'。高置信误报统计一次警报内曾在仍有危险时给安全至少 90% 概率的比例。';
+}
+for(let id of ['world','metric','at'])el(id).oninput=chart;for(let id of ['h','test'])el(id).oninput=stopping;for(let id of ['weight','stress'])el(id).oninput=mix;
+el('reset').onclick=()=>{el('weight').value=50;el('stress').value='shift';mix()};chart();stopping();mix();
+</script></html>

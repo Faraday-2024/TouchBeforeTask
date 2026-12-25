@@ -1,0 +1,2 @@
+PASS: 480 unique file/condition keys and array hashes, 160 blocks, 3840 rowwise predictions and permutation expectations
+PASS: both sensors and all primary decisions

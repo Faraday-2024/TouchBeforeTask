@@ -1,0 +1,38 @@
+compute-node
+Fri Dec 25 09:40:00 AM UTC 2026
+checkpoints/feedback_149.pt: OK
+checkpoints/feedback_271.pt: OK
+checkpoints/feedback_83.pt: OK
+checkpoints/future_149.pt: OK
+checkpoints/future_271.pt: OK
+checkpoints/future_83.pt: OK
+checkpoints/latent_149.pt: OK
+checkpoints/latent_271.pt: OK
+checkpoints/latent_83.pt: OK
+checkpoints/random_149.pt: OK
+checkpoints/random_271.pt: OK
+checkpoints/random_83.pt: OK
+checkpoints/rank_149.pt: OK
+checkpoints/rank_271.pt: OK
+checkpoints/rank_83.pt: OK
+checkpoints/reconstruct_149.pt: OK
+checkpoints/reconstruct_271.pt: OK
+checkpoints/reconstruct_83.pt: OK
+checkpoints/shuffle_149.pt: OK
+checkpoints/shuffle_271.pt: OK
+checkpoints/shuffle_83.pt: OK
+results/codes.npz: OK
+horizontal 83 0.2524562180042267
+vertical 83 0.4975663125514984
+mixedup 83 0.5220478773117065
+sensory 83 0.007179489824920893
+horizontal 149 0.2548159658908844
+vertical 149 0.5003729462623596
+mixedup 149 0.5295003652572632
+sensory 149 0.007453476078808308
+horizontal 271 0.25161656737327576
+vertical 271 0.4997234344482422
+mixedup 271 0.516150176525116
+sensory 271 0.010764450766146183
+21 checkpoint matches max difference 0.0
+Fri Dec 25 09:40:24 AM UTC 2026

@@ -1,0 +1,12 @@
+LP 1 88 88 conflicts 0 {'collision': 17, 'fr_collision': 16, 'normal': 21, 'obstruction': 34}
+LP 2 47 46 conflicts 0 {'back_col': 6, 'front_col': 6, 'left_col': 9, 'normal': 20, 'right_col': 5}
+LP 3 47 46 conflicts 0 {'lost': 3, 'moved': 15, 'ok': 20, 'slightly_moved': 8}
+LP 4 117 116 conflicts 0 {'collision': 71, 'normal': 24, 'obstruction': 21}
+LP 5 164 162 conflicts 1 {'bottom_collision': 26, 'bottom_obstruction': 21, 'collision_in_part': 45, 'collision_in_tool': 26, 'normal': 44}
+overlap 25
+1 source [2, 4] shots 5 raw 0.4590 pca8 0.4982 random 0.4316 reconstruct 0.5406 future 0.4628 mixedup 0.4212 diagnosis 0.4981
+2 source [1, 4] shots 4 raw 0.3669 pca8 0.3991 random 0.3818 reconstruct 0.3875 future 0.2438 mixedup 0.2674 diagnosis 0.2334
+3 source [1, 4] shots 2 raw 0.3003 pca8 0.2562 random 0.2756 reconstruct 0.3109 future 0.2958 mixedup 0.2380 diagnosis 0.3479
+4 source [1, 2] shots 5 raw 0.6402 pca8 0.6780 random 0.6233 reconstruct 0.6789 future 0.6461 mixedup 0.5283 diagnosis 0.6141
+real 5600
+real_summary 28

@@ -1,0 +1,6 @@
+compute-node
+Fri Dec 25 12:01:54 PM UTC 2026
+dim 8 held second signal cannot affect first prediction or gate, redundant signal gives zero value
+dim 384 held second signal cannot affect first prediction or gate, redundant signal gives zero value
+ties and constant channels OK
+Fri Dec 25 12:01:54 PM UTC 2026

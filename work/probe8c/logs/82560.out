@@ -1,0 +1,12 @@
+compute-node
+Fri Dec 25 10:32:07 AM UTC 2026
+results/locked.npz: OK
+results/forecast.npz: OK
+results/gains.npz: OK
+results/calibration.npy: OK
+data/demo.npy: OK
+51536319fdcaf6168c4a29c0da859f3fd7b3f452ae08316f5b6653edcce07ca8  src/branches.py
+cc8f3e03f580a5dddb8c0fe8b91c2a544e81788fdb9ada0c43a277aa01331a1b  src/target.py
+verified selected-only readouts 2949120
+held task outcomes (2048, 2, 2)
+Fri Dec 25 10:32:16 AM UTC 2026

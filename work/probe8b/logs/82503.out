@@ -1,0 +1,13 @@
+compute-node
+Fri Dec 25 10:03:23 AM UTC 2026
+a269250be66696b07a4b54d25dabde7cbff667b66e137d1a1fa779089581fd65  docs/narrow.md
+4506e149f88cc8155f9a01a0ff876d0d0d12f9de3199c8f1803db41d2975bd67  src/narrow.py
+3.3.2 1.26.4
+finished pairs 256
+finished pairs 512
+finished pairs 768
+finished pairs 1024
+finished pairs 1280
+finished pairs 1536
+saved (1536, 2, 4, 160, 6) 11264 unique parameter sets including both previous cohorts
+Fri Dec 25 10:03:36 AM UTC 2026

@@ -1,0 +1,4 @@
+first3 active False transfer False vs wide True
+last3 active False transfer False vs wide True
+first3 same fully observed choice predicted in both probe orders 60
+last3 same fully observed choice predicted in both probe orders 60

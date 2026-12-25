@@ -1,0 +1,73 @@
+compute-node
+Fri Dec 25 11:33:29 AM UTC 2026
+docs/protocol.md: OK
+data/trials.csv: OK
+data/real.npz: OK
+src/shared.py: OK
+src/learn.py: OK
+train.sbatch: OK
+16200 570 rows verified
+cases 6600 210 26 130
+head carry 1.0
+head residual 2.0596
+head absolute 4.8342
+head res_shuf 1.5198
+head abs_shuf 27.3463
+head static 6.411
+head spatial 3.3788
+variation residual 8.2954 0.5417
+spread residual 5.0462 0.4989
+effort residual 1.3871 0.591
+variation absolute 8.3981 0.5475
+spread absolute 5.413 0.4799
+effort absolute 1.4206 0.4399
+variation res_shuf 7.2102 0.3424
+spread res_shuf 4.8743 0.4017
+effort res_shuf 1.4344 0.4741
+variation abs_shuf 8.3182 0.454
+spread abs_shuf 5.5789 0.5009
+effort abs_shuf 1.3476 0.4198
+variation recon 8.4485 0.4912
+spread recon 5.2492 0.4461
+effort recon 1.4161 0.5667
+variation static 8.8439 0.1729
+spread static 4.5896 0.472
+effort static 1.3201 0.1333
+variation spatial 8.5425 0.1264
+spread spatial 5.2475 0.4609
+effort spatial 1.3736 0.2972
+variation latent 8.4086 0.5119
+spread latent 5.6473 0.4624
+effort latent 1.3821 0.6913
+variation rank 7.9184 0.6009
+spread rank 5.3053 0.426
+effort rank 1.3522 0.5304
+variation random 8.5088 0.3696
+spread random 3.8616 0.4532
+effort random 1.3485 0.3809
+variation stats 3.1028 0.5481
+spread stats 1.7498 0.6223
+effort stats 1.3332 0.4
+variation total 1.0444 0.6401
+spread total 5.0057 0.3843
+effort total 1.3809 0.6
+variation blank 8.8416 0.0
+spread blank 5.6388 0.0
+effort blank 1.3077 0.0
+variation carry 1.3338 0.5671
+spread carry 2.217 0.6667
+original 1 / 3
+transfer 0 / 17
+trust 1 / 6
+cb1b244cfc35b84ef2fa5acc257da3305eb71b0d31ff3ee22831095c9c06d9b1  results/aggregate.csv
+23f3f7b4b5c11bab48e1d1e9196dc23478e5b05433390fd19c8d6ad00835188b  results/blocks.csv
+ac02635b0d2536e170f41d6202143d15ffe5a5ec795398900a38c47ccaebbcae  results/deltas.csv
+7eeb104daec2fb954a82cd90795d5079611f5248b8f949bff68869c269a005de  results/detail.csv
+af42877996707a7d6de522b5a635c95cddd608b8ca728f7d890dbc755168a283  results/direct.csv
+8a8c354c5adbca4f63aa1d9faab8eaf81dd8cc3dac5e0acd12d476a2185adc64  results/gates.csv
+dc258eefcdf796dc806a871903c7cff6966a11abee05ec021eb146885be8c73c  results/head_summary.csv
+65f635b3b840b7347075131b8d520a0722b827d7d4d4c0706eb209c9f6c52b2d  results/original.csv
+1a46f3323b52e4dee6823721be9a5b47d93b21473b6a0ce3fc3bbf29d2130e8e  results/seeds.csv
+03cbd1621b60db73d97a89075a5f9cb2533a3bfe434c0ca989e35166a4114351  results/training.csv
+973ea5b14a081c167c4a467ece47cbbb3c38cd2b0c44141212665e19e7c72cea  results/readouts.npz
+Fri Dec 25 11:33:32 AM UTC 2026

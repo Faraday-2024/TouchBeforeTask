@@ -1,0 +1,40 @@
+compute-node
+Fri Dec 25 12:06:09 PM UTC 2026
+docs/external.md: OK
+docs/secondary.md: OK
+docs/conventions.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+src/external.py: OK
+src/shared.py: OK
+src/train.py: OK
+src/decide.py: OK
+external.sbatch: OK
+train.sbatch: OK
+decision.sbatch: OK
+wrench same prior 0.81434 0.63421 16 1 0.23089
+wrench same ridge 0.62633 0.4484 17 0 0.23089
+wrench same check 0.86608 0.88485 17 3 0.23089
+wrench same shuffle 0.88833 0.89423 19 4 0.23089
+wrench new prior 0.93126 0.72032 46 5 0.07218
+wrench new ridge 0.7673 0.56119 50 0 0.07218
+wrench new check 0.97643 0.96689 47 11 0.07218
+wrench new shuffle 0.96409 0.95103 54 11 0.07218
+suction same prior 0.36218 0.19931 19 13 0.65268
+suction same ridge 0.46224 0.23987 16 0 0.65268
+suction same check 0.55989 0.45547 17 4 0.65268
+suction same shuffle 0.54969 0.44936 19 4 0.65268
+suction new prior 0.36252 0.20323 55 38 0.64362
+suction new ridge 0.47801 0.23626 50 0 0.64362
+suction new check 0.54556 0.4509 56 12 0.64362
+suction new shuffle 0.54336 0.44702 57 12 0.64362
+{'sensor': 'wrench', 'case': 'same', 'n': 20, 'valid': 1, 'vs_ridge': 3, 'vs_carry': 17, 'surface_ridge_r': 1, 'surface_ridge_mse': 1, 'surface_carry_r': 5, 'surface_carry_mse': 5, 'risk': '-', 'positive': '-', 'kept': 1}
+{'sensor': 'wrench', 'case': 'new', 'n': 60, 'valid': 1, 'vs_ridge': 11, 'vs_carry': 47, 'surface_ridge_r': 1, 'surface_ridge_mse': 1, 'surface_carry_r': 4, 'surface_carry_mse': 5, 'risk': 0, 'positive': 0, 'kept': '-'}
+{'sensor': 'suction', 'case': 'same', 'n': 20, 'valid': 1, 'vs_ridge': 4, 'vs_carry': 17, 'surface_ridge_r': 1, 'surface_ridge_mse': 1, 'surface_carry_r': 4, 'surface_carry_mse': 4, 'risk': '-', 'positive': '-', 'kept': 1}
+{'sensor': 'suction', 'case': 'new', 'n': 60, 'valid': 1, 'vs_ridge': 12, 'vs_carry': 56, 'surface_ridge_r': 1, 'surface_ridge_mse': 1, 'surface_carry_r': 4, 'surface_carry_mse': 5, 'risk': 0, 'positive': 0, 'kept': '-'}
+04328e3e770b920fb942c7bb9b0de5d4c94bb5145f350995161b8f8f0a5ea88a  results/main.csv
+8176cad10594500e9b5374d9805f1dc078285ea0390f7e2dace31cf925552d00  results/episodes.csv
+c7c2a37798c45737f71379eb29a8afd5f7c83ac2cbb67df29d7524c166db7ff8  results/summary.csv
+102f718dc637a0ef6193f0da42a108160f5b1a429867a91b251f9cb0723b8c2d  results/criteria.csv
+eaf8d1a95a6fa7c6ef7f1c1cf754134f37ac04efb7299d4ecb5bcc646b42dfe7  results/surfaces.csv
+Fri Dec 25 12:06:09 PM UTC 2026

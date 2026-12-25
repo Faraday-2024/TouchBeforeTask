@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同样的过去，什么时候值得再查？</title>
+<style>
+:root{color-scheme:light;--ink:#19333a;--base:#f5f4ed;--teal:#097664;--rose:#b0462f;--line:#deded3}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100% - 34px,980px);margin:42px auto 72px}header{border-top:4px solid var(--ink);padding:22px 0 12px}small,.eyebrow{font-size:13px;color:#526669} .eyebrow{letter-spacing:.14em;font-weight:650} h1,h2,p{margin:0 0 12px}h1{font-size:clamp(25px,4.4vw,40px);letter-spacing:-.025em}h2{font-size:19px}
+.panel{border:1px solid var(--line);background:#fffefa;border-radius:16px;padding:clamp(15px,3vw,28px);margin-top:20px}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:28px}label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px}output{font-size:21px;font-weight:700;color:var(--teal)}
+input{width:100%;accent-color:var(--teal);margin:14px 0 7px} button{background:#f1f4ef;color:var(--ink);border:1px solid #cbd5ca;border-radius:8px;padding:9px 14px;font:inherit;font-size:14px;cursor:pointer}button:hover{background:#dbece5}button:focus-visible,input:focus-visible{outline:3px solid #d69933}
+.options{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0}.mix{font-size:14px;margin-top:18px}.segments{display:flex;overflow:hidden;height:10px;margin-top:8px;border-radius:5px}.segments span{transition:width .12s}
+#best{font-size:17px;font-weight:650;color:var(--teal);background:#e8f3ed;padding:12px 16px;border-radius:9px;margin-top:16px}
+.row{display:grid;grid-template-columns:110px 1fr 84px;align-items:center;gap:8px;min-height:52px;border-bottom:1px solid #eeeee7}
+.track{height:35px;position:relative;background:linear-gradient(90deg,#fdf7f5 50%,#f1f8f3 50%);border-radius:3px}.track:after{content:"";position:absolute;width:1px;background:#889d96;height:100%;left:50%}.fill{position:absolute;height:17px;top:9px;border-radius:3px}.num{font-size:17px;text-align:right;font-weight:650}.cap{display:flex;justify-content:space-between;color:#526669;font-size:13px;margin:14px 90px 0 118px}
+.table{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px}td,th{padding:10px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}strong{color:var(--teal)}.weak{color:var(--rose)}footer{padding:20px 3px;color:#526669;font-size:14px}
+@media(max-width:640px){main{margin:18px auto 35px}.inputs{grid-template-columns:1fr;gap:14px}.row{grid-template-columns:83px 1fr 61px;font-size:14px}.num{font-size:14px}.cap{margin:8px 67px 0 89px}.panel{margin-top:13px}.options{gap:6px}button{padding:7px 10px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="eyebrow">具身智能研究　/　07H　　同历史干预</div>
+<h1>同样的过去，什么时候值得再查？</h1>
+<p>一条触觉线索已经很久没有帮机器人选过物体。把同样的 512 段经历各复制三份，只改变这条线索何时重新有用。调节三种情况的比例，观察哪一种复查安排更省钱。</p>
+</header>
+<section class="panel">
+<h2>设定未来可能发生什么</h2>
+<div class="inputs">
+<div><label for="r">现在就恢复的比例 <output id="rV" for="r"></output></label><input id="r" type="range" min="0" max="100" value="50"><small>其余线索在本次检查时仍然无关。</small></div>
+<div><label for="l">其余情况中，第 33 步恢复的比例 <output id="lV" for="l"></output></label><input id="l" type="range" min="0" max="100" value="0"><small>剩下的线索在观察窗内始终与结果无关。</small></div>
+</div>
+<div class="options"><button data-x="0,0">持续无关</button><button data-x="100,0">立即恢复</button><button data-x="0,100">稍后恢复</button><button data-x="50,0">一半立即恢复</button><button data-x="24,0">接近收支平衡</button></div>
+<div id="mix" class="mix"></div><div class="segments" aria-hidden="true"><span id="P" style="background:#687b82"></span><span id="R" style="background:#097664"></span><span id="L" style="background:#d8a24c"></span></div>
+</section>
+<section class="panel">
+<h2>相对不额外检查，128 步合计能省多少？</h2>
+<small>图中已计入每次 0.08 的测量费。左侧多花，右侧节省。每个方向的刻度上限为 0.8。</small>
+<div class="cap"><span>−0.8</span><span>0</span><span>+0.8</span></div>
+<div id="bars"></div>
+<div id="best" aria-live="polite"></div>
+</section>
+<section class="panel">
+<h2>三种环境各自的实测值</h2>
+<div class="table"><table><thead><tr><th>实际环境</th><th>只查现在</th><th>只查稍后</th><th>两次都查</th><th>日常配对率*</th></tr></thead><tbody id="actual"></tbody></table></div>
+<small>* 不额外检查时，接下来 64 步内，至少一次通过日常任务拿到该路读数与同一物体结果的比例。稍后检查从第 33 步起等合适的物体。</small>
+</section>
+<footer>
+<p>只考虑持续无关和立即恢复时，单次立即检查的收支平衡点约为 <strong id="cross"></strong>。这只适用于“立即查一次”和“不额外查”的两者比较。加入稍后恢复的可能性，结论会改变。</p>
+<p>滑块是使用者指定的假设。根据三种模拟环境的实测均值做加权计算，未用于控制机器人。图中只比较均值，不确定区间、物体库与环境限制见同目录研究报告。数据来自 diagnostics/twins_summary.csv。</p>
+</footer>
+</main>
+<script>
+const data=[[0.0, -0.16352581011349443, -0.09193577327302549, -0.23665973929648665, 0.03515625], [0.0, 0.5204823528843328, 0.3837023456238491, 0.724703933087115, 0.330078125], [0.0, -0.21839809608506933, 0.3333348381319112, -0.03501425542498815, 0.13671875]];
+const ids=s=>document.getElementById(s);
+const names=['不额外查','只查现在','只查稍后','两次都查'];
+const env=['持续无关','立即恢复','第 33 步恢复'];
+const pct=v=>(100*v).toFixed(1)+'%';
+const sign=x=>(x>0?'+':'')+x.toFixed(3);
+function compute(r,l){
+ const mix=[(1-r)*(1-l),r,(1-r)*l];
+ const gain=names.map((_,i)=>mix.reduce((sum,w,j)=>sum+w*data[j][i],0));
+ const best=gain.indexOf(Math.max(...gain));
+ return {mix,gain,best};
+}
+function draw(){
+ const r=Number(ids('r').value)/100,l=Number(ids('l').value)/100;
+ const {mix,gain,best}=compute(r,l);
+ ids('rV').textContent=pct(r);ids('lV').textContent=pct(l);ids('l').disabled=r===1;
+ ids('mix').textContent=env.map((s,j)=>s+' '+pct(mix[j])).join('　');
+ ['P','R','L'].forEach((s,j)=>ids(s).style.width=pct(mix[j]));
+ ids('bars').innerHTML=names.map((s,j)=>{
+   const val=gain[j],color=val>0?'#097664':val<0?'#b0462f':'#526669',w=Math.abs(val)*62.5;
+   return '<div class="row"><span>'+s+'</span><div class="track"><div class="fill" style="background:'+color+';left:'+(val<0?50-w:50)+'%;width:'+w+'%"></div></div><span class="num" style="color:'+color+'">'+sign(val)+'</span></div>'
+ }).join('');
+ ids('best').textContent='按当前假设，平均损失最低的方案是「'+names[best]+'」。'+(best?'相对不额外检查，平均节省 '+gain[best].toFixed(3)+'。':'');
+}
+ids('actual').innerHTML=data.map((d,j)=>'<tr><td>'+env[j]+'</td>'+d.slice(1,4).map(z=>'<td class="'+(z<0?'weak':'')+'">'+sign(z)+'</td>').join('')+'<td>'+pct(d[4])+'</td></tr>').join('');
+ids('cross').textContent=pct(-data[0][1]/(data[1][1]-data[0][1]));
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+ const v=b.dataset.x.split(',');ids('r').value=v[0];ids('l').value=v[1];draw()
+}));
+ids('r').addEventListener('input',draw);ids('l').addEventListener('input',draw);draw();
+</script>
+</body>
+</html>

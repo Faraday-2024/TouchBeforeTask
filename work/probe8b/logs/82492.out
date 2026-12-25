@@ -1,0 +1,9 @@
+compute-node
+Fri Dec 25 09:58:57 AM UTC 2026
+results/vectors.npz: OK
+a0162c49243836476288438f4ebe501922bb186e3afa57b05f2a20caceef07e2  src/choices.py
+b5300d5a88e24a44faaeb5d61027ab3ce5a2e81a327b8eb7d970b54c299e0059  src/evaluate.py
+decisions locked for 47 methods and seeds. No outcomes used.
+23d3ab610aeaabcb7b68efad817be17b4311d5c48c539de9c343a51a6b36323c  results/choice.npz
+d7f92b31b56551f18f187e519eb1724d48902648c57ffc5d041f1eeb5a690306  results/near.npz
+Fri Dec 25 09:59:01 AM UTC 2026

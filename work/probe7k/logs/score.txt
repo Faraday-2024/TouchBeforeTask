@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File ".\work\probe7k\src\stats11.py", line 115, in <module>
+    if __name__=='__main__':run_once('stats',main)
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7j\src\worlds.py", line 181, in run_once
+    try:fn()
+        ^^^^
+  File ".\work\probe7k\src\stats11.py", line 111, in main
+    checks(d)
+  File ".\work\probe7k\src\stats11.py", line 17, in checks
+    assert not (v['zero']>0).any()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

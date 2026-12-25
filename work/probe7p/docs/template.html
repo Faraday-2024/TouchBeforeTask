@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>停下以后，凭什么再试一次？ · 07P</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#182f30;font:16px/1.72 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:1040px;padding:40px 24px 70px}header{padding:16px 8px 20px}h1{font:700 clamp(30px,5vw,50px)/1.3 "STSong",serif;letter-spacing:.015em;margin:.3em 0}
+h2{font-size:23px;line-height:1.5;margin:4px 0 14px}h3{font-size:17px;margin:16px 0 4px}p{margin:9px 0}
+label{display:flex;flex-direction:column;gap:5px;font-size:14px;flex:1 1 150px}select,input,button{accent-color:#00685f;min-height:36px;font:inherit;color:inherit}
+input{width:100%}select,button{padding:5px 10px;border:1px solid #c3c9c3;background:white;border-radius:5px}button{cursor:pointer}button:hover,button:focus{background:#e3f2e9}
+section{margin:16px 0 28px;background:#fffefa;border:1px solid #dedfd6;border-radius:16px;padding:clamp(16px,3.5vw,32px)}
+.small,small{font-size:14px;color:#4e6464}.eyebrow{font:600 13px/1.4 monospace;letter-spacing:.12em;color:#006f60}
+.controls,.stats{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin:15px 0}.stats>div{padding:14px 18px;background:#eef3ed;flex:1 1 175px;border-radius:10px}
+.big{display:block;font:600 26px/1.45 system-ui;color:#08645d}.warn{color:#a14226}.remark{padding:12px 16px;border-left:4px solid #087568;background:#eff6f0;margin-top:14px}
+.barRow{display:grid;grid-template-columns:72px minmax(66px,1fr) 88px;align-items:center;gap:10px;margin:5px 0;font-size:14px}
+.rail{height:15px;position:relative;background:linear-gradient(90deg,#fff5ef 49.8%,#bdd0c7 49.8% 50.2%,#eef5ee 50.2%)}.fill{position:absolute;height:100%;border-radius:2px;background:#0b7f71}.bad{background:#c1734b}
+table{border-collapse:collapse;min-width:600px;width:100%;text-align:right;white-space:nowrap;font-size:14px}th,td{padding:9px 8px;border-bottom:1px solid #dce4db}th{background:#f0f5ef}th:first-child,td:first-child{text-align:left}.wrap{overflow-x:auto}
+#strip{display:flex;gap:3px;align-items:stretch;min-height:75px}#strip>span{flex:1;padding-top:6px;text-align:center;font-size:12px;background:#f1f2eb;border-bottom:6px solid #cfd6cc;border-radius:4px}
+#strip .one{background:#e6f0e7;border-color:#7eb7a0}#strip .two{background:#cdebe2;border-color:#007767}#strip .now{outline:2px solid #153c41}
+footer{font-size:14px;padding:0 10px;color:#45595b}
+@media(max-width:640px){main{padding:16px 10px 42px}.stats,.controls{gap:9px}.big{font-size:22px}.stats>div{flex-basis:135px}.controls label{flex-basis:120px}#strip>span{font-size:10px}#strip{gap:1px}h2{font-size:20px}}
+</style></head><body><main>
+<header><div class="eyebrow">07P　 /　记忆与主动探索　 ·　模拟实验</div>
+<h1>停下以后，凭什么再试一次？</h1>
+<p>一份早期读数和一份晚期读数可以告诉机器应该怀疑哪个方向。要知道这条关系究竟有没有回来，它还需要第二个物体。</p>
+<p class="small">前两节只有一个早期通道。第三节藏起通道身份。最后一节改从已经掌握的旧关系出发。每节的起始条件不同。</p></header>
+<section><div class="eyebrow">01　/　什么时候重新付费</div><h2>没有新线索，等待本身也会改变决定</h2>
+<p>初始确认早晚无关。每次假设有 1/512 的概率恢复，恢复后也可能失效。下面的首次购买沿着一直没有观测的假设路径计算。前瞻长度每次都重新设定。</p>
+<div class="controls"><label>前瞻长度<select id="h"></select></label><label>每份读数费用<select id="fee"></select></label><button id="reset">还原主设定</button></div>
+<div id="decision" class="stats"></div><p class="small">首读净值只比较当前购买和再等一次。单次错误损失 0.16。不读一直保护，平均损失 0.08。两份读数分别计费。</p>
+<h3>原始轨迹 · 主设定固定不变</h3>
+<label>第几次操作机会<input id="t" type="range" min="1" max="1024" value="159"></label>
+<div id="strip"></div><div id="record" class="remark" aria-live="polite"></div>
+<p class="small">滑到第 158 次，第一次买下配对。下一次配对指向相反方向，随后又停止。空白读数表示机器没有购买。</p></section>
+<section><div class="eyebrow">02　/　第一对能证明什么</div><h2>把两对读数放在一起看</h2>
+<p>假设第一对之前关系已恢复的概率为 50%，同向和反向各占一半。每个数字是八个二元标记中出现的次数。两对来自同一通道上的不同物体。</p>
+<div class="controls"><label>第一个早期<select id="y1"></select></label><label>第一个晚期<select id="z1"></select></label><label>第二个早期<select id="y2"></select></label><label>第二个晚期<select id="z2"></select></label><label>相隔次数<select id="lag"></select></label></div>
+<div id="pair" class="stats"></div><div id="evidence" class="remark"></div><p class="small">比值的分母是假定永久无关时看见这两对的概率。只看第一对时，两种解释的似然比恒为 1。此处假定两次取证时间提前指定。</p></section>
+<section><div class="eyebrow">03　/　一次没有用，连续几次呢</div><h2>只允许投资一批测量</h2>
+<p>在一个固定场景里，要么全部无关，要么恰有一个通道能预测后来的状态。机器选一个通道，连续花钱看同样数量的新物体，以后只按当前最合算的方式行动。条形为相对不买这一批的累计期望节省，已扣除费用。</p>
+<div class="controls"><label>候选通道数<select id="k"></select></label><label>全部无关的概率<select id="dead"></select></label><label>剩余物体数<select id="h2"></select></label></div>
+<div id="gain"></div><div class="remark" id="bound"></div>
+<p class="small">图中的连续批量只保留早晚两位是否相同。完整单对保留全部标记数。压缩后能回本，就有一个可行方案。压缩后为负，仍可能有更好的方案。</p></section>
+<section><div class="eyebrow">04　/　该花钱听谁的</div><h2>普通仪表可能只会重复旧经验</h2>
+<p>现在初始关系已知。每块 64 件，块间以 1/16 转到三个新通道之一或永久无关。给定一直没有复查的历史，重新计算这一块的选择。普通仪表费 0.01，首读另收 0.01。</p>
+<div class="controls"><label>当前块<select id="block"></select></label><label>变化后普通仪表滞后概率<select id="risk"></select></label><label>独立标尺单价<select id="price"></select></label></div>
+<div id="source" class="stats"></div><p class="small">此处只改变当前账单和对仪表的信任。下一张表固定单价 0.025，滞后概率 50%，来自另一批完整执行的测试。</p>
+<h3>512 个独立编号 · 强门槛复验</h3>
+<div class="controls"><label>实际环境<select id="world"><option value="mixed">按先验自然改变</option><option value="stable">始终稳定</option><option value="lag">普通仪表滞后</option><option value="both">两台都滞后</option><option value="late">第 27 块才改变</option></select></label></div>
+<div id="results" class="wrap"></div><p class="remark" id="compare"></p>
+<p class="small">总损失越低越好。误报是改变前至少一次以 90% 信心断言旧关系已失效，判对是最终以 90% 信心辨对改变后的真实状态。两列均除以全部 512 个编号。自然组有 441 条实际改变。区间按同编号配对重抽。</p>
+</section><footer>离线交互笔记　·　不访问网络，不上传操作。所有数据为受控模拟，未在实际机器人上验证。源表位于 work/probe7p/results，含每一笔费用的定义见研究报告。</footer>
+</main><script>
+const D=@@DATA@@;
+const $=id=>document.getElementById(id), put=(id,v)=>$(id).innerHTML=v;
+const pct=v=>(100*v).toFixed(2)+'%', dec=v=>v.toFixed(6);
+function opt(id,values,selected,display=String){
+ put(id,values.map(x=>'<option value="'+x+'">'+display(x)+'</option>').join(''));$(id).value=String(selected)
+}
+function vals(key,ix){return [...new Set(D[key].map(row=>row[ix]))]}
+function get(id){return Number($(id).value)}
+function card(title,v){return '<div><small>'+title+'</small><span class="big">'+v+'</span></div>'}
+function bind(keys,fn){for(const id of keys.split(' '))$(id).oninput=fn;fn()}
+opt('fee',vals('menu',2),.01);opt('h',vals('menu',1),96);
+function first(){
+ const row=D.menu.find(r=>r[1]===get('h')&&r[2]===get('fee'));
+ put('decision',card('第一次愿意买首读',row[4]<0?'8192 次内未买':'第 '+row[4]+' 次')+card('沉默 256 次后，首读净值',dec(row[5]))+card('此时决定',row[5]>1e-12?'购买首读':'继续等'))
+}
+bind('fee h',first);$('reset').onclick=()=>{$('fee').value='0.01';$('h').value='96';first()};
+bind('t',()=>{
+ const i=get('t'),x=D.track[i-1],start=Math.max(0,Math.min(i-5,1015));
+ put('strip',D.track.slice(start,start+9).map(r=>'<span class="'+(r[5]?'two':r[4]?'one':'')+(r[0]===i?' now':'')+'">'+r[0]+'<br>'+(r[5]?'配对':r[4]?'单读':'等')+'</span>').join(''));
+ put('record','第 '+i+' 次，购买前关系可用概率为 <b>'+pct(x[1])+'</b>，同向概率减反向概率为 '+dec(x[2])+'。首读净值 '+dec(x[3])+'。'+(x[4]?'早期为 '+x[6]+(x[5]?'，晚期为 '+x[7]+'。':'，未买晚查。'):'没有买读数。'))
+});
+const count=[0,1,2,3,4,5,6,7,8];
+for(const [i,v] of Object.entries({y1:0,z1:0,y2:5,z2:1}))opt(i,count,v);
+opt('lag',[1,2,8,32,128,512,1024],1);
+bind('y1 z1 y2 z2 lag',()=>{
+ const u=k=>.9*D.s[get('y'+k)]*D.s[get('z'+k)],d=.5*u(1)*Math.pow(511/512,get('lag')),bf=1+d*u(2),g=(.5+d*u(2))/bf;
+ put('pair',card('第一对后可用概率','50.00%')+card('两对的似然比',bf.toFixed(4))+card('第二对后可用概率',pct(g)));
+ put('evidence','第一对把同向的概率从 25% 调到 '+pct(.25*(1+u(1)))+'。第二对与第一对'+(bf>1?'指向同一方向，支持关系持续存在。':'指向相反方向，削弱了关系持续存在的解释。'))
+});
+opt('k',vals('offers',0),4);opt('dead',vals('offers',1),.25,pct);opt('h2',vals('offers',2),1024);
+bind('k dead h2',()=>{
+ const rows=D.offers.filter(r=>r[0]===get('k')&&r[1]===get('dead')&&r[2]===get('h2'));
+ const scale=Math.max(...rows.map(r=>Math.abs(r[4]))),best=rows.reduce((a,b)=>a[4]>b[4]?a:b);
+ put('gain',rows.map(r=>{const width=50*Math.abs(r[4])/scale;return '<div class="barRow"><span>'+r[3]+' 对</span><span class="rail"><span class="fill '+(r[4]<0?'bad':'')+'" style="left:'+(r[4]<0?50-width:50)+'%;width:'+width+'%"></span></span><b>'+r[4].toFixed(4)+'</b></div>'}).join(''));
+ put('bound','完整单对的累计净值为 '+dec(rows[0][5])+'。'+(best[4]>0?'在上述批量中，连续 '+best[3]+' 对最好，可省 '+dec(best[4])+'。':'上述批量都不足以回本。'))
+});
+opt('block',vals('prices',0),10);opt('risk',vals('prices',1),.5,pct);opt('price',vals('prices',2),.025);
+bind('block risk price',()=>{
+ const r=D.prices.find(r=>r[0]===get('block')&&r[1]===get('risk')&&r[2]===get('price'));
+ put('source',card('旧关系仍正确',pct(r[3]))+card('当前要买的复查',r[6]?(r[5]?'独立标尺':'普通仪表')+' × '+r[6]:'暂时不查')+card('核验对象',r[6]?(r[4]?'新通道 '+r[4]:'旧通道'):'无')+card('这批的预计净节省',dec(r[7])))
+});
+bind('world',()=>{
+ const w=$('world').value,rows=D.strong.filter(r=>r[0]===w).sort((a,b)=>a[2]-b[2]),name={choose:'批量规划',fixed:'固定周期',gate:'简单门槛',old:'沿用旧经验'};
+ put('results','<table><thead><tr><th>策略</th><th>总损失</th><th>行动</th><th>检测费</th><th>误报</th><th>判对</th></tr></thead><tbody>'+rows.map(r=>'<tr><td>'+name[r[1]]+'</td><td><b>'+dec(r[2])+'</b></td><td>'+dec(r[3])+'</td><td>'+dec(r[4])+'</td><td>'+pct(r[5])+'</td><td>'+pct(r[6])+'</td></tr>').join('')+'</tbody></table>');
+ const r=D.ci.find(r=>r[0]===w&&r[1]==='gate'&&r[2]==='loss');
+ put('compare','规划相对简单门槛的净节省为 '+dec(r[3])+'，95% 区间为 ['+dec(r[4])+', '+dec(r[5])+']。'+(r[5]<0?'简单门槛更省。':r[4]>0?'规划更省。':'差异还不能确定。'))
+});
+</script></body></html>

@@ -1,0 +1,22 @@
+compute-node
+Thu Dec 24 04:55:57 PM UTC 2026
+python
+Python 3.10.20
+e28aadcd4f0cf952e039e8d6fc4110a829e9f8fe6e9040d17c4c7e7436c8e0de  src/probe.py
+fd1c8ca06b9b32313f54e074fa2496d466e5141b039151a3eeda1eb31e733e37  src/study.py
+2cca44e05c395b4a6ff89a33febb81d0817e3984747149b771f7863916e31182  src/verify.py
+aa600a161c7c9cfe90f01f103107f7ac0f69e6604d268d9500b8644f71e046de  run.sbatch
+f45323e1f64aa508e676b3c2aa7662f086d117390f06763bf3d5bf7b76c3656d  docs/plan.md
+binary optimum checked on 36 grids. largest absolute error 5.684341886080802e-14
+independent score checks 256
+finished grid 0 20 20
+finished grid 1 20 20
+ranges [1.60481075 0.32696183 1.62302949 0.01341502 0.61535095 2.43124358] [4.68163547 4.13080836 4.77434507 1.49469408 2.83993001 7.21753792]
+first, soft-grippy, hard-grippy [[1.60481075 0.32696183 1.62302949 1.49469408 0.61546379 2.43124358]
+ [1.60481075 1.55664665 1.68731416 0.01636527 2.77743338 2.43124358]
+ [4.61899878 4.063937   4.67387168 0.01633644 2.78051452 7.12002734]]
+mean effects of mu / k, as fractions of variance [0.999999 0.999998] [1.e-06 1.e-06]
+mean effects of mu / k, as fractions of variance [1.       0.999999] [0. 0.]
+mean effects of mu / k, as fractions of variance [0. 0.] [1. 1.]
+all checks passed
+Thu Dec 24 04:56:15 PM UTC 2026

@@ -1,0 +1,32 @@
+2026-12-25T13:19:12+08:00 fit9 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T13:19:34+08:00 911813 748 complete windows, actual paths checked
+2026-12-25T13:19:50+08:00 912813 714 complete windows, actual paths checked
+2026-12-25T13:20:07+08:00 913813 734 complete windows, actual paths checked
+2026-12-25T13:20:08+08:00 Frozen model on 2196 windows
+Verified fork9 2 tables so far
+2026-12-25T13:20:09+08:00 closed9 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T13:21:09+08:00 921719 full 1584 episodes, charges checked
+2026-12-25T13:21:14+08:00 921719 563 complete fork histories
+2026-12-25T13:22:13+08:00 922719 full 1584 episodes, charges checked
+2026-12-25T13:22:18+08:00 922719 589 complete fork histories
+2026-12-25T13:23:24+08:00 923719 full 1584 episodes, charges checked
+2026-12-25T13:23:30+08:00 923719 562 complete fork histories
+2026-12-25T13:24:34+08:00 924719 full 1584 episodes, charges checked
+2026-12-25T13:24:40+08:00 924719 576 complete fork histories
+2026-12-25T13:25:45+08:00 925719 full 1584 episodes, charges checked
+2026-12-25T13:25:50+08:00 925719 586 complete fork histories
+2026-12-25T13:25:51+08:00 7920 closed-loop, 2876 four-arm windows
+Verified loop9 4 tables so far
+2026-12-25T13:25:52+08:00 recovery9 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T13:26:12+08:00 941501 128 of 128 prefixes in four paired worlds
+2026-12-25T13:26:30+08:00 942501 128 of 128 prefixes in four paired worlds
+2026-12-25T13:26:47+08:00 943501 128 of 128 prefixes in four paired worlds
+2026-12-25T13:27:05+08:00 944501 128 of 128 prefixes in four paired worlds
+2026-12-25T13:27:05+08:00 2048 worlds
+Verified recovery9 5 tables so far
+2026-12-25T13:27:06+08:00 score9 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T13:27:14+08:00 7920 full ledgers, common first trigger verified
+2026-12-25T13:27:15+08:00 2876 four-arm windows, matched paid counts and causal contrasts
+2026-12-25T13:27:16+08:00 512 histories each have all four subsequent worlds
+Verified score9 12 tables so far
+Matched 12 computed CSV files with SHA-256.

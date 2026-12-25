@@ -1,0 +1,27 @@
+compute-node
+Fri Dec 25 12:08:15 PM UTC 2026
+docs/external.md: OK
+docs/secondary.md: OK
+docs/conventions.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+src/external.py: OK
+src/shared.py: OK
+src/train.py: OK
+src/decide.py: OK
+external.sbatch: OK
+train.sbatch: OK
+decision.sbatch: OK
+carry 1.0 1.0 10 0 0.0
+ridge 0.7673 0.56119 0 50 1.0
+source 0.74502 0.56087 30 51 0.93675
+check 0.97643 0.96689 11 47 0.07218
+random1 0.67657 0.59282 12 54 0.61295
+energy1 0.65018 0.55208 15 52 0.72388
+doubt1 0.68046 0.59766 13 54 0.60996
+gate4 0.60168 0.51529 20 54 0.73716
+fresh4 0.75925 0.65501 13 48 0.0
+oracle 0.39666 0.38832 58 60 0.61295
+abe599c67de0377acc84f78a3bf6594b99a7df572f1ca947acb13b1f85b0104c  results/calibration.csv
+7b82f642992d973c2990d77b6cb4d0c2db1a1d17ce2cccbfb4fe7a6e5de8b7c5  results/support.npz
+Fri Dec 25 12:08:15 PM UTC 2026

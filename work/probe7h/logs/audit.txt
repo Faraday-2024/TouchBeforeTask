@@ -1,0 +1,7 @@
+2026-12-25T12:44:49+08:00 audit8 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:44:50+08:00 Checked all test fits by least squares with explicit regularization rows.
+2026-12-25T12:45:14+08:00 6 previous policies identical on 36864 steps each.
+2026-12-25T12:45:17+08:00 716 decision opportunities and all immediate, deferred and skipped checks verified.
+2026-12-25T12:45:18+08:00 102 histories independently checked, 41 actual skip paths confirm the response label.
+2026-12-25T12:45:25+08:00 Identical choices by isolated value policy with unobserved readings and rewards masked.
+2026-12-25T12:45:29+08:00 Changed suffix preserves every earlier action.

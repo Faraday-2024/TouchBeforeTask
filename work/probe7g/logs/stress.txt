@@ -1,0 +1,6 @@
+2026-12-25T12:16:48+08:00 stress 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:17:21+08:00 long_s checked
+2026-12-25T12:17:47+08:00 long_p checked
+2026-12-25T12:18:12+08:00 pulse_s checked
+2026-12-25T12:18:37+08:00 pulse_p checked
+2026-12-25T12:18:40+08:00 2304 rows checked, 728 contrasts

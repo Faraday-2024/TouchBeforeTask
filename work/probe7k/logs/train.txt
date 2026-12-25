@@ -1,0 +1,18 @@
+2026-12-25T14:10:35+08:00 Training on calibration tapes only
+Traceback (most recent call last):
+  File ".\work\probe7k\src\continuation.py", line 165, in <module>
+    if __name__=='__main__':run_once('train',lambda:train('--verify' in sys.argv))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7j\src\worlds.py", line 181, in run_once
+    try:fn()
+        ^^^^
+  File ".\work\probe7k\src\continuation.py", line 165, in <lambda>
+    if __name__=='__main__':run_once('train',lambda:train('--verify' in sys.argv))
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7k\src\continuation.py", line 150, in train
+    hist,_,_,rec,_=run(tab,mem,read,y,TRAINSEED,['random'])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\work\probe7k\src\continuation.py", line 59, in run
+    assert len(RICH)==29
+           ^^^^^^^^^^^^^
+AssertionError

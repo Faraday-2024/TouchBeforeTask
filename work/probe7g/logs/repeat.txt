@@ -1,0 +1,34 @@
+2026-12-25T12:22:16+08:00 trial7g 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:22:38+08:00 stable checked 576
+2026-12-25T12:23:00+08:00 temp_s checked 1152
+2026-12-25T12:23:20+08:00 temp_p checked 1728
+2026-12-25T12:23:48+08:00 perm_s checked 2304
+2026-12-25T12:24:16+08:00 perm_p checked 2880
+2026-12-25T12:24:36+08:00 twice_s checked 3456
+2026-12-25T12:24:56+08:00 twice_p checked 4032
+2026-12-25T12:25:16+08:00 r100_s checked 4608
+2026-12-25T12:25:36+08:00 r100_p checked 5184
+2026-12-25T12:25:57+08:00 r60_s checked 5760
+2026-12-25T12:26:17+08:00 r60_p checked 6336
+Verified trial7g 1 tables so far
+2026-12-25T12:26:24+08:00 6336 rows checked, 1368 contrasts
+Verified stats7g 3 tables so far
+2026-12-25T12:26:25+08:00 stress 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:26:56+08:00 long_s checked
+2026-12-25T12:27:23+08:00 long_p checked
+2026-12-25T12:27:48+08:00 pulse_s checked
+2026-12-25T12:28:15+08:00 pulse_p checked
+2026-12-25T12:28:18+08:00 2304 rows checked, 728 contrasts
+Verified stress 6 tables so far
+2026-12-25T12:28:19+08:00 fork 3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)] 2.3.5
+2026-12-25T12:28:43+08:00 long_s prefix checked
+2026-12-25T12:29:03+08:00 long_p prefix checked
+2026-12-25T12:29:22+08:00 pulse_s prefix checked
+2026-12-25T12:29:42+08:00 pulse_p prefix checked
+2026-12-25T12:29:58+08:00 temp_s prefix checked
+2026-12-25T12:30:15+08:00 temp_p prefix checked
+2026-12-25T12:30:31+08:00 r100_s prefix checked
+2026-12-25T12:30:48+08:00 r100_p prefix checked
+2026-12-25T12:30:50+08:00 verified assignment and pairing 1024
+Verified fork 9 tables so far
+Matched 9 computed CSV files with SHA-256.

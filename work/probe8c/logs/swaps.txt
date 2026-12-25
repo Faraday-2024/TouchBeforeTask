@@ -1,0 +1,16 @@
+{'task': 'sweep', 'intervention': 'original', 'total': 0.03894118345245715, 'regret': 0.01799066261912372, 'contacts': 0.5237630208333329, 'changed': 0.0, 'changedStop': 0.0}
+{'task': 'sweep', 'intervention': 'noise', 'total': 0.03916890816165658, 'regret': 0.018257449828323148, 'contacts': 0.5227864583333329, 'changed': 0.010091145833333332, 'changedStop': 0.006022135416666668}
+{'task': 'sweep', 'intervention': 'other', 'total': 0.054847878369660215, 'regret': 0.033955951286326315, 'contacts': 0.5222981770833333, 'changed': 0.4418945312499998, 'changedStop': 0.321451822916667}
+{'task': 'pulse', 'intervention': 'original', 'total': 0.008749243536718904, 'regret': 0.007648983120052235, 'contacts': 0.027506510416666692, 'changed': 0.0, 'changedStop': 0.0}
+{'task': 'pulse', 'intervention': 'noise', 'total': 0.008773967589586202, 'regret': 0.007667196756252867, 'contacts': 0.027669270833333363, 'changed': 0.002604166666666666, 'changedStop': 0.0024414062499999996}
+{'task': 'pulse', 'intervention': 'other', 'total': 0.009208821733165246, 'regret': 0.008115071733165247, 'contacts': 0.027343750000000014, 'changed': 0.052083333333333245, 'changedStop': 0.05126953124999992}
+{'task': 'sweep', 'comp': 'other', 'base': 'noise', 'metric': 'loss', 'delta': 0.015678970208003178, 'low': 0.01113397591296075, 'high': 0.020759991382777756}
+{'task': 'sweep', 'comp': 'other', 'base': 'noise', 'metric': 'regret', 'delta': 0.015698501458003174, 'low': 0.011005939339578058, 'high': 0.02099883321878026}
+{'task': 'sweep', 'comp': 'other', 'base': 'noise', 'metric': 'contacts', 'delta': -0.00048828124999999827, 'low': -0.024739583333333336, 'high': 0.023274739583333336}
+{'task': 'sweep', 'comp': 'other', 'base': 'noise', 'metric': 'changed', 'delta': 0.43180338541666663, 'low': 0.41471354166666663, 'high': 0.4490559895833333}
+{'task': 'sweep', 'comp': 'other', 'base': 'noise', 'metric': 'changedStop', 'delta': 0.3154296875, 'low': 0.29899088541666674, 'high': 0.33203125}
+{'task': 'pulse', 'comp': 'other', 'base': 'noise', 'metric': 'loss', 'delta': 0.0004348541435790496, 'low': 0.0001016134525001625, 'high': 0.0007811178015493004}
+{'task': 'pulse', 'comp': 'other', 'base': 'noise', 'metric': 'regret', 'delta': 0.0004478749769123829, 'low': 0.00020425928007160074, 'high': 0.0007243175866923978}
+{'task': 'pulse', 'comp': 'other', 'base': 'noise', 'metric': 'contacts', 'delta': -0.00032552083333333304, 'low': -0.007161458333333333, 'high': 0.006510416666666667}
+{'task': 'pulse', 'comp': 'other', 'base': 'noise', 'metric': 'changed', 'delta': 0.04947916666666667, 'low': 0.04313151041666666, 'high': 0.05647786458333332}
+{'task': 'pulse', 'comp': 'other', 'base': 'noise', 'metric': 'changedStop', 'delta': 0.048828125, 'low': 0.04248046875, 'high': 0.05566406249999999}

@@ -1,0 +1,70 @@
+compute-node
+Fri Dec 25 12:32:49 PM UTC 2026
+docs/development.md: OK
+docs/protocol.md: OK
+docs/source.md: OK
+data/real.npz: OK
+data/trials.csv: OK
+data/codes.npz: OK
+data/ctrl_codes.npz: OK
+data/scenario.csv: OK
+data/decision.npz: OK
+data/comparison.csv: OK
+src/shared.py: OK
+src/core.py: OK
+src/policy.py: OK
+src/network.py: OK
+src/test.py: OK
+test.sbatch: OK
+policy.sbatch: OK
+network.sbatch: OK
+src/readout.py: OK
+readout.sbatch: OK
+docs/projection.md: OK
+Matched 08F original comparison; rank max delta 0.0
+first3 rank 0.16041 0.30956 0.19397 0.32029
+last3 rank 0.17416 0.36451 0.19569 0.38431
+first3 rank_shuf 0.227 0.2873 0.25884 0.27032
+last3 rank_shuf 0.22866 0.28929 0.23682 0.29782
+first3 future 0.21501 0.2841 0.28661 0.22088
+last3 future 0.22739 0.24305 0.23874 0.24322
+first3 recon 0.2166 0.28506 0.28654 0.22229
+last3 recon 0.22341 0.24336 0.23194 0.2458
+first3 latent 0.21158 0.2726 0.27967 0.21357
+last3 latent 0.23697 0.22797 0.2253 0.24222
+first3 delta 0.22812 0.2854 0.27224 0.25428
+last3 delta 0.22704 0.27759 0.23962 0.27962
+first3 shuffle 0.23651 0.30474 0.27296 0.2809
+last3 shuffle 0.23302 0.29038 0.23613 0.30001
+first3 random 0.23537 0.31352 0.29957 0.26619
+last3 random 0.26992 0.30832 0.26347 0.32354
+first3 cross 0.15957 0.31535 0.19171 0.33495
+last3 cross 0.17321 0.38371 0.19761 0.40109
+first3 cross_break 0.23142 0.28482 0.26317 0.26917
+last3 cross_break 0.23145 0.28516 0.24138 0.29041
+first3 choice 0.20881 0.30023 0.22644 0.31252
+last3 choice 0.20624 0.35555 0.20262 0.41023
+first3 choice_break 0.17071 0.29391 0.22052 0.27576
+last3 choice_break 0.19163 0.32353 0.20527 0.34495
+first3 choice_shuffle 0.22984 0.29638 0.2679 0.27399
+last3 choice_shuffle 0.22913 0.29095 0.22912 0.30778
+first3 stats 0.17957 0.33469 0.23905 0.31699
+last3 stats 0.18647 0.3914 0.20738 0.38792
+first3 energy 0.174 0.3264 0.20764 0.33861
+last3 energy 0.15919 0.41225 0.19319 0.42633
+first3 blank 0.26237 0.26237 0.26237 0.26237
+last3 blank 0.2124 0.2124 0.2124 0.2124
+first3 pca 0.19367 0.32625 0.27394 0.28369
+last3 pca 0.2103 0.36473 0.24316 0.38374
+first3 bins 0.22133 0.28028 0.28606 0.22254
+last3 bins 0.23385 0.22882 0.23161 0.22632
+56dc36cd257c17e0c446f743530199fa3178c2170a4cfd65f2e7831807cf93b4  results/writer_anchor.csv
+bd8a2604b855fd82c26a0ae7355bff9404ac0eb319077ee74ac18071ece81c57  results/writer_checks.csv
+edf7aab113abd4cd724e767ac430e30f473a4a89ba2cf702fe7218acc69369e6  results/writer_detail.csv
+07a7259cdca1b738d12f34d19892be0d6266371742992d163d0881accd908060  results/writer_index.csv
+7a12ee0aae555ee429f6d35463751914403a2649c52eb337dedaf361c07b74ca  results/writer_motions.csv
+22b203a4f5919708dcc51f8f3db4f41b839a83366b0f61705307080fdc899ec7  results/writer_predictions.npz
+f76d494a75b360cc543c4810afd5939e016b7129e497bec683ccf213658e1f76  results/writer_seeds.csv
+b3091149bf38484b2f850fabcdb0ad44ea1a42b2bd09ee9d08ff57fd38b658c7  results/writer_summary.csv
+2e203e4cf0c6c378cfedd796aec67a3286b7d3402dfd8219610b2370be0b2506  results/writer_surfaces.csv
+Fri Dec 25 12:32:51 PM UTC 2026
