@@ -1,0 +1,7 @@
+* -text
+*.npz binary
+*.npy binary
+*.pt binary
+*.zip binary
+*.png binary
+*.parquet binary
